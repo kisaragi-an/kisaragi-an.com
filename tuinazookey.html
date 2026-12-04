@@ -61,7 +61,7 @@
   section, .download { scroll-margin-top: 64px; }
   .toc { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
   @media (min-width: 761px) {
-    .toc { position: fixed; top: 14px; left: 14px; z-index: 60; }
+    .toc { position: fixed; top: 14px; right: 14px; z-index: 60; }
     .toc details { min-width: 218px; }
   }
   @media (max-width: 760px) {
@@ -73,7 +73,7 @@
   .toc summary::-webkit-details-marker { display: none; }
   .toc summary::after { content: " \25BE"; color: var(--accent); }
   .toc details[open ] summary::after { content: " \25B4"; }
-  .toc ul { position: absolute; top: calc(100% + 4px); left: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 22px rgba(38,34,30,.15); }
+  .toc ul { position: absolute; top: calc(100% + 4px); right: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 22px rgba(38,34,30,.15); }
   .toc li a { display: block; padding: 7px 10px; font-size: 14px; line-height: 1.5; color: var(--ink); text-decoration: none; border-radius: 6px; white-space: nowrap; }
   .toc li a:hover { background: var(--paper); color: var(--accent); }
   .t-formula a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
