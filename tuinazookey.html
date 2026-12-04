@@ -76,6 +76,9 @@
   .toc ul { position: absolute; top: calc(100% + 4px); left: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 22px rgba(38,34,30,.15); }
   .toc li a { display: block; padding: 7px 10px; font-size: 14px; line-height: 1.5; color: var(--ink); text-decoration: none; border-radius: 6px; white-space: nowrap; }
   .toc li a:hover { background: var(--paper); color: var(--accent); }
+  .t-formula a { color: inherit; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 4px; }
+  .t-formula a:hover { color: var(--accent); }
+  .feat-link { color: var(--ink); font-weight: 700; text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
   .download a.button-sub {
     display: inline-block; margin-top: 20px; background: transparent; color: var(--accent);
     border: 2px solid var(--accent); text-decoration: none; font-weight: 700;
@@ -121,6 +124,8 @@
       <li><a href="#migration">これまでの版をお使いの方へ</a></li>
       <li><a href="#future">今後の予定</a></li>
       <li><a href="#credits">クレジット</a></li>
+      <li><a href="tuinazik.html">TUINAZIK一覧</a></li>
+      <li><a href="keybind.html">ついなちゃん式キーバインド</a></li>
       <li><a href="qa.html">Q＆A</a></li>
     </ul>
   </details>
@@ -209,7 +214,7 @@
 
   <div class="trinity">
     <p class="t-head">TuinazooKeyのキモ ── 三位一体</p>
-    <p class="t-formula">ソフトの機能<br><span class="x">╳</span><br>TUINAZIKの打鍵方式<br><span class="x">╳</span><br>ついなちゃん式Emacsキーバインド</p>
+    <p class="t-formula">ソフトの機能<br><span class="x">╳</span><br><a href="tuinazik.html">TUINAZIKの打鍵方式</a><br><span class="x">╳</span><br><a href="keybind.html">ついなちゃん式Emacsキーバインド</a></p>
     <p>この3つが揃って初めて、粘土をこねるように文章を自由に操れる感覚が生まれます。ハマると、すごく手に馴染んでくるIMEです。</p>
     <p>なお、初期設定の打ち方は通常のローマ字入力です。TUINAZIKとついなちゃん式キーバインドは、設定で選べる任意の拡張ですが、慣れれば圧倒的に便利になり、速く打てるようになります。</p>
   </div>
@@ -231,7 +236,7 @@
       <li><b>ライブ変換と予測変換</b> ── AIによる高精度なニューラルかな漢字変換「azooKey」のエンジン『Zenzai』を搭載！　打っているそばから変換され、文章の続きの候補もご提案</li>
       <li><b>打鍵方式ミュージアム</b> ── MS-IME風・ATOK風・Google日本語入力風・ACT風（※Dvorak配列）など、全18種のプリセットで「あの打鍵感」をまとめて再現。環境移行にもストレスがありません。ローマ字テーブルのカスタマイズも簡単に可能です</li>
       <li><b>便利な『巻物』モニター</b> ── AIのライブ変換・予測変換でいま何を書いているのか見失いがちな方へ。変換中のテキストが定位置に表示される巻物で、文章作成を優しくサポート。各種便利機能へもボタン一つでアクセス。小さなテキスト入力欄ではなく、大きな巻物で落ち着いてチェックする、TuinazooKeyが提案する新たな日本語入力の形です</li>
-      <li><b>Emacsキーバインドによる文章編集</b> ── Ctrl+F／B で移動、Ctrl+D／H で削除、Ctrl+K でキル（ヤンクと後方キルも可能）。<a class="gothic" href="keybind.html">ついなちゃん式Emacsキーバインド</a>を採用で、ホームポジションから全く手を離さず、粘土をこねるように文章を整えられます</li>
+      <li><b>Emacsキーバインドによる文章編集</b> ── Ctrl+F／B で移動、Ctrl+D／H で削除、Ctrl+K でキル（ヤンクと後方キルも可能）。<a class="gothic feat-link" href="keybind.html">ついなちゃん式Emacsキーバインド</a>を採用で、ホームポジションから全く手を離さず、粘土をこねるように文章を整えられます</li>
       <li><b><a href="tuinazik.html">TUINAZIK（ついなじく）</a></b> ── 高効率で覚えやすい打鍵方式「AZIK」を更に拡張した独自ローマ字入力を標準搭載。設定からボタン一発で変更できます（元に戻すのも超簡単）</li>
       <li><b>学習と、その手入れのしやすさ</b> ── テキストを変換すればするほど、あなたの思考に馴染みます。学習の消去も、候補の重要度の変更（5段階評価！）も、その場で簡単に行えます</li>
       <li><b>超速・辞書パネル</b> ── 文字の変換中、単語の意味をその場で自動的に表示、タイムラグはほとんどありません。Mac内蔵の辞書とも連動、ボタン一つで簡単に辞書が引けます</li>
