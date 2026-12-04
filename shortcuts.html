@@ -30,9 +30,45 @@
   .note { color: var(--muted); font-size: 14.5px; }
   footer { text-align:center; color:var(--muted); font-size: 13.5px; padding: 30px 20px 44px; }
   a { color: var(--accent); }
+
+  html { scroll-behavior: smooth; }
+  section, .download { scroll-margin-top: 64px; }
+  .toc { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+  @media (min-width: 761px) {
+    .toc { position: fixed; top: 14px; right: 14px; z-index: 60; }
+    .toc details { min-width: 218px; }
+  }
+  @media (max-width: 760px) {
+    .toc { position: sticky; top: 0; z-index: 60; }
+    .toc details { border-left: none !important; border-right: none !important; border-top: none !important; border-radius: 0 !important; }
+  }
+  .toc details { position: relative; background: rgba(255,255,255,.97); border: 1px solid var(--line, #ddd5c7); border-radius: 10px; box-shadow: 0 4px 16px rgba(38,34,30,.13); }
+  .toc summary { cursor: pointer; list-style: none; padding: 8px 16px; font-weight: 700; font-size: 14px; color: var(--ink); }
+  .toc summary::-webkit-details-marker { display: none; }
+  .toc summary::after { content: " \25BE"; color: var(--accent); }
+  .toc details[open ] summary::after { content: " \25B4"; }
+  .toc ul { position: absolute; top: calc(100% + 4px); right: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.98); border: 1px solid var(--line, #ddd5c7); border-radius: 10px; box-shadow: 0 8px 22px rgba(38,34,30,.15); }
+  .toc li a { display: block; padding: 7px 10px; font-size: 14px; line-height: 1.5; color: var(--ink); text-decoration: none; border-radius: 6px; white-space: nowrap; }
+  .toc li a:hover { background: var(--paper); color: var(--accent); }
 </style>
 </head>
 <body>
+<nav class="toc" aria-label="目次">
+  <details id="tocDetails">
+    <summary>目次</summary>
+    <ul>
+      <li><a href="tuinazookey.html#download">ダウンロード</a></li>
+      <li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li>
+      <li><a href="tuinazookey.html#install">インストール方法</a></li>
+      <li><a href="tuinazookey.html#future">今後の予定</a></li>
+      <li><a href="tuinazookey.html#credits">クレジット</a></li>
+      <li><a href="tuinazik.html">TUINAZIK一覧</a></li>
+      <li><a href="keybind.html">ついなちゃん式キーバインド</a></li>
+      <li><a href="shortcuts.html">キーボードショートカット一覧</a></li>
+      <li><a href="qa.html">Q＆A</a></li>
+    </ul>
+  </details>
+</nav>
 <header>
   <p class="catch">キーは、覚え方とセットで</p>
   <h1>キーボードショートカット一覧</h1>
@@ -63,6 +99,7 @@
 <tr><td class="key">Ctrl+Shift+3</td><td>ポモドーロタイマーの停止</td><td>──</td></tr>
 <tr><td class="key">Ctrl+Shift+4</td><td>巻物の効果音のオン／オフ</td><td>「4＝し〜、静かに」で覚えましょう</td></tr>
 <tr><td class="key">Ctrl+Shift+5</td><td>AI言い換え提案</td><td>「AI変換に GO（５）‼️」で覚えましょう。パネル表示中は数字キーで候補を採用します</td></tr>
+        <tr><td class="key">Ctrl+S</td><td>いい感じ変換</td><td>S＝Suggest。選択した文章をAIで変換するプロンプト入力ウィンドウを開きます。かなキーの2回押しでも実行できます（再変換に割り当てている場合を除く）。ショートカットは設定で変更できます</td></tr>
 <tr><td class="key">Ctrl+Shift+Option+5</td><td>続きの候補パネル</td><td>前の文の書き換えではなく、続きの文を書くことができます</td></tr>
 <tr><td class="key">Ctrl+Shift+S</td><td>設定画面を開く</td><td>S＝設定（Settei）で覚えましょう。各種機能の詳細な設定が可能です</td></tr>
 <tr><td class="key">Ctrl+Shift+F7 ／ Ctrl+Shift+D</td><td>単語登録</td><td>D＝Dictionary。選択中の候補・文節・選択範囲を引き継いで登録画面を開きます</td></tr>
@@ -99,5 +136,10 @@
 <footer>
   <p>合同会社如月庵</p>
 </footer>
+<script>
+document.querySelectorAll('.toc a').forEach(function (a) {
+  a.addEventListener('click', function () { document.getElementById('tocDetails').open = false; });
+});
+</script>
 </body>
 </html>
