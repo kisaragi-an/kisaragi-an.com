@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUINAZIK ローマ字入力一覧 ── TuinazooKey</title>
+<style>
+  :root { --ink: #2b2622; --accent: #b03a2e; --paper: #faf8f4; --muted: #7a7268; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font-family: "Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho",serif;
+         line-height: 1.9; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+  header { text-align: center; }
+  header img { width: 130px; height: auto; }
+  h1 { font-size: 26px; letter-spacing: 0.06em; margin: 10px 0 4px; font-weight: 600; }
+  .sub { color: var(--muted); font-size: 15px; text-align: center; margin: 0 0 8px; }
+  .lead { font-size: 16px; margin: 20px 0; }
+  .gothic { font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif; font-weight: 700; }
+  h2 { font-size: 19px; letter-spacing: 0.06em; border-left: 4px solid var(--accent);
+       padding-left: 12px; margin: 40px 0 12px; }
+  .nav { font-size: 14px; line-height: 2.1; background: #fff; border: 1px solid #e7e0d4;
+         border-radius: 10px; padding: 14px 18px; margin: 18px 0; }
+  .nav a { color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .notes { font-size: 14.5px; background: #fff; border: 1px solid #e7e0d4; border-radius: 10px; padding: 14px 20px 6px; margin: 18px 0; }
+  .notes p { margin: 0 0 10px; }
+  .finder { width: 100%; font-size: 16px; padding: 10px 14px; border: 1px solid #d8d0c2;
+            border-radius: 999px; background: #fff; font-family: inherit; }
+  table.romaji { width: 100%; border-collapse: collapse; background: #fff; font-size: 15px; }
+  table.romaji td { border: 1px solid #e7e0d4; padding: 5px 12px; }
+  table.romaji td.in { width: 38%; font-family: "Menlo","Consolas",monospace; color: var(--accent); font-weight: 700; }
+  .back { text-align: center; margin-top: 48px; }
+  .back a { color: var(--accent); }
+  .note { color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="data:image/webp;base64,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" alt="SDついなちゃん">
+    <h1>TUINAZIK ローマ字入力一覧</h1>
+    <p class="sub">TuinazooKey 標準搭載の独自ローマ字テーブル（ver. 3.07・全1,347行）</p>
+  </header>
+  <p class="lead">TUINAZIK（ついなじく）は、高効率で覚えやすい打鍵方式「AZIK」を更に拡張した、TuinazooKey 独自のローマ字入力方式です。このページは、その全対応表です。「;」で「っ」が打てる基本の拡張から、記号・矢印・専門用語の短縮入力まで、全ての割り当てを載せています。<br>「AZIK」そのものをご存知ない方、より理解深めたい方は、考案者である木村清先生のサイトをご覧ください。<br>AZIK総合解説書：<a href="https://note.com/actbemu/n/n74f1c04c9a2e">https://note.com/actbemu/n/n74f1c04c9a2e</a></p>
+  <div class="notes">
+    <p>※ ○＋@ は、本家AZIKにない二重母音拡張「oi」になっています。<br>　例）k@：こい、t@：とい、x@：しょい、py@：ぴょい</p>
+    <p>※ @＋上段のキーは、基本的に指示代名詞です。<br>　@1〜4：このそのあのどの、@5〜8：これそれあれどれ、@9〜^：こちらそちらあちらどちら</p>
+    <p>※ デタラメに見える割り当てにも全て一定の法則性があります。 例）k:：かった、n:：なった<br>　例えば、○＋x には、逆説系の言葉を多く採用しています。 例）tx：ところが、dx：だけど</p>
+    <p>※ 特殊拡張もかなり多く採用しており、 例）jb：じぶん、ks：こそ、js：じょし、dr：である<br>　bf：場合 や、h;：本当 のように直接漢字を呼び出すものもあります。</p>
+    <p>※ 特殊すぎるものに関しては、お好きにカスタマイズしてくださって構いません。</p>
+  </div>
+  <div class="nav"><a href="#g-a">A（1）</a>　<a href="#g-b">B（57）</a>　<a href="#g-c">C（41）</a>　<a href="#g-d">D（125）</a>　<a href="#g-f">F（44）</a>　<a href="#g-g">G（56）</a>　<a href="#g-h">H（69）</a>　<a href="#g-j">J（34）</a>　<a href="#g-k">K（81）</a>　<a href="#g-l">L（48）</a>　<a href="#g-m">M（79）</a>　<a href="#g-n">N（77）</a>　<a href="#g-p">P（53）</a>　<a href="#g-q">Q（1）</a>　<a href="#g-r">R（66）</a>　<a href="#g-s">S（79）</a>　<a href="#g-t">T（120）</a>　<a href="#g-v">V（36）</a>　<a href="#g-w">W（36）</a>　<a href="#g-x">X（35）</a>　<a href="#g-y">Y（44）</a>　<a href="#g-z">Z（75）</a>　<a href="#g-sym">記号・その他（86）</a></div>
+  <input class="finder" id="finder" type="search" placeholder="絞り込み（例： tg、っ、→）">
+  <section id="g-a">
+    <h2 class="gothic">A の行</h2>
+    <table class="romaji">
+      <tr><td class="in">a</td><td class="out">あ</td></tr>
+    </table>
+  </section>
+  <section id="g-b">
+    <h2 class="gothic">B の行</h2>
+    <table class="romaji">
+      <tr><td class="in">b.</td><td class="out">ぶ</td></tr>
+      <tr><td class="in">b@</td><td class="out">ぼい</td></tr>
+      <tr><td class="in">ba</td><td class="out">ば</td></tr>
+      <tr><td class="in">bb</td><td class="out">ぶぶ</td></tr>
+      <tr><td class="in">bc</td><td class="out">べき</td></tr>
+      <tr><td class="in">bd</td><td class="out">べん</td></tr>
+      <tr><td class="in">be</td><td class="out">べ</td></tr>
+      <tr><td class="in">bf</td><td class="out">場合</td></tr>
+      <tr><td class="in">bg@</td><td class="out">びょい</td></tr>
+      <tr><td class="in">bga</td><td class="out">びゃ</td></tr>
+      <tr><td class="in">bgd</td><td class="out">びぇん</td></tr>
+      <tr><td class="in">bge</td><td class="out">びぇ</td></tr>
+      <tr><td class="in">bgh</td><td class="out">びゅー</td></tr>
+      <tr><td class="in">bgi</td><td class="out">びぃ</td></tr>
+      <tr><td class="in">bgn</td><td class="out">びゃん</td></tr>
+      <tr><td class="in">bgo</td><td class="out">びょ</td></tr>
+      <tr><td class="in">bgp</td><td class="out">びょう</td></tr>
+      <tr><td class="in">bgq</td><td class="out">びゃい</td></tr>
+      <tr><td class="in">bgu</td><td class="out">びゅ</td></tr>
+      <tr><td class="in">bgw</td><td class="out">びぇい</td></tr>
+      <tr><td class="in">bgz</td><td class="out">びゃん</td></tr>
+      <tr><td class="in">bg＠</td><td class="out">びょい</td></tr>
+      <tr><td class="in">bh</td><td class="out">ぶう</td></tr>
+      <tr><td class="in">bi</td><td class="out">び</td></tr>
+      <tr><td class="in">bj</td><td class="out">ぶん</td></tr>
+      <tr><td class="in">bk</td><td class="out">びん</td></tr>
+      <tr><td class="in">bl</td><td class="out">ぼん</td></tr>
+      <tr><td class="in">bn</td><td class="out">ばん</td></tr>
+      <tr><td class="in">bo</td><td class="out">ぼ</td></tr>
+      <tr><td class="in">bp</td><td class="out">ぼう</td></tr>
+      <tr><td class="in">bq</td><td class="out">ばい</td></tr>
+      <tr><td class="in">br</td><td class="out">ばら</td></tr>
+      <tr><td class="in">bs</td><td class="out">べし</td></tr>
+      <tr><td class="in">bt</td><td class="out">びと</td></tr>
+      <tr><td class="in">bu</td><td class="out">ぶ</td></tr>
+      <tr><td class="in">bw</td><td class="out">べい</td></tr>
+      <tr><td class="in">bx</td><td class="out">べい</td></tr>
+      <tr><td class="in">by@</td><td class="out">びょい</td></tr>
+      <tr><td class="in">bya</td><td class="out">びゃ</td></tr>
+      <tr><td class="in">byd</td><td class="out">びぇん</td></tr>
+      <tr><td class="in">bye</td><td class="out">びぇ</td></tr>
+      <tr><td class="in">byh</td><td class="out">びゅう</td></tr>
+      <tr><td class="in">byi</td><td class="out">びぃ</td></tr>
+      <tr><td class="in">byj</td><td class="out">びゅん</td></tr>
+      <tr><td class="in">byl</td><td class="out">びょん</td></tr>
+      <tr><td class="in">byn</td><td class="out">びゃん</td></tr>
+      <tr><td class="in">byo</td><td class="out">びょ</td></tr>
+      <tr><td class="in">byp</td><td class="out">びょう</td></tr>
+      <tr><td class="in">byq</td><td class="out">びゃい</td></tr>
+      <tr><td class="in">byu</td><td class="out">びゅ</td></tr>
+      <tr><td class="in">byw</td><td class="out">びぇい</td></tr>
+      <tr><td class="in">byz</td><td class="out">びゃん</td></tr>
+      <tr><td class="in">by＠</td><td class="out">びょい</td></tr>
+      <tr><td class="in">bz</td><td class="out">ばん</td></tr>
+      <tr><td class="in">b。</td><td class="out">ぶ</td></tr>
+      <tr><td class="in">b．</td><td class="out">ぶ</td></tr>
+      <tr><td class="in">b＠</td><td class="out">ぼい</td></tr>
+    </table>
+  </section>
+  <section id="g-c">
+    <h2 class="gothic">C の行</h2>
+    <table class="romaji">
+      <tr><td class="in">c@</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">c_</td><td class="out">きた</td></tr>
+      <tr><td class="in">ca</td><td class="out">ちゃ</td></tr>
+      <tr><td class="in">cc</td><td class="out">ちゃ</td></tr>
+      <tr><td class="in">cd</td><td class="out">ちぇん</td></tr>
+      <tr><td class="in">ce</td><td class="out">ちぇ</td></tr>
+      <tr><td class="in">cf</td><td class="out">ちぇ</td></tr>
+      <tr><td class="in">cg@</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">cga</td><td class="out">ちゃ</td></tr>
+      <tr><td class="in">cge</td><td class="out">ちぇ</td></tr>
+      <tr><td class="in">cgi</td><td class="out">ちぃ</td></tr>
+      <tr><td class="in">cgo</td><td class="out">ちょ</td></tr>
+      <tr><td class="in">cgt</td><td class="out">関しまして</td></tr>
+      <tr><td class="in">cgu</td><td class="out">ちゅ</td></tr>
+      <tr><td class="in">cg＠</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">ch</td><td class="out">ちゅう</td></tr>
+      <tr><td class="in">ci</td><td class="out">ち</td></tr>
+      <tr><td class="in">cj</td><td class="out">ちゅん</td></tr>
+      <tr><td class="in">ck</td><td class="out">ちん</td></tr>
+      <tr><td class="in">cl</td><td class="out">ちょん</td></tr>
+      <tr><td class="in">cm</td><td class="out">こま</td></tr>
+      <tr><td class="in">cn</td><td class="out">ちゃん</td></tr>
+      <tr><td class="in">co</td><td class="out">ちょ</td></tr>
+      <tr><td class="in">cp</td><td class="out">ちょう</td></tr>
+      <tr><td class="in">cq</td><td class="out">ちゃい</td></tr>
+      <tr><td class="in">cr</td><td class="out">くる</td></tr>
+      <tr><td class="in">ct</td><td class="out">きた</td></tr>
+      <tr><td class="in">cu</td><td class="out">ちゅ</td></tr>
+      <tr><td class="in">cv</td><td class="out">ちゃい</td></tr>
+      <tr><td class="in">cw</td><td class="out">ちぇい</td></tr>
+      <tr><td class="in">cx</td><td class="out">ちぇい</td></tr>
+      <tr><td class="in">cy@</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">cya</td><td class="out">ちゃ</td></tr>
+      <tr><td class="in">cye</td><td class="out">ちぇ</td></tr>
+      <tr><td class="in">cyi</td><td class="out">ちぃ</td></tr>
+      <tr><td class="in">cyo</td><td class="out">ちょ</td></tr>
+      <tr><td class="in">cyu</td><td class="out">ちゅ</td></tr>
+      <tr><td class="in">cy＠</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">cz</td><td class="out">ちゃん</td></tr>
+      <tr><td class="in">c＠</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">c＿</td><td class="out">きた</td></tr>
+    </table>
+  </section>
+  <section id="g-d">
+    <h2 class="gothic">D の行</h2>
+    <table class="romaji">
+      <tr><td class="in">d,</td><td class="out">だけ</td></tr>
+      <tr><td class="in">d.</td><td class="out">だけれど</td></tr>
+      <tr><td class="in">d/</td><td class="out">では</td></tr>
+      <tr><td class="in">d/@</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">d/a</td><td class="out">ぢゃ</td></tr>
+      <tr><td class="in">d/e</td><td class="out">ぢぇ</td></tr>
+      <tr><td class="in">d/h</td><td class="out">でゅー</td></tr>
+      <tr><td class="in">d/i</td><td class="out">でぃ</td></tr>
+      <tr><td class="in">d/j</td><td class="out">ぢゅん</td></tr>
+      <tr><td class="in">d/l</td><td class="out">ぢょん</td></tr>
+      <tr><td class="in">d/o</td><td class="out">ぢょ</td></tr>
+      <tr><td class="in">d/p</td><td class="out">ぢょう</td></tr>
+      <tr><td class="in">d/q</td><td class="out">ぢゃい</td></tr>
+      <tr><td class="in">d/u</td><td class="out">でゅ</td></tr>
+      <tr><td class="in">d/z</td><td class="out">ぢゃん</td></tr>
+      <tr><td class="in">d/＠</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">d:</td><td class="out">だった</td></tr>
+      <tr><td class="in">d;</td><td class="out">でき</td></tr>
+      <tr><td class="in">d@</td><td class="out">どい</td></tr>
+      <tr><td class="in">d]</td><td class="out">でした</td></tr>
+      <tr><td class="in">da</td><td class="out">だ</td></tr>
+      <tr><td class="in">db</td><td class="out">だけ</td></tr>
+      <tr><td class="in">dc,</td><td class="out">できません</td></tr>
+      <tr><td class="in">dc;</td><td class="out">どこの</td></tr>
+      <tr><td class="in">dc@</td><td class="out">でゅおい</td></tr>
+      <tr><td class="in">dcb</td><td class="out">できぬ</td></tr>
+      <tr><td class="in">dcd</td><td class="out">でき</td></tr>
+      <tr><td class="in">dce</td><td class="out">どこへ</td></tr>
+      <tr><td class="in">dcf</td><td class="out">できました</td></tr>
+      <tr><td class="in">dcg</td><td class="out">どこが</td></tr>
+      <tr><td class="in">dch</td><td class="out">どぅー</td></tr>
+      <tr><td class="in">dci</td><td class="out">でぃ</td></tr>
+      <tr><td class="in">dcj</td><td class="out">どぅん</td></tr>
+      <tr><td class="in">dck</td><td class="out">でぃん</td></tr>
+      <tr><td class="in">dcl</td><td class="out">どこに</td></tr>
+      <tr><td class="in">dcm</td><td class="out">できます</td></tr>
+      <tr><td class="in">dcn</td><td class="out">でゃん</td></tr>
+      <tr><td class="in">dco</td><td class="out">どこ</td></tr>
+      <tr><td class="in">dcp</td><td class="out">ぢょう</td></tr>
+      <tr><td class="in">dcr</td><td class="out">だから</td></tr>
+      <tr><td class="in">dct</td><td class="out">できた</td></tr>
+      <tr><td class="in">dcu</td><td class="out">どぅ</td></tr>
+      <tr><td class="in">dcv</td><td class="out">できない</td></tr>
+      <tr><td class="in">dcx</td><td class="out">できる</td></tr>
+      <tr><td class="in">dcy</td><td class="out">できる</td></tr>
+      <tr><td class="in">dc、</td><td class="out">できません</td></tr>
+      <tr><td class="in">dc，</td><td class="out">できません</td></tr>
+      <tr><td class="in">dc；</td><td class="out">どこの</td></tr>
+      <tr><td class="in">dc＠</td><td class="out">でゅおい</td></tr>
+      <tr><td class="in">dd</td><td class="out">でん</td></tr>
+      <tr><td class="in">de</td><td class="out">で</td></tr>
+      <tr><td class="in">df</td><td class="out">で</td></tr>
+      <tr><td class="in">dg</td><td class="out">だが</td></tr>
+      <tr><td class="in">dh</td><td class="out">づう</td></tr>
+      <tr><td class="in">di</td><td class="out">ぢ</td></tr>
+      <tr><td class="in">dj</td><td class="out">づん</td></tr>
+      <tr><td class="in">dk</td><td class="out">ぢん</td></tr>
+      <tr><td class="in">dl</td><td class="out">どん</td></tr>
+      <tr><td class="in">dm</td><td class="out">でも</td></tr>
+      <tr><td class="in">dn</td><td class="out">だん</td></tr>
+      <tr><td class="in">do</td><td class="out">ど</td></tr>
+      <tr><td class="in">dp</td><td class="out">どう</td></tr>
+      <tr><td class="in">dq</td><td class="out">だい</td></tr>
+      <tr><td class="in">dr</td><td class="out">である</td></tr>
+      <tr><td class="in">ds</td><td class="out">です</td></tr>
+      <tr><td class="in">dt</td><td class="out">だち</td></tr>
+      <tr><td class="in">du</td><td class="out">づ</td></tr>
+      <tr><td class="in">dv</td><td class="out">ぢゅう</td></tr>
+      <tr><td class="in">dw</td><td class="out">でい</td></tr>
+      <tr><td class="in">dx</td><td class="out">だけど</td></tr>
+      <tr><td class="in">dy</td><td class="out">でぃ</td></tr>
+      <tr><td class="in">dy@</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">dya</td><td class="out">ぢゃ</td></tr>
+      <tr><td class="in">dyd</td><td class="out">ぢぇん</td></tr>
+      <tr><td class="in">dye</td><td class="out">ぢぇ</td></tr>
+      <tr><td class="in">dyg</td><td class="out">ぢょう</td></tr>
+      <tr><td class="in">dyh</td><td class="out">ぢゅう</td></tr>
+      <tr><td class="in">dyj</td><td class="out">ぢゅん</td></tr>
+      <tr><td class="in">dyl</td><td class="out">ぢょん</td></tr>
+      <tr><td class="in">dyn</td><td class="out">ぢゃん</td></tr>
+      <tr><td class="in">dyo</td><td class="out">ぢょ</td></tr>
+      <tr><td class="in">dyp</td><td class="out">ぢょう</td></tr>
+      <tr><td class="in">dyq</td><td class="out">ぢゃい</td></tr>
+      <tr><td class="in">dyu</td><td class="out">ぢゅ</td></tr>
+      <tr><td class="in">dyw</td><td class="out">ぢぇい</td></tr>
+      <tr><td class="in">dyz</td><td class="out">ぢゃん</td></tr>
+      <tr><td class="in">dy＠</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">dz</td><td class="out">だん</td></tr>
+      <tr><td class="in">d、</td><td class="out">だけ</td></tr>
+      <tr><td class="in">d。</td><td class="out">だけれど</td></tr>
+      <tr><td class="in">d」</td><td class="out">でした</td></tr>
+      <tr><td class="in">d・</td><td class="out">では</td></tr>
+      <tr><td class="in">d・@</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">d・a</td><td class="out">ぢゃ</td></tr>
+      <tr><td class="in">d・e</td><td class="out">ぢぇ</td></tr>
+      <tr><td class="in">d・h</td><td class="out">でゅー</td></tr>
+      <tr><td class="in">d・i</td><td class="out">でぃ</td></tr>
+      <tr><td class="in">d・j</td><td class="out">ぢゅん</td></tr>
+      <tr><td class="in">d・l</td><td class="out">ぢょん</td></tr>
+      <tr><td class="in">d・o</td><td class="out">ぢょ</td></tr>
+      <tr><td class="in">d・p</td><td class="out">ぢょう</td></tr>
+      <tr><td class="in">d・q</td><td class="out">ぢゃい</td></tr>
+      <tr><td class="in">d・u</td><td class="out">でゅ</td></tr>
+      <tr><td class="in">d・z</td><td class="out">ぢゃん</td></tr>
+      <tr><td class="in">d・＠</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">d，</td><td class="out">だけ</td></tr>
+      <tr><td class="in">d．</td><td class="out">だけれど</td></tr>
+      <tr><td class="in">d／</td><td class="out">では</td></tr>
+      <tr><td class="in">d／@</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">d／a</td><td class="out">ぢゃ</td></tr>
+      <tr><td class="in">d／e</td><td class="out">ぢぇ</td></tr>
+      <tr><td class="in">d／h</td><td class="out">でゅー</td></tr>
+      <tr><td class="in">d／i</td><td class="out">でぃ</td></tr>
+      <tr><td class="in">d／j</td><td class="out">ぢゅん</td></tr>
+      <tr><td class="in">d／l</td><td class="out">ぢょん</td></tr>
+      <tr><td class="in">d／o</td><td class="out">ぢょ</td></tr>
+      <tr><td class="in">d／p</td><td class="out">ぢょう</td></tr>
+      <tr><td class="in">d／q</td><td class="out">ぢゃい</td></tr>
+      <tr><td class="in">d／u</td><td class="out">でゅ</td></tr>
+      <tr><td class="in">d／z</td><td class="out">ぢゃん</td></tr>
+      <tr><td class="in">d／＠</td><td class="out">ぢょい</td></tr>
+      <tr><td class="in">d：</td><td class="out">だった</td></tr>
+      <tr><td class="in">d；</td><td class="out">でき</td></tr>
+      <tr><td class="in">d＠</td><td class="out">どい</td></tr>
+      <tr><td class="in">d］</td><td class="out">でした</td></tr>
+    </table>
+  </section>
+  <section id="g-f">
+    <h2 class="gothic">F の行</h2>
+    <table class="romaji">
+      <tr><td class="in">f:</td><td class="out">ふわわわわ</td></tr>
+      <tr><td class="in">f@</td><td class="out">ふぉい</td></tr>
+      <tr><td class="in">fa</td><td class="out">ふぁ</td></tr>
+      <tr><td class="in">fb</td><td class="out">ふぁぼ</td></tr>
+      <tr><td class="in">fc</td><td class="out">ふく</td></tr>
+      <tr><td class="in">fd</td><td class="out">ふぇん</td></tr>
+      <tr><td class="in">fe</td><td class="out">ふぇ</td></tr>
+      <tr><td class="in">ff</td><td class="out">ふふ</td></tr>
+      <tr><td class="in">fg@</td><td class="out">ふょい</td></tr>
+      <tr><td class="in">fga</td><td class="out">ふゃ</td></tr>
+      <tr><td class="in">fge</td><td class="out">ふぇ</td></tr>
+      <tr><td class="in">fgi</td><td class="out">ふぃ</td></tr>
+      <tr><td class="in">fgj</td><td class="out">ふゅん</td></tr>
+      <tr><td class="in">fgl</td><td class="out">ふょん</td></tr>
+      <tr><td class="in">fgn</td><td class="out">ふゃん</td></tr>
+      <tr><td class="in">fgo</td><td class="out">ふょ</td></tr>
+      <tr><td class="in">fgu</td><td class="out">ふゅ</td></tr>
+      <tr><td class="in">fg＠</td><td class="out">ふょい</td></tr>
+      <tr><td class="in">fh</td><td class="out">ふう</td></tr>
+      <tr><td class="in">fi</td><td class="out">ふぃ</td></tr>
+      <tr><td class="in">fj</td><td class="out">ふん</td></tr>
+      <tr><td class="in">fk</td><td class="out">ふぃん</td></tr>
+      <tr><td class="in">fl</td><td class="out">ふぉん</td></tr>
+      <tr><td class="in">fm</td><td class="out">ふむ</td></tr>
+      <tr><td class="in">fn</td><td class="out">ふぁん</td></tr>
+      <tr><td class="in">fo</td><td class="out">ふぉ</td></tr>
+      <tr><td class="in">fp</td><td class="out">ふぉー</td></tr>
+      <tr><td class="in">fq</td><td class="out">ふぁい</td></tr>
+      <tr><td class="in">fr</td><td class="out">ふる</td></tr>
+      <tr><td class="in">fs</td><td class="out">ふぁい</td></tr>
+      <tr><td class="in">fu</td><td class="out">ふ</td></tr>
+      <tr><td class="in">fv</td><td class="out">ふゅー</td></tr>
+      <tr><td class="in">fw</td><td class="out">ふぇい</td></tr>
+      <tr><td class="in">fya</td><td class="out">ふゃ</td></tr>
+      <tr><td class="in">fye</td><td class="out">ふぇ</td></tr>
+      <tr><td class="in">fyi</td><td class="out">ふぃ</td></tr>
+      <tr><td class="in">fyj</td><td class="out">ふゅん</td></tr>
+      <tr><td class="in">fyl</td><td class="out">ふょん</td></tr>
+      <tr><td class="in">fyn</td><td class="out">ふゃん</td></tr>
+      <tr><td class="in">fyo</td><td class="out">ふょ</td></tr>
+      <tr><td class="in">fyu</td><td class="out">ふゅ</td></tr>
+      <tr><td class="in">fz</td><td class="out">ふぁん</td></tr>
+      <tr><td class="in">f：</td><td class="out">ふわわわわ</td></tr>
+      <tr><td class="in">f＠</td><td class="out">ふぉい</td></tr>
+    </table>
+  </section>
+  <section id="g-g">
+    <h2 class="gothic">G の行</h2>
+    <table class="romaji">
+      <tr><td class="in">g:</td><td class="out">ぐる</td></tr>
+      <tr><td class="in">g;</td><td class="out">がた</td></tr>
+      <tr><td class="in">g@</td><td class="out">ごい</td></tr>
+      <tr><td class="in">ga</td><td class="out">が</td></tr>
+      <tr><td class="in">gd</td><td class="out">げん</td></tr>
+      <tr><td class="in">ge</td><td class="out">げ</td></tr>
+      <tr><td class="in">gg@</td><td class="out">ぎょい</td></tr>
+      <tr><td class="in">gga</td><td class="out">ぎゃ</td></tr>
+      <tr><td class="in">ggd</td><td class="out">ぎぇん</td></tr>
+      <tr><td class="in">gge</td><td class="out">ぎぇ</td></tr>
+      <tr><td class="in">ggh</td><td class="out">ぎゅう</td></tr>
+      <tr><td class="in">ggi</td><td class="out">ぎぃ</td></tr>
+      <tr><td class="in">ggj</td><td class="out">ぎゅん</td></tr>
+      <tr><td class="in">ggl</td><td class="out">ぎょん</td></tr>
+      <tr><td class="in">ggn</td><td class="out">ぎゃん</td></tr>
+      <tr><td class="in">ggo</td><td class="out">ぎょ</td></tr>
+      <tr><td class="in">ggp</td><td class="out">ぎょう</td></tr>
+      <tr><td class="in">ggq</td><td class="out">ぎゃい</td></tr>
+      <tr><td class="in">ggu</td><td class="out">ぎゅ</td></tr>
+      <tr><td class="in">ggw</td><td class="out">ぎぇい</td></tr>
+      <tr><td class="in">ggz</td><td class="out">ぎゃん</td></tr>
+      <tr><td class="in">gg＠</td><td class="out">ぎょい</td></tr>
+      <tr><td class="in">gh</td><td class="out">ぐう</td></tr>
+      <tr><td class="in">gi</td><td class="out">ぎ</td></tr>
+      <tr><td class="in">gj</td><td class="out">ぐん</td></tr>
+      <tr><td class="in">gk</td><td class="out">ぎん</td></tr>
+      <tr><td class="in">gl</td><td class="out">ごん</td></tr>
+      <tr><td class="in">gm</td><td class="out">ごま</td></tr>
+      <tr><td class="in">gn</td><td class="out">がん</td></tr>
+      <tr><td class="in">go</td><td class="out">ご</td></tr>
+      <tr><td class="in">gp</td><td class="out">ごう</td></tr>
+      <tr><td class="in">gq</td><td class="out">がい</td></tr>
+      <tr><td class="in">gr</td><td class="out">がら</td></tr>
+      <tr><td class="in">gt</td><td class="out">ごと</td></tr>
+      <tr><td class="in">gu</td><td class="out">ぐ</td></tr>
+      <tr><td class="in">gw</td><td class="out">げい</td></tr>
+      <tr><td class="in">gy@</td><td class="out">ぎょい</td></tr>
+      <tr><td class="in">gya</td><td class="out">ぎゃ</td></tr>
+      <tr><td class="in">gyd</td><td class="out">ぎぇん</td></tr>
+      <tr><td class="in">gye</td><td class="out">ぎぇ</td></tr>
+      <tr><td class="in">gyh</td><td class="out">ぎゅう</td></tr>
+      <tr><td class="in">gyi</td><td class="out">ぎぃ</td></tr>
+      <tr><td class="in">gyj</td><td class="out">ぎゅん</td></tr>
+      <tr><td class="in">gyl</td><td class="out">ぎょん</td></tr>
+      <tr><td class="in">gyn</td><td class="out">ぎゃん</td></tr>
+      <tr><td class="in">gyo</td><td class="out">ぎょ</td></tr>
+      <tr><td class="in">gyp</td><td class="out">ぎょう</td></tr>
+      <tr><td class="in">gyq</td><td class="out">ぎゃい</td></tr>
+      <tr><td class="in">gyu</td><td class="out">ぎゅ</td></tr>
+      <tr><td class="in">gyw</td><td class="out">ぎぇい</td></tr>
+      <tr><td class="in">gyz</td><td class="out">ぎゃん</td></tr>
+      <tr><td class="in">gy＠</td><td class="out">ぎょい</td></tr>
+      <tr><td class="in">gz</td><td class="out">がん</td></tr>
+      <tr><td class="in">g：</td><td class="out">ぐる</td></tr>
+      <tr><td class="in">g；</td><td class="out">がた</td></tr>
+      <tr><td class="in">g＠</td><td class="out">ごい</td></tr>
+    </table>
+  </section>
+  <section id="g-h">
+    <h2 class="gothic">H の行</h2>
+    <table class="romaji">
+      <tr><td class="in">h/</td><td class="out">はーと</td></tr>
+      <tr><td class="in">h:</td><td class="out">ほんま</td></tr>
+      <tr><td class="in">h;</td><td class="out">本当</td></tr>
+      <tr><td class="in">h@</td><td class="out">ほい</td></tr>
+      <tr><td class="in">h]</td><td class="out">ほんまに</td></tr>
+      <tr><td class="in">h_</td><td class="out">方相氏</td></tr>
+      <tr><td class="in">ha</td><td class="out">は</td></tr>
+      <tr><td class="in">hb</td><td class="out">はば</td></tr>
+      <tr><td class="in">hd</td><td class="out">へん</td></tr>
+      <tr><td class="in">he</td><td class="out">へ</td></tr>
+      <tr><td class="in">hf</td><td class="out">ふ</td></tr>
+      <tr><td class="in">hg@</td><td class="out">ひょい</td></tr>
+      <tr><td class="in">hga</td><td class="out">ひゃ</td></tr>
+      <tr><td class="in">hgd</td><td class="out">ひぇん</td></tr>
+      <tr><td class="in">hge</td><td class="out">ひぇ</td></tr>
+      <tr><td class="in">hgh</td><td class="out">ひゅー</td></tr>
+      <tr><td class="in">hgi</td><td class="out">ひぃ</td></tr>
+      <tr><td class="in">hgj</td><td class="out">ひゅん</td></tr>
+      <tr><td class="in">hgk</td><td class="out">ひ〜ん</td></tr>
+      <tr><td class="in">hgl</td><td class="out">ひょん</td></tr>
+      <tr><td class="in">hgn</td><td class="out">ひゃん</td></tr>
+      <tr><td class="in">hgo</td><td class="out">ひょ</td></tr>
+      <tr><td class="in">hgp</td><td class="out">ひょう</td></tr>
+      <tr><td class="in">hgq</td><td class="out">ひゃい</td></tr>
+      <tr><td class="in">hgu</td><td class="out">ひゅ</td></tr>
+      <tr><td class="in">hgw</td><td class="out">ひぇい</td></tr>
+      <tr><td class="in">hgz</td><td class="out">ひゃん</td></tr>
+      <tr><td class="in">hg＠</td><td class="out">ひょい</td></tr>
+      <tr><td class="in">hh</td><td class="out">ふう</td></tr>
+      <tr><td class="in">hi</td><td class="out">ひ</td></tr>
+      <tr><td class="in">hj</td><td class="out">ふん</td></tr>
+      <tr><td class="in">hk</td><td class="out">ひん</td></tr>
+      <tr><td class="in">hl</td><td class="out">ほん</td></tr>
+      <tr><td class="in">hm</td><td class="out">ほんま</td></tr>
+      <tr><td class="in">hn</td><td class="out">はん</td></tr>
+      <tr><td class="in">ho</td><td class="out">ほ</td></tr>
+      <tr><td class="in">hp</td><td class="out">ほう</td></tr>
+      <tr><td class="in">hq</td><td class="out">はい</td></tr>
+      <tr><td class="in">hr</td><td class="out">はら</td></tr>
+      <tr><td class="in">hs</td><td class="out">ほし</td></tr>
+      <tr><td class="in">ht</td><td class="out">ひと</td></tr>
+      <tr><td class="in">hu</td><td class="out">ふ</td></tr>
+      <tr><td class="in">hw</td><td class="out">へい</td></tr>
+      <tr><td class="in">hx</td><td class="out">方相氏</td></tr>
+      <tr><td class="in">hy@</td><td class="out">ひょい</td></tr>
+      <tr><td class="in">hya</td><td class="out">ひゃ</td></tr>
+      <tr><td class="in">hyd</td><td class="out">ひぇん</td></tr>
+      <tr><td class="in">hye</td><td class="out">ひぇ</td></tr>
+      <tr><td class="in">hyh</td><td class="out">ひゅう</td></tr>
+      <tr><td class="in">hyi</td><td class="out">ひぃ</td></tr>
+      <tr><td class="in">hyk</td><td class="out">ひぃ〜ん</td></tr>
+      <tr><td class="in">hyl</td><td class="out">ひょん</td></tr>
+      <tr><td class="in">hyn</td><td class="out">ひゃん</td></tr>
+      <tr><td class="in">hyo</td><td class="out">ひょ</td></tr>
+      <tr><td class="in">hyp</td><td class="out">ひょう</td></tr>
+      <tr><td class="in">hyq</td><td class="out">ひゃい</td></tr>
+      <tr><td class="in">hyu</td><td class="out">ひゅ</td></tr>
+      <tr><td class="in">hyw</td><td class="out">ひぇい</td></tr>
+      <tr><td class="in">hyz</td><td class="out">ひゃん</td></tr>
+      <tr><td class="in">hy＠</td><td class="out">ひょい</td></tr>
+      <tr><td class="in">hz</td><td class="out">はん</td></tr>
+      <tr><td class="in">h」</td><td class="out">ほんまに</td></tr>
+      <tr><td class="in">h・</td><td class="out">はーと</td></tr>
+      <tr><td class="in">h／</td><td class="out">はーと</td></tr>
+      <tr><td class="in">h：</td><td class="out">ほんま</td></tr>
+      <tr><td class="in">h；</td><td class="out">本当</td></tr>
+      <tr><td class="in">h＠</td><td class="out">ほい</td></tr>
+      <tr><td class="in">h］</td><td class="out">ほんまに</td></tr>
+      <tr><td class="in">h＿</td><td class="out">方相氏</td></tr>
+    </table>
+  </section>
+  <section id="g-j">
+    <h2 class="gothic">J の行</h2>
+    <table class="romaji">
+      <tr><td class="in">j@</td><td class="out">じょい</td></tr>
+      <tr><td class="in">ja</td><td class="out">じゃ</td></tr>
+      <tr><td class="in">jb</td><td class="out">じぶん</td></tr>
+      <tr><td class="in">jd</td><td class="out">じぇん</td></tr>
+      <tr><td class="in">je</td><td class="out">じぇ</td></tr>
+      <tr><td class="in">jf</td><td class="out">じゅ</td></tr>
+      <tr><td class="in">jg</td><td class="out">じょう</td></tr>
+      <tr><td class="in">jh</td><td class="out">じゅう</td></tr>
+      <tr><td class="in">ji</td><td class="out">じ</td></tr>
+      <tr><td class="in">jj</td><td class="out">じゅん</td></tr>
+      <tr><td class="in">jk</td><td class="out">じん</td></tr>
+      <tr><td class="in">jl</td><td class="out">じょん</td></tr>
+      <tr><td class="in">jn</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">jo</td><td class="out">じょ</td></tr>
+      <tr><td class="in">jp</td><td class="out">じょう</td></tr>
+      <tr><td class="in">jq</td><td class="out">じゃい</td></tr>
+      <tr><td class="in">jr</td><td class="out">じる</td></tr>
+      <tr><td class="in">js</td><td class="out">じょし</td></tr>
+      <tr><td class="in">jt</td><td class="out">じゅつ</td></tr>
+      <tr><td class="in">ju</td><td class="out">じゅ</td></tr>
+      <tr><td class="in">jv</td><td class="out">じゅう</td></tr>
+      <tr><td class="in">jw</td><td class="out">じぇい</td></tr>
+      <tr><td class="in">jy@</td><td class="out">じよい</td></tr>
+      <tr><td class="in">jya</td><td class="out">じや</td></tr>
+      <tr><td class="in">jyd</td><td class="out">じえん</td></tr>
+      <tr><td class="in">jye</td><td class="out">じえ</td></tr>
+      <tr><td class="in">jyi</td><td class="out">じぃ</td></tr>
+      <tr><td class="in">jyl</td><td class="out">じおん</td></tr>
+      <tr><td class="in">jyo</td><td class="out">じよ</td></tr>
+      <tr><td class="in">jyu</td><td class="out">じゆう</td></tr>
+      <tr><td class="in">jyw</td><td class="out">じえい</td></tr>
+      <tr><td class="in">jy＠</td><td class="out">じよい</td></tr>
+      <tr><td class="in">jz</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">j＠</td><td class="out">じょい</td></tr>
+    </table>
+  </section>
+  <section id="g-k">
+    <h2 class="gothic">K の行</h2>
+    <table class="romaji">
+      <tr><td class="in">k,</td><td class="out">かな</td></tr>
+      <tr><td class="in">k.</td><td class="out">きかく</td></tr>
+      <tr><td class="in">k/</td><td class="out">きた</td></tr>
+      <tr><td class="in">k:</td><td class="out">かった</td></tr>
+      <tr><td class="in">k;</td><td class="out">かた</td></tr>
+      <tr><td class="in">k@</td><td class="out">こい</td></tr>
+      <tr><td class="in">k[</td><td class="out">如月追儺</td></tr>
+      <tr><td class="in">k]</td><td class="out">如月追儺祭</td></tr>
+      <tr><td class="in">k_</td><td class="out">如月庵</td></tr>
+      <tr><td class="in">ka</td><td class="out">か</td></tr>
+      <tr><td class="in">kb</td><td class="out">かぶ</td></tr>
+      <tr><td class="in">kc</td><td class="out">けれど</td></tr>
+      <tr><td class="in">kd</td><td class="out">けん</td></tr>
+      <tr><td class="in">ke</td><td class="out">け</td></tr>
+      <tr><td class="in">kf</td><td class="out">き</td></tr>
+      <tr><td class="in">kg@</td><td class="out">きょい</td></tr>
+      <tr><td class="in">kga</td><td class="out">きゃ</td></tr>
+      <tr><td class="in">kgd</td><td class="out">きぇん</td></tr>
+      <tr><td class="in">kge</td><td class="out">きぇ</td></tr>
+      <tr><td class="in">kgh</td><td class="out">きゅー</td></tr>
+      <tr><td class="in">kgi</td><td class="out">きぃ</td></tr>
+      <tr><td class="in">kgk</td><td class="out">企画</td></tr>
+      <tr><td class="in">kgl</td><td class="out">きょん</td></tr>
+      <tr><td class="in">kgn</td><td class="out">きゃん</td></tr>
+      <tr><td class="in">kgo</td><td class="out">きょ</td></tr>
+      <tr><td class="in">kgp</td><td class="out">きょう</td></tr>
+      <tr><td class="in">kgq</td><td class="out">きゃい</td></tr>
+      <tr><td class="in">kgr</td><td class="out">こちら</td></tr>
+      <tr><td class="in">kgt</td><td class="out">関して</td></tr>
+      <tr><td class="in">kgu</td><td class="out">きゅ</td></tr>
+      <tr><td class="in">kgw</td><td class="out">きぇい</td></tr>
+      <tr><td class="in">kgz</td><td class="out">きゃん</td></tr>
+      <tr><td class="in">kg＠</td><td class="out">きょい</td></tr>
+      <tr><td class="in">kh</td><td class="out">くう</td></tr>
+      <tr><td class="in">ki</td><td class="out">き</td></tr>
+      <tr><td class="in">kj</td><td class="out">くん</td></tr>
+      <tr><td class="in">kk</td><td class="out">きん</td></tr>
+      <tr><td class="in">kl</td><td class="out">こん</td></tr>
+      <tr><td class="in">km</td><td class="out">かも</td></tr>
+      <tr><td class="in">kn</td><td class="out">かん</td></tr>
+      <tr><td class="in">ko</td><td class="out">こ</td></tr>
+      <tr><td class="in">kp</td><td class="out">こう</td></tr>
+      <tr><td class="in">kq</td><td class="out">かい</td></tr>
+      <tr><td class="in">kr</td><td class="out">から</td></tr>
+      <tr><td class="in">ks</td><td class="out">こそ</td></tr>
+      <tr><td class="in">kt</td><td class="out">こと</td></tr>
+      <tr><td class="in">ku</td><td class="out">く</td></tr>
+      <tr><td class="in">kv</td><td class="out">きん</td></tr>
+      <tr><td class="in">kw</td><td class="out">けい</td></tr>
+      <tr><td class="in">kx</td><td class="out">けど</td></tr>
+      <tr><td class="in">ky@</td><td class="out">きょうい</td></tr>
+      <tr><td class="in">kya</td><td class="out">きゃ</td></tr>
+      <tr><td class="in">kyd</td><td class="out">きぇん</td></tr>
+      <tr><td class="in">kye</td><td class="out">きぇ</td></tr>
+      <tr><td class="in">kyh</td><td class="out">きゅう</td></tr>
+      <tr><td class="in">kyi</td><td class="out">きぃ</td></tr>
+      <tr><td class="in">kyj</td><td class="out">きゅん</td></tr>
+      <tr><td class="in">kyl</td><td class="out">きょん</td></tr>
+      <tr><td class="in">kyn</td><td class="out">きゃん</td></tr>
+      <tr><td class="in">kyo</td><td class="out">きょ</td></tr>
+      <tr><td class="in">kyp</td><td class="out">きょう</td></tr>
+      <tr><td class="in">kyq</td><td class="out">きゃい</td></tr>
+      <tr><td class="in">kyu</td><td class="out">きゅ</td></tr>
+      <tr><td class="in">kyw</td><td class="out">きぇい</td></tr>
+      <tr><td class="in">kyz</td><td class="out">きゃん</td></tr>
+      <tr><td class="in">ky＠</td><td class="out">きょうい</td></tr>
+      <tr><td class="in">kz</td><td class="out">かん</td></tr>
+      <tr><td class="in">k、</td><td class="out">かな</td></tr>
+      <tr><td class="in">k。</td><td class="out">きかく</td></tr>
+      <tr><td class="in">k「</td><td class="out">如月追儺</td></tr>
+      <tr><td class="in">k」</td><td class="out">如月追儺祭</td></tr>
+      <tr><td class="in">k・</td><td class="out">きた</td></tr>
+      <tr><td class="in">k，</td><td class="out">かな</td></tr>
+      <tr><td class="in">k．</td><td class="out">きかく</td></tr>
+      <tr><td class="in">k／</td><td class="out">きた</td></tr>
+      <tr><td class="in">k：</td><td class="out">かった</td></tr>
+      <tr><td class="in">k；</td><td class="out">かた</td></tr>
+      <tr><td class="in">k＠</td><td class="out">こい</td></tr>
+      <tr><td class="in">k［</td><td class="out">如月追儺</td></tr>
+      <tr><td class="in">k］</td><td class="out">如月追儺祭</td></tr>
+      <tr><td class="in">k＿</td><td class="out">如月庵</td></tr>
+    </table>
+  </section>
+  <section id="g-l">
+    <h2 class="gothic">L の行</h2>
+    <table class="romaji">
+      <tr><td class="in">l@</td><td class="out">ぉい</td></tr>
+      <tr><td class="in">la</td><td class="out">ぁ</td></tr>
+      <tr><td class="in">ld</td><td class="out">ぇん</td></tr>
+      <tr><td class="in">le</td><td class="out">ぇ</td></tr>
+      <tr><td class="in">lg@</td><td class="out">ぉい</td></tr>
+      <tr><td class="in">lga</td><td class="out">ゃ</td></tr>
+      <tr><td class="in">lge</td><td class="out">ぇ</td></tr>
+      <tr><td class="in">lgh</td><td class="out">ゅう</td></tr>
+      <tr><td class="in">lgi</td><td class="out">ぃ</td></tr>
+      <tr><td class="in">lgj</td><td class="out">ゅん</td></tr>
+      <tr><td class="in">lgl</td><td class="out">ょん</td></tr>
+      <tr><td class="in">lgn</td><td class="out">ゃん</td></tr>
+      <tr><td class="in">lgo</td><td class="out">ょ</td></tr>
+      <tr><td class="in">lgp</td><td class="out">ょう</td></tr>
+      <tr><td class="in">lgq</td><td class="out">ゃい</td></tr>
+      <tr><td class="in">lgu</td><td class="out">ゅ</td></tr>
+      <tr><td class="in">lgz</td><td class="out">ゃん</td></tr>
+      <tr><td class="in">lg＠</td><td class="out">ぉい</td></tr>
+      <tr><td class="in">lh</td><td class="out">ぅう</td></tr>
+      <tr><td class="in">li</td><td class="out">ぃ</td></tr>
+      <tr><td class="in">lj</td><td class="out">ぅん</td></tr>
+      <tr><td class="in">lka</td><td class="out">ヵ</td></tr>
+      <tr><td class="in">lke</td><td class="out">ヶ</td></tr>
+      <tr><td class="in">ll</td><td class="out">ぉん</td></tr>
+      <tr><td class="in">lo</td><td class="out">ぉ</td></tr>
+      <tr><td class="in">lp</td><td class="out">ぉう</td></tr>
+      <tr><td class="in">lq</td><td class="out">ぁい</td></tr>
+      <tr><td class="in">ltsu</td><td class="out">っっ</td></tr>
+      <tr><td class="in">ltu</td><td class="out">っ</td></tr>
+      <tr><td class="in">lu</td><td class="out">ぅ</td></tr>
+      <tr><td class="in">lw</td><td class="out">ぇい</td></tr>
+      <tr><td class="in">lwa</td><td class="out">ゎ</td></tr>
+      <tr><td class="in">ly@</td><td class="out">ぉい</td></tr>
+      <tr><td class="in">lya</td><td class="out">ゃ</td></tr>
+      <tr><td class="in">lye</td><td class="out">ぇ</td></tr>
+      <tr><td class="in">lyh</td><td class="out">ゅう</td></tr>
+      <tr><td class="in">lyi</td><td class="out">ぃ</td></tr>
+      <tr><td class="in">lyj</td><td class="out">ゅん</td></tr>
+      <tr><td class="in">lyl</td><td class="out">ょん</td></tr>
+      <tr><td class="in">lyn</td><td class="out">ゃん</td></tr>
+      <tr><td class="in">lyo</td><td class="out">ょ</td></tr>
+      <tr><td class="in">lyp</td><td class="out">ょう</td></tr>
+      <tr><td class="in">lyq</td><td class="out">ゃい</td></tr>
+      <tr><td class="in">lyu</td><td class="out">ゅ</td></tr>
+      <tr><td class="in">lyz</td><td class="out">ゃん</td></tr>
+      <tr><td class="in">ly＠</td><td class="out">ぉい</td></tr>
+      <tr><td class="in">lz</td><td class="out">ぁん</td></tr>
+      <tr><td class="in">l＠</td><td class="out">ぉい</td></tr>
+    </table>
+  </section>
+  <section id="g-m">
+    <h2 class="gothic">M の行</h2>
+    <table class="romaji">
+      <tr><td class="in">m,</td><td class="out">まだ</td></tr>
+      <tr><td class="in">m.</td><td class="out">もっと</td></tr>
+      <tr><td class="in">m/</td><td class="out">めちゃ</td></tr>
+      <tr><td class="in">m5</td><td class="out">みた</td></tr>
+      <tr><td class="in">m:</td><td class="out">ません</td></tr>
+      <tr><td class="in">m;</td><td class="out">ました</td></tr>
+      <tr><td class="in">m@</td><td class="out">もい</td></tr>
+      <tr><td class="in">m\</td><td class="out">もろ</td></tr>
+      <tr><td class="in">m_</td><td class="out">めっちゃ</td></tr>
+      <tr><td class="in">ma</td><td class="out">ま</td></tr>
+      <tr><td class="in">mb</td><td class="out">まして</td></tr>
+      <tr><td class="in">mc</td><td class="out">まことに</td></tr>
+      <tr><td class="in">md</td><td class="out">めん</td></tr>
+      <tr><td class="in">me</td><td class="out">め</td></tr>
+      <tr><td class="in">mf</td><td class="out">む</td></tr>
+      <tr><td class="in">mg@</td><td class="out">みょい</td></tr>
+      <tr><td class="in">mga</td><td class="out">みゃ</td></tr>
+      <tr><td class="in">mgd</td><td class="out">みぇん</td></tr>
+      <tr><td class="in">mge</td><td class="out">みぇ</td></tr>
+      <tr><td class="in">mgg</td><td class="out">みょう</td></tr>
+      <tr><td class="in">mgh</td><td class="out">みゅー</td></tr>
+      <tr><td class="in">mgi</td><td class="out">みぃ</td></tr>
+      <tr><td class="in">mgj</td><td class="out">みゅん</td></tr>
+      <tr><td class="in">mgl</td><td class="out">みょん</td></tr>
+      <tr><td class="in">mgn</td><td class="out">みゃん</td></tr>
+      <tr><td class="in">mgo</td><td class="out">みょ</td></tr>
+      <tr><td class="in">mgp</td><td class="out">みょう</td></tr>
+      <tr><td class="in">mgq</td><td class="out">みゃい</td></tr>
+      <tr><td class="in">mgu</td><td class="out">みゅ</td></tr>
+      <tr><td class="in">mgw</td><td class="out">みぇい</td></tr>
+      <tr><td class="in">mgz</td><td class="out">みゃん</td></tr>
+      <tr><td class="in">mg＠</td><td class="out">みょい</td></tr>
+      <tr><td class="in">mh</td><td class="out">むう</td></tr>
+      <tr><td class="in">mi</td><td class="out">み</td></tr>
+      <tr><td class="in">mj</td><td class="out">むん</td></tr>
+      <tr><td class="in">mk</td><td class="out">みん</td></tr>
+      <tr><td class="in">ml</td><td class="out">もん</td></tr>
+      <tr><td class="in">mm</td><td class="out">むむ</td></tr>
+      <tr><td class="in">mn</td><td class="out">もの</td></tr>
+      <tr><td class="in">mo</td><td class="out">も</td></tr>
+      <tr><td class="in">mp</td><td class="out">もう</td></tr>
+      <tr><td class="in">mq</td><td class="out">まい</td></tr>
+      <tr><td class="in">mr</td><td class="out">まる</td></tr>
+      <tr><td class="in">ms</td><td class="out">ます</td></tr>
+      <tr><td class="in">mt</td><td class="out">また</td></tr>
+      <tr><td class="in">mu</td><td class="out">む</td></tr>
+      <tr><td class="in">mv</td><td class="out">むん</td></tr>
+      <tr><td class="in">mw</td><td class="out">めい</td></tr>
+      <tr><td class="in">mx</td><td class="out">ましたが</td></tr>
+      <tr><td class="in">my@</td><td class="out">みょい</td></tr>
+      <tr><td class="in">mya</td><td class="out">みゃ</td></tr>
+      <tr><td class="in">myd</td><td class="out">みぇん</td></tr>
+      <tr><td class="in">mye</td><td class="out">みぇ</td></tr>
+      <tr><td class="in">myh</td><td class="out">みゅう</td></tr>
+      <tr><td class="in">myi</td><td class="out">みぃ</td></tr>
+      <tr><td class="in">myj</td><td class="out">みゅん</td></tr>
+      <tr><td class="in">myl</td><td class="out">みょん</td></tr>
+      <tr><td class="in">myn</td><td class="out">みゃん</td></tr>
+      <tr><td class="in">myo</td><td class="out">みょ</td></tr>
+      <tr><td class="in">myp</td><td class="out">みょう</td></tr>
+      <tr><td class="in">myq</td><td class="out">みゃい</td></tr>
+      <tr><td class="in">myu</td><td class="out">みゅ</td></tr>
+      <tr><td class="in">myw</td><td class="out">みぇい</td></tr>
+      <tr><td class="in">myz</td><td class="out">みゃん</td></tr>
+      <tr><td class="in">my＠</td><td class="out">みょい</td></tr>
+      <tr><td class="in">mz</td><td class="out">まん</td></tr>
+      <tr><td class="in">m¥</td><td class="out">もろ</td></tr>
+      <tr><td class="in">m、</td><td class="out">まだ</td></tr>
+      <tr><td class="in">m。</td><td class="out">もっと</td></tr>
+      <tr><td class="in">m・</td><td class="out">めちゃ</td></tr>
+      <tr><td class="in">m，</td><td class="out">まだ</td></tr>
+      <tr><td class="in">m．</td><td class="out">もっと</td></tr>
+      <tr><td class="in">m／</td><td class="out">めちゃ</td></tr>
+      <tr><td class="in">m：</td><td class="out">ません</td></tr>
+      <tr><td class="in">m；</td><td class="out">ました</td></tr>
+      <tr><td class="in">m＠</td><td class="out">もい</td></tr>
+      <tr><td class="in">m＼</td><td class="out">もろ</td></tr>
+      <tr><td class="in">m＿</td><td class="out">めっちゃ</td></tr>
+      <tr><td class="in">m￥</td><td class="out">もろ</td></tr>
+    </table>
+  </section>
+  <section id="g-n">
+    <h2 class="gothic">N の行</h2>
+    <table class="romaji">
+      <tr><td class="in">n&#x27;</td><td class="out">ん</td></tr>
+      <tr><td class="in">n,</td><td class="out">なの</td></tr>
+      <tr><td class="in">n.</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">n/</td><td class="out">なら</td></tr>
+      <tr><td class="in">n:</td><td class="out">なった</td></tr>
+      <tr><td class="in">n;</td><td class="out">ので</td></tr>
+      <tr><td class="in">n@</td><td class="out">のい</td></tr>
+      <tr><td class="in">n_</td><td class="out">なので</td></tr>
+      <tr><td class="in">na</td><td class="out">な</td></tr>
+      <tr><td class="in">nb</td><td class="out">ねば</td></tr>
+      <tr><td class="in">nc</td><td class="out">のに</td></tr>
+      <tr><td class="in">nd</td><td class="out">ねん</td></tr>
+      <tr><td class="in">ne</td><td class="out">ね</td></tr>
+      <tr><td class="in">nf</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">ng@</td><td class="out">にょい</td></tr>
+      <tr><td class="in">nga</td><td class="out">にゃ</td></tr>
+      <tr><td class="in">ngd</td><td class="out">にぇん</td></tr>
+      <tr><td class="in">nge</td><td class="out">にぇ</td></tr>
+      <tr><td class="in">ngh</td><td class="out">にゅー</td></tr>
+      <tr><td class="in">ngi</td><td class="out">にぃ</td></tr>
+      <tr><td class="in">ngj</td><td class="out">にゅん</td></tr>
+      <tr><td class="in">ngl</td><td class="out">にょん</td></tr>
+      <tr><td class="in">ngn</td><td class="out">にゃん</td></tr>
+      <tr><td class="in">ngo</td><td class="out">にょ</td></tr>
+      <tr><td class="in">ngp</td><td class="out">にょう</td></tr>
+      <tr><td class="in">ngq</td><td class="out">にゃい</td></tr>
+      <tr><td class="in">ngu</td><td class="out">にゅ</td></tr>
+      <tr><td class="in">ngw</td><td class="out">にぇい</td></tr>
+      <tr><td class="in">ngz</td><td class="out">にゃん</td></tr>
+      <tr><td class="in">ng＠</td><td class="out">にょい</td></tr>
+      <tr><td class="in">nh</td><td class="out">ぬう</td></tr>
+      <tr><td class="in">ni</td><td class="out">に</td></tr>
+      <tr><td class="in">nj</td><td class="out">ぬん</td></tr>
+      <tr><td class="in">nk</td><td class="out">にん</td></tr>
+      <tr><td class="in">nl</td><td class="out">のん</td></tr>
+      <tr><td class="in">nm</td><td class="out">にも</td></tr>
+      <tr><td class="in">nn</td><td class="out">ん</td></tr>
+      <tr><td class="in">no</td><td class="out">の</td></tr>
+      <tr><td class="in">np</td><td class="out">のう</td></tr>
+      <tr><td class="in">nq</td><td class="out">ない</td></tr>
+      <tr><td class="in">nr</td><td class="out">なる</td></tr>
+      <tr><td class="in">ns</td><td class="out">なの</td></tr>
+      <tr><td class="in">nt</td><td class="out">にち</td></tr>
+      <tr><td class="in">nu</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">nv</td><td class="out">ぬん</td></tr>
+      <tr><td class="in">nw</td><td class="out">ねい</td></tr>
+      <tr><td class="in">nx</td><td class="out">なのに</td></tr>
+      <tr><td class="in">ny@</td><td class="out">にょい</td></tr>
+      <tr><td class="in">nya</td><td class="out">にゃ</td></tr>
+      <tr><td class="in">nyd</td><td class="out">にぇん</td></tr>
+      <tr><td class="in">nye</td><td class="out">にぇ</td></tr>
+      <tr><td class="in">nyh</td><td class="out">にゅう</td></tr>
+      <tr><td class="in">nyi</td><td class="out">にぃ</td></tr>
+      <tr><td class="in">nyj</td><td class="out">にゅん</td></tr>
+      <tr><td class="in">nyl</td><td class="out">にょん</td></tr>
+      <tr><td class="in">nyn</td><td class="out">にゃん</td></tr>
+      <tr><td class="in">nyo</td><td class="out">にょ</td></tr>
+      <tr><td class="in">nyp</td><td class="out">にょう</td></tr>
+      <tr><td class="in">nyq</td><td class="out">にゃい</td></tr>
+      <tr><td class="in">nyu</td><td class="out">にゅ</td></tr>
+      <tr><td class="in">nyw</td><td class="out">にぇい</td></tr>
+      <tr><td class="in">nyz</td><td class="out">にゃん</td></tr>
+      <tr><td class="in">ny＠</td><td class="out">にょい</td></tr>
+      <tr><td class="in">nz</td><td class="out">なん</td></tr>
+      <tr><td class="in">n{composition-separator}</td><td class="out">ん</td></tr>
+      <tr><td class="in">n、</td><td class="out">なの</td></tr>
+      <tr><td class="in">n。</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">n・</td><td class="out">なら</td></tr>
+      <tr><td class="in">n＇</td><td class="out">ん</td></tr>
+      <tr><td class="in">n，</td><td class="out">なの</td></tr>
+      <tr><td class="in">n．</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">n／</td><td class="out">なら</td></tr>
+      <tr><td class="in">n：</td><td class="out">なった</td></tr>
+      <tr><td class="in">n；</td><td class="out">ので</td></tr>
+      <tr><td class="in">n？</td><td class="out">ん？</td></tr>
+      <tr><td class="in">n＠</td><td class="out">のい</td></tr>
+      <tr><td class="in">n＿</td><td class="out">なので</td></tr>
+    </table>
+  </section>
+  <section id="g-p">
+    <h2 class="gothic">P の行</h2>
+    <table class="romaji">
+      <tr><td class="in">p@</td><td class="out">ぽい</td></tr>
+      <tr><td class="in">pa</td><td class="out">ぱ</td></tr>
+      <tr><td class="in">pd</td><td class="out">ぺん</td></tr>
+      <tr><td class="in">pe</td><td class="out">ぺ</td></tr>
+      <tr><td class="in">pf</td><td class="out">ぽん</td></tr>
+      <tr><td class="in">pg@</td><td class="out">ぴょい</td></tr>
+      <tr><td class="in">pga</td><td class="out">ぴゃ</td></tr>
+      <tr><td class="in">pgd</td><td class="out">ぴぇん</td></tr>
+      <tr><td class="in">pge</td><td class="out">ぴぇ</td></tr>
+      <tr><td class="in">pgh</td><td class="out">ぴゅー</td></tr>
+      <tr><td class="in">pgi</td><td class="out">ぴぃ</td></tr>
+      <tr><td class="in">pgj</td><td class="out">ぴゅん</td></tr>
+      <tr><td class="in">pgl</td><td class="out">ぴょん</td></tr>
+      <tr><td class="in">pgn</td><td class="out">ぴゃん</td></tr>
+      <tr><td class="in">pgo</td><td class="out">ぴょ</td></tr>
+      <tr><td class="in">pgp</td><td class="out">ぴょう</td></tr>
+      <tr><td class="in">pgq</td><td class="out">ぴゃい</td></tr>
+      <tr><td class="in">pgu</td><td class="out">ぴゅ</td></tr>
+      <tr><td class="in">pgw</td><td class="out">ぴぇい</td></tr>
+      <tr><td class="in">pgz</td><td class="out">ぴゃん</td></tr>
+      <tr><td class="in">pg＠</td><td class="out">ぴょい</td></tr>
+      <tr><td class="in">ph</td><td class="out">ぷう</td></tr>
+      <tr><td class="in">pi</td><td class="out">ぴ</td></tr>
+      <tr><td class="in">pj</td><td class="out">ぷん</td></tr>
+      <tr><td class="in">pk</td><td class="out">ぴん</td></tr>
+      <tr><td class="in">pl</td><td class="out">ぽん</td></tr>
+      <tr><td class="in">pn</td><td class="out">ぱん</td></tr>
+      <tr><td class="in">po</td><td class="out">ぽ</td></tr>
+      <tr><td class="in">pp</td><td class="out">ぽう</td></tr>
+      <tr><td class="in">pq</td><td class="out">ぱい</td></tr>
+      <tr><td class="in">pr</td><td class="out">ぷろ</td></tr>
+      <tr><td class="in">ps</td><td class="out">パス</td></tr>
+      <tr><td class="in">pu</td><td class="out">ぷ</td></tr>
+      <tr><td class="in">pv</td><td class="out">ぽう</td></tr>
+      <tr><td class="in">pw</td><td class="out">ぺい</td></tr>
+      <tr><td class="in">py@</td><td class="out">ぴょい</td></tr>
+      <tr><td class="in">pya</td><td class="out">ぴゃ</td></tr>
+      <tr><td class="in">pyd</td><td class="out">ぴぇん</td></tr>
+      <tr><td class="in">pye</td><td class="out">ぴぇ</td></tr>
+      <tr><td class="in">pyh</td><td class="out">ぴゅう</td></tr>
+      <tr><td class="in">pyi</td><td class="out">ぴぃ</td></tr>
+      <tr><td class="in">pyj</td><td class="out">ぴゅん</td></tr>
+      <tr><td class="in">pyl</td><td class="out">ぴょん</td></tr>
+      <tr><td class="in">pyn</td><td class="out">ぴゃん</td></tr>
+      <tr><td class="in">pyo</td><td class="out">ぴょ</td></tr>
+      <tr><td class="in">pyp</td><td class="out">ぴょう</td></tr>
+      <tr><td class="in">pyq</td><td class="out">ぴゃい</td></tr>
+      <tr><td class="in">pyu</td><td class="out">ぴゅ</td></tr>
+      <tr><td class="in">pyw</td><td class="out">ぴぇい</td></tr>
+      <tr><td class="in">pyz</td><td class="out">ぴゃん</td></tr>
+      <tr><td class="in">py＠</td><td class="out">ぴょい</td></tr>
+      <tr><td class="in">pz</td><td class="out">ぱん</td></tr>
+      <tr><td class="in">p＠</td><td class="out">ぽい</td></tr>
+    </table>
+  </section>
+  <section id="g-q">
+    <h2 class="gothic">Q の行</h2>
+    <table class="romaji">
+      <tr><td class="in">q</td><td class="out">ん</td></tr>
+    </table>
+  </section>
+  <section id="g-r">
+    <h2 class="gothic">R の行</h2>
+    <table class="romaji">
+      <tr><td class="in">r.</td><td class="out">られている</td></tr>
+      <tr><td class="in">r/</td><td class="out">られていた</td></tr>
+      <tr><td class="in">r:</td><td class="out">られた</td></tr>
+      <tr><td class="in">r;</td><td class="out">られる</td></tr>
+      <tr><td class="in">r@</td><td class="out">ろい</td></tr>
+      <tr><td class="in">ra</td><td class="out">ら</td></tr>
+      <tr><td class="in">rb</td><td class="out">れば</td></tr>
+      <tr><td class="in">rd</td><td class="out">れん</td></tr>
+      <tr><td class="in">re</td><td class="out">れ</td></tr>
+      <tr><td class="in">rg@</td><td class="out">りょい</td></tr>
+      <tr><td class="in">rga</td><td class="out">りゃ</td></tr>
+      <tr><td class="in">rgd</td><td class="out">りぇん</td></tr>
+      <tr><td class="in">rge</td><td class="out">りぇ</td></tr>
+      <tr><td class="in">rgg</td><td class="out">りょう</td></tr>
+      <tr><td class="in">rgh</td><td class="out">りゅー</td></tr>
+      <tr><td class="in">rgi</td><td class="out">りぃ</td></tr>
+      <tr><td class="in">rgj</td><td class="out">りゅん</td></tr>
+      <tr><td class="in">rgl</td><td class="out">りょん</td></tr>
+      <tr><td class="in">rgn</td><td class="out">りゃん</td></tr>
+      <tr><td class="in">rgo</td><td class="out">りょ</td></tr>
+      <tr><td class="in">rgp</td><td class="out">りょう</td></tr>
+      <tr><td class="in">rgq</td><td class="out">りゃい</td></tr>
+      <tr><td class="in">rgu</td><td class="out">りゅ</td></tr>
+      <tr><td class="in">rgw</td><td class="out">りぇい</td></tr>
+      <tr><td class="in">rgz</td><td class="out">りゃん</td></tr>
+      <tr><td class="in">rg＠</td><td class="out">りょい</td></tr>
+      <tr><td class="in">rh</td><td class="out">るう</td></tr>
+      <tr><td class="in">ri</td><td class="out">り</td></tr>
+      <tr><td class="in">rj</td><td class="out">るん</td></tr>
+      <tr><td class="in">rk</td><td class="out">りん</td></tr>
+      <tr><td class="in">rl</td><td class="out">ろん</td></tr>
+      <tr><td class="in">rn</td><td class="out">らん</td></tr>
+      <tr><td class="in">ro</td><td class="out">ろ</td></tr>
+      <tr><td class="in">rp</td><td class="out">ろう</td></tr>
+      <tr><td class="in">rq</td><td class="out">らい</td></tr>
+      <tr><td class="in">rr</td><td class="out">られ</td></tr>
+      <tr><td class="in">rs</td><td class="out">るす</td></tr>
+      <tr><td class="in">rt</td><td class="out">られた</td></tr>
+      <tr><td class="in">ru</td><td class="out">る</td></tr>
+      <tr><td class="in">rw</td><td class="out">れい</td></tr>
+      <tr><td class="in">ry@</td><td class="out">りょい</td></tr>
+      <tr><td class="in">rya</td><td class="out">りゃ</td></tr>
+      <tr><td class="in">ryd</td><td class="out">りぇん</td></tr>
+      <tr><td class="in">rye</td><td class="out">りぇ</td></tr>
+      <tr><td class="in">ryg</td><td class="out">りょう</td></tr>
+      <tr><td class="in">ryh</td><td class="out">りゅう</td></tr>
+      <tr><td class="in">ryi</td><td class="out">りぃ</td></tr>
+      <tr><td class="in">ryj</td><td class="out">りゅん</td></tr>
+      <tr><td class="in">ryk</td><td class="out">りぃん</td></tr>
+      <tr><td class="in">ryl</td><td class="out">りょん</td></tr>
+      <tr><td class="in">ryn</td><td class="out">りゃん</td></tr>
+      <tr><td class="in">ryo</td><td class="out">りょ</td></tr>
+      <tr><td class="in">ryp</td><td class="out">りょう</td></tr>
+      <tr><td class="in">ryq</td><td class="out">りゃい</td></tr>
+      <tr><td class="in">ryu</td><td class="out">りゅ</td></tr>
+      <tr><td class="in">ryw</td><td class="out">りぇい</td></tr>
+      <tr><td class="in">ryz</td><td class="out">りゃん</td></tr>
+      <tr><td class="in">ry＠</td><td class="out">りょい</td></tr>
+      <tr><td class="in">rz</td><td class="out">らん</td></tr>
+      <tr><td class="in">r。</td><td class="out">られている</td></tr>
+      <tr><td class="in">r・</td><td class="out">られていた</td></tr>
+      <tr><td class="in">r．</td><td class="out">られている</td></tr>
+      <tr><td class="in">r／</td><td class="out">られていた</td></tr>
+      <tr><td class="in">r：</td><td class="out">られた</td></tr>
+      <tr><td class="in">r；</td><td class="out">られる</td></tr>
+      <tr><td class="in">r＠</td><td class="out">ろい</td></tr>
+    </table>
+  </section>
+  <section id="g-s">
+    <h2 class="gothic">S の行</h2>
+    <table class="romaji">
+      <tr><td class="in">s,</td><td class="out">してる</td></tr>
+      <tr><td class="in">s.</td><td class="out">しとる</td></tr>
+      <tr><td class="in">s/</td><td class="out">してた</td></tr>
+      <tr><td class="in">s:</td><td class="out">していた</td></tr>
+      <tr><td class="in">s;</td><td class="out">している</td></tr>
+      <tr><td class="in">s@</td><td class="out">そい</td></tr>
+      <tr><td class="in">s]</td><td class="out">咲</td></tr>
+      <tr><td class="in">sa</td><td class="out">さ</td></tr>
+      <tr><td class="in">sb</td><td class="out">すばらし</td></tr>
+      <tr><td class="in">sc</td><td class="out">させ</td></tr>
+      <tr><td class="in">sd</td><td class="out">せん</td></tr>
+      <tr><td class="in">se</td><td class="out">せ</td></tr>
+      <tr><td class="in">sf</td><td class="out">さい</td></tr>
+      <tr><td class="in">sg@</td><td class="out">しょい</td></tr>
+      <tr><td class="in">sga</td><td class="out">しゃ</td></tr>
+      <tr><td class="in">sgd</td><td class="out">しぇん</td></tr>
+      <tr><td class="in">sge</td><td class="out">しぇ</td></tr>
+      <tr><td class="in">sgh</td><td class="out">しゅー</td></tr>
+      <tr><td class="in">sgi</td><td class="out">すごい</td></tr>
+      <tr><td class="in">sgj</td><td class="out">しゅん</td></tr>
+      <tr><td class="in">sgk</td><td class="out">すごく</td></tr>
+      <tr><td class="in">sgl</td><td class="out">しょん</td></tr>
+      <tr><td class="in">sgn</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">sgo</td><td class="out">しょ</td></tr>
+      <tr><td class="in">sgp</td><td class="out">しょう</td></tr>
+      <tr><td class="in">sgq</td><td class="out">しゃい</td></tr>
+      <tr><td class="in">sgr</td><td class="out">そちら</td></tr>
+      <tr><td class="in">sgs</td><td class="out">すこし</td></tr>
+      <tr><td class="in">sgt</td><td class="out">そして</td></tr>
+      <tr><td class="in">sgu</td><td class="out">しゅ</td></tr>
+      <tr><td class="in">sgw</td><td class="out">しぇい</td></tr>
+      <tr><td class="in">sgz</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">sg＠</td><td class="out">しょい</td></tr>
+      <tr><td class="in">sh</td><td class="out">すう</td></tr>
+      <tr><td class="in">si</td><td class="out">し</td></tr>
+      <tr><td class="in">sj</td><td class="out">すん</td></tr>
+      <tr><td class="in">sk</td><td class="out">しん</td></tr>
+      <tr><td class="in">sl</td><td class="out">そん</td></tr>
+      <tr><td class="in">sm</td><td class="out">さま</td></tr>
+      <tr><td class="in">sn</td><td class="out">さん</td></tr>
+      <tr><td class="in">so</td><td class="out">そ</td></tr>
+      <tr><td class="in">sp</td><td class="out">そう</td></tr>
+      <tr><td class="in">sq</td><td class="out">さい</td></tr>
+      <tr><td class="in">sr</td><td class="out">する</td></tr>
+      <tr><td class="in">ss</td><td class="out">せい</td></tr>
+      <tr><td class="in">st</td><td class="out">した</td></tr>
+      <tr><td class="in">su</td><td class="out">す</td></tr>
+      <tr><td class="in">sv</td><td class="out">しい</td></tr>
+      <tr><td class="in">sw</td><td class="out">せい</td></tr>
+      <tr><td class="in">sx</td><td class="out">しかし</td></tr>
+      <tr><td class="in">sy@</td><td class="out">しょい</td></tr>
+      <tr><td class="in">sya</td><td class="out">しゃ</td></tr>
+      <tr><td class="in">syd</td><td class="out">しぇん</td></tr>
+      <tr><td class="in">sye</td><td class="out">しぇ</td></tr>
+      <tr><td class="in">syh</td><td class="out">しゅう</td></tr>
+      <tr><td class="in">syi</td><td class="out">しぃ</td></tr>
+      <tr><td class="in">syj</td><td class="out">しゅん</td></tr>
+      <tr><td class="in">syk</td><td class="out">しぃん</td></tr>
+      <tr><td class="in">syl</td><td class="out">しょん</td></tr>
+      <tr><td class="in">syn</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">syo</td><td class="out">しょ</td></tr>
+      <tr><td class="in">syp</td><td class="out">しょう</td></tr>
+      <tr><td class="in">syq</td><td class="out">しゃい</td></tr>
+      <tr><td class="in">syu</td><td class="out">しゅ</td></tr>
+      <tr><td class="in">syw</td><td class="out">しぇい</td></tr>
+      <tr><td class="in">syz</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">sy＠</td><td class="out">しょい</td></tr>
+      <tr><td class="in">sz</td><td class="out">さん</td></tr>
+      <tr><td class="in">s、</td><td class="out">してる</td></tr>
+      <tr><td class="in">s。</td><td class="out">しとる</td></tr>
+      <tr><td class="in">s」</td><td class="out">咲</td></tr>
+      <tr><td class="in">s・</td><td class="out">してた</td></tr>
+      <tr><td class="in">s，</td><td class="out">してる</td></tr>
+      <tr><td class="in">s．</td><td class="out">しとる</td></tr>
+      <tr><td class="in">s／</td><td class="out">してた</td></tr>
+      <tr><td class="in">s：</td><td class="out">していた</td></tr>
+      <tr><td class="in">s；</td><td class="out">している</td></tr>
+      <tr><td class="in">s＠</td><td class="out">そい</td></tr>
+      <tr><td class="in">s］</td><td class="out">咲</td></tr>
+    </table>
+  </section>
+  <section id="g-t">
+    <h2 class="gothic">T の行</h2>
+    <table class="romaji">
+      <tr><td class="in">t,</td><td class="out">てる</td></tr>
+      <tr><td class="in">t.</td><td class="out">とる</td></tr>
+      <tr><td class="in">t/</td><td class="out">てた</td></tr>
+      <tr><td class="in">t:</td><td class="out">ていた</td></tr>
+      <tr><td class="in">t;</td><td class="out">ている</td></tr>
+      <tr><td class="in">t@</td><td class="out">とい</td></tr>
+      <tr><td class="in">t[</td><td class="out">とく</td></tr>
+      <tr><td class="in">t]</td><td class="out">とか</td></tr>
+      <tr><td class="in">t_</td><td class="out">とき</td></tr>
+      <tr><td class="in">ta</td><td class="out">た</td></tr>
+      <tr><td class="in">tb</td><td class="out">たび</td></tr>
+      <tr><td class="in">tc</td><td class="out">てき</td></tr>
+      <tr><td class="in">td</td><td class="out">てん</td></tr>
+      <tr><td class="in">te</td><td class="out">て</td></tr>
+      <tr><td class="in">tf</td><td class="out">……</td></tr>
+      <tr><td class="in">tg,</td><td class="out">如月ついな</td></tr>
+      <tr><td class="in">tg.</td><td class="out">役ついな</td></tr>
+      <tr><td class="in">tg/</td><td class="out">とても</td></tr>
+      <tr><td class="in">tg:</td><td class="out">追儺式</td></tr>
+      <tr><td class="in">tg;</td><td class="out">ついなちゃん</td></tr>
+      <tr><td class="in">tg@</td><td class="out">てょい</td></tr>
+      <tr><td class="in">tg[</td><td class="out">ついなちゃんドゥルル祭</td></tr>
+      <tr><td class="in">tg]</td><td class="out">ついなちゃん祭り</td></tr>
+      <tr><td class="in">tg_</td><td class="out">鬼っ子ハンターついなちゃん</td></tr>
+      <tr><td class="in">tga</td><td class="out">てゃ</td></tr>
+      <tr><td class="in">tgb</td><td class="out">ついな</td></tr>
+      <tr><td class="in">tgd</td><td class="out">てぇん</td></tr>
+      <tr><td class="in">tge</td><td class="out">てぇ</td></tr>
+      <tr><td class="in">tgg</td><td class="out">ちゃう</td></tr>
+      <tr><td class="in">tgh</td><td class="out">ちゅー</td></tr>
+      <tr><td class="in">tgi</td><td class="out">てぃ</td></tr>
+      <tr><td class="in">tgj</td><td class="out">てゅん</td></tr>
+      <tr><td class="in">tgk</td><td class="out">てぃん</td></tr>
+      <tr><td class="in">tgl</td><td class="out">てょん</td></tr>
+      <tr><td class="in">tgm</td><td class="out">つきまして</td></tr>
+      <tr><td class="in">tgn</td><td class="out">てゃん</td></tr>
+      <tr><td class="in">tgo</td><td class="out">てょ</td></tr>
+      <tr><td class="in">tgp</td><td class="out">とぅー</td></tr>
+      <tr><td class="in">tgq</td><td class="out">てゃい</td></tr>
+      <tr><td class="in">tgr</td><td class="out">ところ</td></tr>
+      <tr><td class="in">tgs</td><td class="out">たのしみ</td></tr>
+      <tr><td class="in">tgt</td><td class="out">ついて</td></tr>
+      <tr><td class="in">tgu</td><td class="out">とぅ</td></tr>
+      <tr><td class="in">tgw</td><td class="out">てぇい</td></tr>
+      <tr><td class="in">tgz</td><td class="out">てゃん</td></tr>
+      <tr><td class="in">tg、</td><td class="out">如月ついな</td></tr>
+      <tr><td class="in">tg。</td><td class="out">役ついな</td></tr>
+      <tr><td class="in">tg「</td><td class="out">ついなちゃんドゥルル祭</td></tr>
+      <tr><td class="in">tg」</td><td class="out">ついなちゃん祭り</td></tr>
+      <tr><td class="in">tg・</td><td class="out">とても</td></tr>
+      <tr><td class="in">tg，</td><td class="out">如月ついな</td></tr>
+      <tr><td class="in">tg．</td><td class="out">役ついな</td></tr>
+      <tr><td class="in">tg：</td><td class="out">追儺式</td></tr>
+      <tr><td class="in">tg；</td><td class="out">ついなちゃん</td></tr>
+      <tr><td class="in">tg＠</td><td class="out">てょい</td></tr>
+      <tr><td class="in">tg［</td><td class="out">ついなちゃんドゥルル祭</td></tr>
+      <tr><td class="in">tg］</td><td class="out">ついなちゃん祭り</td></tr>
+      <tr><td class="in">tg＿</td><td class="out">鬼っ子ハンターついなちゃん</td></tr>
+      <tr><td class="in">th</td><td class="out">つう</td></tr>
+      <tr><td class="in">ti</td><td class="out">ち</td></tr>
+      <tr><td class="in">tj</td><td class="out">つん</td></tr>
+      <tr><td class="in">tk</td><td class="out">ちん</td></tr>
+      <tr><td class="in">tl</td><td class="out">とん</td></tr>
+      <tr><td class="in">tm</td><td class="out">ため</td></tr>
+      <tr><td class="in">tn</td><td class="out">たん</td></tr>
+      <tr><td class="in">to</td><td class="out">と</td></tr>
+      <tr><td class="in">tp</td><td class="out">とう</td></tr>
+      <tr><td class="in">tq</td><td class="out">たい</td></tr>
+      <tr><td class="in">tr</td><td class="out">たら</td></tr>
+      <tr><td class="in">ts@</td><td class="out">つぉい</td></tr>
+      <tr><td class="in">tsa</td><td class="out">つぁ</td></tr>
+      <tr><td class="in">tsd</td><td class="out">つぇん</td></tr>
+      <tr><td class="in">tse</td><td class="out">つぇ</td></tr>
+      <tr><td class="in">tsh</td><td class="out">つぅ</td></tr>
+      <tr><td class="in">tsi</td><td class="out">つぃ</td></tr>
+      <tr><td class="in">tsj</td><td class="out">つん</td></tr>
+      <tr><td class="in">tsk</td><td class="out">つぃん</td></tr>
+      <tr><td class="in">tsn</td><td class="out">つぁん</td></tr>
+      <tr><td class="in">tso</td><td class="out">つぉ</td></tr>
+      <tr><td class="in">tsq</td><td class="out">つぁい</td></tr>
+      <tr><td class="in">tst</td><td class="out">として</td></tr>
+      <tr><td class="in">tsu</td><td class="out">つ</td></tr>
+      <tr><td class="in">tsw</td><td class="out">つぇい</td></tr>
+      <tr><td class="in">tsz</td><td class="out">つぁん</td></tr>
+      <tr><td class="in">ts＠</td><td class="out">つぉい</td></tr>
+      <tr><td class="in">tt</td><td class="out">たち</td></tr>
+      <tr><td class="in">tu</td><td class="out">つ</td></tr>
+      <tr><td class="in">tv</td><td class="out">ただ</td></tr>
+      <tr><td class="in">tw</td><td class="out">てい</td></tr>
+      <tr><td class="in">tx</td><td class="out">ところが</td></tr>
+      <tr><td class="in">ty@</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">tya</td><td class="out">ちゃ</td></tr>
+      <tr><td class="in">tyd</td><td class="out">ちぇん</td></tr>
+      <tr><td class="in">tye</td><td class="out">ちぇ</td></tr>
+      <tr><td class="in">tyh</td><td class="out">ちゅう</td></tr>
+      <tr><td class="in">tyj</td><td class="out">ちゅん</td></tr>
+      <tr><td class="in">tyl</td><td class="out">ちょん</td></tr>
+      <tr><td class="in">tyn</td><td class="out">ちゃん</td></tr>
+      <tr><td class="in">tyo</td><td class="out">ちょ</td></tr>
+      <tr><td class="in">typ</td><td class="out">ちょう</td></tr>
+      <tr><td class="in">tyq</td><td class="out">ちゃい</td></tr>
+      <tr><td class="in">tyu</td><td class="out">ちゅ</td></tr>
+      <tr><td class="in">tyw</td><td class="out">ちぇい</td></tr>
+      <tr><td class="in">tyz</td><td class="out">ちゃん</td></tr>
+      <tr><td class="in">ty＠</td><td class="out">ちょい</td></tr>
+      <tr><td class="in">tz</td><td class="out">たん</td></tr>
+      <tr><td class="in">t、</td><td class="out">てる</td></tr>
+      <tr><td class="in">t。</td><td class="out">とる</td></tr>
+      <tr><td class="in">t「</td><td class="out">とく</td></tr>
+      <tr><td class="in">t」</td><td class="out">とか</td></tr>
+      <tr><td class="in">t・</td><td class="out">てた</td></tr>
+      <tr><td class="in">t，</td><td class="out">てる</td></tr>
+      <tr><td class="in">t．</td><td class="out">とる</td></tr>
+      <tr><td class="in">t／</td><td class="out">てた</td></tr>
+      <tr><td class="in">t：</td><td class="out">ていた</td></tr>
+      <tr><td class="in">t；</td><td class="out">ている</td></tr>
+      <tr><td class="in">t＠</td><td class="out">とい</td></tr>
+      <tr><td class="in">t［</td><td class="out">とく</td></tr>
+      <tr><td class="in">t］</td><td class="out">とか</td></tr>
+      <tr><td class="in">t＿</td><td class="out">とき</td></tr>
+    </table>
+  </section>
+  <section id="g-v">
+    <h2 class="gothic">V の行</h2>
+    <table class="romaji">
+      <tr><td class="in">v@</td><td class="out">ゔぉい</td></tr>
+      <tr><td class="in">va</td><td class="out">ゔぁ</td></tr>
+      <tr><td class="in">vd</td><td class="out">ゔぇん</td></tr>
+      <tr><td class="in">ve</td><td class="out">ゔぇ</td></tr>
+      <tr><td class="in">vg@</td><td class="out">ゔゅおい</td></tr>
+      <tr><td class="in">vga</td><td class="out">ゔゃ</td></tr>
+      <tr><td class="in">vge</td><td class="out">ゔぇ</td></tr>
+      <tr><td class="in">vgi</td><td class="out">ゔぃ</td></tr>
+      <tr><td class="in">vgn</td><td class="out">ゔゃん</td></tr>
+      <tr><td class="in">vgo</td><td class="out">ゔょ</td></tr>
+      <tr><td class="in">vgq</td><td class="out">ゔゃい</td></tr>
+      <tr><td class="in">vgu</td><td class="out">ゔゅ</td></tr>
+      <tr><td class="in">vgz</td><td class="out">ゔゃん</td></tr>
+      <tr><td class="in">vg＠</td><td class="out">ゔゅおい</td></tr>
+      <tr><td class="in">vi</td><td class="out">ゔぃ</td></tr>
+      <tr><td class="in">vk</td><td class="out">ゔぃん</td></tr>
+      <tr><td class="in">vl</td><td class="out">ゔぉん</td></tr>
+      <tr><td class="in">vn</td><td class="out">ゔぁん</td></tr>
+      <tr><td class="in">vo</td><td class="out">ゔぉ</td></tr>
+      <tr><td class="in">vp</td><td class="out">ゔぉー</td></tr>
+      <tr><td class="in">vq</td><td class="out">ゔぁい</td></tr>
+      <tr><td class="in">vu</td><td class="out">ゔ</td></tr>
+      <tr><td class="in">vv</td><td class="out">ゔぃゔぃ</td></tr>
+      <tr><td class="in">vw</td><td class="out">ゔぇい</td></tr>
+      <tr><td class="in">vy@</td><td class="out">ゔゅおい</td></tr>
+      <tr><td class="in">vya</td><td class="out">ゔゃ</td></tr>
+      <tr><td class="in">vye</td><td class="out">ゔぇ</td></tr>
+      <tr><td class="in">vyi</td><td class="out">ゔぃ</td></tr>
+      <tr><td class="in">vyn</td><td class="out">ゔゃん</td></tr>
+      <tr><td class="in">vyo</td><td class="out">ゔょ</td></tr>
+      <tr><td class="in">vyq</td><td class="out">ゔゃい</td></tr>
+      <tr><td class="in">vyu</td><td class="out">ゔゅ</td></tr>
+      <tr><td class="in">vyz</td><td class="out">ゔゃん</td></tr>
+      <tr><td class="in">vy＠</td><td class="out">ゔゅおい</td></tr>
+      <tr><td class="in">vz</td><td class="out">ゔぁん</td></tr>
+      <tr><td class="in">v＠</td><td class="out">ゔぉい</td></tr>
+    </table>
+  </section>
+  <section id="g-w">
+    <h2 class="gothic">W の行</h2>
+    <table class="romaji">
+      <tr><td class="in">w:</td><td class="out">わわわわ</td></tr>
+      <tr><td class="in">w;</td><td class="out">おおきに</td></tr>
+      <tr><td class="in">w@</td><td class="out">をい</td></tr>
+      <tr><td class="in">wa</td><td class="out">わ</td></tr>
+      <tr><td class="in">wd</td><td class="out">うぇん</td></tr>
+      <tr><td class="in">we</td><td class="out">うぇ</td></tr>
+      <tr><td class="in">wf</td><td class="out">わい</td></tr>
+      <tr><td class="in">wge</td><td class="out">ゑ</td></tr>
+      <tr><td class="in">wgi</td><td class="out">ゐ</td></tr>
+      <tr><td class="in">wh@</td><td class="out">うぉい</td></tr>
+      <tr><td class="in">wha</td><td class="out">うぁ</td></tr>
+      <tr><td class="in">whe</td><td class="out">うぇ</td></tr>
+      <tr><td class="in">whi</td><td class="out">うぃ</td></tr>
+      <tr><td class="in">who</td><td class="out">うぉ</td></tr>
+      <tr><td class="in">whu</td><td class="out">うひゅ</td></tr>
+      <tr><td class="in">wh＠</td><td class="out">うぉい</td></tr>
+      <tr><td class="in">wi</td><td class="out">うぃ</td></tr>
+      <tr><td class="in">wk</td><td class="out">うぃん</td></tr>
+      <tr><td class="in">wl</td><td class="out">うぉん</td></tr>
+      <tr><td class="in">wn</td><td class="out">わん</td></tr>
+      <tr><td class="in">wo</td><td class="out">を</td></tr>
+      <tr><td class="in">wp</td><td class="out">うぉー</td></tr>
+      <tr><td class="in">wq</td><td class="out">わい</td></tr>
+      <tr><td class="in">wr</td><td class="out">われ</td></tr>
+      <tr><td class="in">wse</td><td class="out">ゑっ</td></tr>
+      <tr><td class="in">wsi</td><td class="out">ゐっ</td></tr>
+      <tr><td class="in">wso</td><td class="out">うぉ</td></tr>
+      <tr><td class="in">wt</td><td class="out">わた</td></tr>
+      <tr><td class="in">wu</td><td class="out">うぅ</td></tr>
+      <tr><td class="in">ww</td><td class="out">うぇい</td></tr>
+      <tr><td class="in">wye</td><td class="out">ゑ</td></tr>
+      <tr><td class="in">wyi</td><td class="out">ゐ</td></tr>
+      <tr><td class="in">wz</td><td class="out">わん</td></tr>
+      <tr><td class="in">w：</td><td class="out">わわわわ</td></tr>
+      <tr><td class="in">w；</td><td class="out">おおきに</td></tr>
+      <tr><td class="in">w＠</td><td class="out">をい</td></tr>
+    </table>
+  </section>
+  <section id="g-x">
+    <h2 class="gothic">X の行</h2>
+    <table class="romaji">
+      <tr><td class="in">x;</td><td class="out">しょうか</td></tr>
+      <tr><td class="in">x@</td><td class="out">しょい</td></tr>
+      <tr><td class="in">x_</td><td class="out">すこし</td></tr>
+      <tr><td class="in">xa</td><td class="out">しゃ</td></tr>
+      <tr><td class="in">xb</td><td class="out">すこし</td></tr>
+      <tr><td class="in">xc</td><td class="out">しゃ</td></tr>
+      <tr><td class="in">xd</td><td class="out">しぇん</td></tr>
+      <tr><td class="in">xe</td><td class="out">しぇ</td></tr>
+      <tr><td class="in">xg</td><td class="out">しょう</td></tr>
+      <tr><td class="in">xh</td><td class="out">しゅう</td></tr>
+      <tr><td class="in">xi</td><td class="out">し</td></tr>
+      <tr><td class="in">xj</td><td class="out">しゅん</td></tr>
+      <tr><td class="in">xk</td><td class="out">しん</td></tr>
+      <tr><td class="in">xl</td><td class="out">しょん</td></tr>
+      <tr><td class="in">xn</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">xo</td><td class="out">しょ</td></tr>
+      <tr><td class="in">xp</td><td class="out">しょう</td></tr>
+      <tr><td class="in">xq</td><td class="out">しゃい</td></tr>
+      <tr><td class="in">xt</td><td class="out">ちょっと</td></tr>
+      <tr><td class="in">xtu</td><td class="out">っ</td></tr>
+      <tr><td class="in">xu</td><td class="out">しゅ</td></tr>
+      <tr><td class="in">xv</td><td class="out">しゃい</td></tr>
+      <tr><td class="in">xw</td><td class="out">しぇい</td></tr>
+      <tr><td class="in">xx</td><td class="out">しぇい</td></tr>
+      <tr><td class="in">xy@</td><td class="out">しょい</td></tr>
+      <tr><td class="in">xya</td><td class="out">しゃっ</td></tr>
+      <tr><td class="in">xye</td><td class="out">しぇっ</td></tr>
+      <tr><td class="in">xyi</td><td class="out">しぃっ</td></tr>
+      <tr><td class="in">xyo</td><td class="out">しょっ</td></tr>
+      <tr><td class="in">xyu</td><td class="out">しゅっ</td></tr>
+      <tr><td class="in">xy＠</td><td class="out">しょい</td></tr>
+      <tr><td class="in">xz</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">x；</td><td class="out">しょうか</td></tr>
+      <tr><td class="in">x＠</td><td class="out">しょい</td></tr>
+      <tr><td class="in">x＿</td><td class="out">すこし</td></tr>
+    </table>
+  </section>
+  <section id="g-y">
+    <h2 class="gothic">Y の行</h2>
+    <table class="romaji">
+      <tr><td class="in">y/</td><td class="out">↓</td></tr>
+      <tr><td class="in">y:</td><td class="out">やった</td></tr>
+      <tr><td class="in">y;</td><td class="out">やよ</td></tr>
+      <tr><td class="in">y&lt;</td><td class="out">←</td></tr>
+      <tr><td class="in">y&gt;</td><td class="out">→</td></tr>
+      <tr><td class="in">y@</td><td class="out">よい</td></tr>
+      <tr><td class="in">y]</td><td class="out">やね</td></tr>
+      <tr><td class="in">y^</td><td class="out">↑</td></tr>
+      <tr><td class="in">ya</td><td class="out">や</td></tr>
+      <tr><td class="in">yb</td><td class="out">やば</td></tr>
+      <tr><td class="in">yc</td><td class="out">やく</td></tr>
+      <tr><td class="in">yd</td><td class="out">やで</td></tr>
+      <tr><td class="in">ye</td><td class="out">いぇ</td></tr>
+      <tr><td class="in">yf</td><td class="out">ゆ</td></tr>
+      <tr><td class="in">yg</td><td class="out">よこ</td></tr>
+      <tr><td class="in">yh</td><td class="out">ゆう</td></tr>
+      <tr><td class="in">yi</td><td class="out">ゐ</td></tr>
+      <tr><td class="in">yj</td><td class="out">ゆん</td></tr>
+      <tr><td class="in">yk</td><td class="out">よく</td></tr>
+      <tr><td class="in">yl</td><td class="out">よん</td></tr>
+      <tr><td class="in">ym</td><td class="out">やま</td></tr>
+      <tr><td class="in">yn</td><td class="out">やん</td></tr>
+      <tr><td class="in">yo</td><td class="out">よ</td></tr>
+      <tr><td class="in">yp</td><td class="out">よう</td></tr>
+      <tr><td class="in">yq</td><td class="out">やい</td></tr>
+      <tr><td class="in">yr</td><td class="out">よる</td></tr>
+      <tr><td class="in">ys</td><td class="out">よし</td></tr>
+      <tr><td class="in">yt</td><td class="out">やと</td></tr>
+      <tr><td class="in">yu</td><td class="out">ゆ</td></tr>
+      <tr><td class="in">yv</td><td class="out">ゆう</td></tr>
+      <tr><td class="in">yw</td><td class="out">いぇい</td></tr>
+      <tr><td class="in">yx</td><td class="out">やけど</td></tr>
+      <tr><td class="in">yy</td><td class="out">やや</td></tr>
+      <tr><td class="in">yz</td><td class="out">やん</td></tr>
+      <tr><td class="in">y」</td><td class="out">やね</td></tr>
+      <tr><td class="in">y・</td><td class="out">↓</td></tr>
+      <tr><td class="in">y／</td><td class="out">↓</td></tr>
+      <tr><td class="in">y：</td><td class="out">やった</td></tr>
+      <tr><td class="in">y；</td><td class="out">やよ</td></tr>
+      <tr><td class="in">y＜</td><td class="out">←</td></tr>
+      <tr><td class="in">y＞</td><td class="out">→</td></tr>
+      <tr><td class="in">y＠</td><td class="out">よい</td></tr>
+      <tr><td class="in">y］</td><td class="out">やね</td></tr>
+      <tr><td class="in">y＾</td><td class="out">↑</td></tr>
+    </table>
+  </section>
+  <section id="g-z">
+    <h2 class="gothic">Z の行</h2>
+    <table class="romaji">
+      <tr><td class="in">z,</td><td class="out">←</td></tr>
+      <tr><td class="in">z.</td><td class="out">ず</td></tr>
+      <tr><td class="in">z/</td><td class="out">……</td></tr>
+      <tr><td class="in">z;</td><td class="out">ぜひ</td></tr>
+      <tr><td class="in">z@</td><td class="out">ぞい</td></tr>
+      <tr><td class="in">z[</td><td class="out">↑</td></tr>
+      <tr><td class="in">z]</td><td class="out">↓</td></tr>
+      <tr><td class="in">za</td><td class="out">ざ</td></tr>
+      <tr><td class="in">zc</td><td class="out">ざ</td></tr>
+      <tr><td class="in">zd</td><td class="out">ぜん</td></tr>
+      <tr><td class="in">ze</td><td class="out">ぜ</td></tr>
+      <tr><td class="in">zf</td><td class="out">ぜ</td></tr>
+      <tr><td class="in">zg@</td><td class="out">じょい</td></tr>
+      <tr><td class="in">zga</td><td class="out">じゃ</td></tr>
+      <tr><td class="in">zgd</td><td class="out">じぇん</td></tr>
+      <tr><td class="in">zge</td><td class="out">じぇ</td></tr>
+      <tr><td class="in">zgg</td><td class="out">じょう</td></tr>
+      <tr><td class="in">zgh</td><td class="out">じゅう</td></tr>
+      <tr><td class="in">zgi</td><td class="out">じぃ</td></tr>
+      <tr><td class="in">zgj</td><td class="out">じゅん</td></tr>
+      <tr><td class="in">zgl</td><td class="out">じょん</td></tr>
+      <tr><td class="in">zgn</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">zgo</td><td class="out">じょ</td></tr>
+      <tr><td class="in">zgp</td><td class="out">じょう</td></tr>
+      <tr><td class="in">zgq</td><td class="out">じゃい</td></tr>
+      <tr><td class="in">zgu</td><td class="out">じゅ</td></tr>
+      <tr><td class="in">zgw</td><td class="out">じぇい</td></tr>
+      <tr><td class="in">zgz</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">zg＠</td><td class="out">じょい</td></tr>
+      <tr><td class="in">zh</td><td class="out">ずう</td></tr>
+      <tr><td class="in">zi</td><td class="out">じ</td></tr>
+      <tr><td class="in">zj</td><td class="out">ずん</td></tr>
+      <tr><td class="in">zk</td><td class="out">じん</td></tr>
+      <tr><td class="in">zl</td><td class="out">ぞん</td></tr>
+      <tr><td class="in">zm</td><td class="out">ざま</td></tr>
+      <tr><td class="in">zn</td><td class="out">ざん</td></tr>
+      <tr><td class="in">zo</td><td class="out">ぞ</td></tr>
+      <tr><td class="in">zp</td><td class="out">ぞう</td></tr>
+      <tr><td class="in">zq</td><td class="out">ざい</td></tr>
+      <tr><td class="in">zr</td><td class="out">ざる</td></tr>
+      <tr><td class="in">zt</td><td class="out">ぜったい</td></tr>
+      <tr><td class="in">zu</td><td class="out">ず</td></tr>
+      <tr><td class="in">zv</td><td class="out">ざい</td></tr>
+      <tr><td class="in">zw</td><td class="out">ぜい</td></tr>
+      <tr><td class="in">zx</td><td class="out">ぜい</td></tr>
+      <tr><td class="in">zy@</td><td class="out">じょい</td></tr>
+      <tr><td class="in">zya</td><td class="out">じゃ</td></tr>
+      <tr><td class="in">zyd</td><td class="out">じぇん</td></tr>
+      <tr><td class="in">zye</td><td class="out">じぇ</td></tr>
+      <tr><td class="in">zyg</td><td class="out">じょう</td></tr>
+      <tr><td class="in">zyh</td><td class="out">じゅう</td></tr>
+      <tr><td class="in">zyi</td><td class="out">じぃ</td></tr>
+      <tr><td class="in">zyj</td><td class="out">じゅん</td></tr>
+      <tr><td class="in">zyl</td><td class="out">じょん</td></tr>
+      <tr><td class="in">zyn</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">zyo</td><td class="out">じょ</td></tr>
+      <tr><td class="in">zyp</td><td class="out">じょう</td></tr>
+      <tr><td class="in">zyq</td><td class="out">じゃい</td></tr>
+      <tr><td class="in">zyu</td><td class="out">じゅ</td></tr>
+      <tr><td class="in">zyw</td><td class="out">じぇい</td></tr>
+      <tr><td class="in">zyz</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">zy＠</td><td class="out">じょい</td></tr>
+      <tr><td class="in">zz</td><td class="out">ざん</td></tr>
+      <tr><td class="in">z、</td><td class="out">←</td></tr>
+      <tr><td class="in">z。</td><td class="out">ず</td></tr>
+      <tr><td class="in">z「</td><td class="out">↑</td></tr>
+      <tr><td class="in">z」</td><td class="out">↓</td></tr>
+      <tr><td class="in">z・</td><td class="out">……</td></tr>
+      <tr><td class="in">z，</td><td class="out">←</td></tr>
+      <tr><td class="in">z．</td><td class="out">ず</td></tr>
+      <tr><td class="in">z／</td><td class="out">……</td></tr>
+      <tr><td class="in">z；</td><td class="out">ぜひ</td></tr>
+      <tr><td class="in">z＠</td><td class="out">ぞい</td></tr>
+      <tr><td class="in">z［</td><td class="out">↑</td></tr>
+      <tr><td class="in">z］</td><td class="out">↓</td></tr>
+    </table>
+  </section>
+  <section id="g-sym">
+    <h2 class="gothic">記号・その他</h2>
+    <table class="romaji">
+      <tr><td class="in">&#x27;</td><td class="out">ー</td></tr>
+      <tr><td class="in">,</td><td class="out">、</td></tr>
+      <tr><td class="in">-</td><td class="out">ー</td></tr>
+      <tr><td class="in">.</td><td class="out">。</td></tr>
+      <tr><td class="in">:</td><td class="out">ー</td></tr>
+      <tr><td class="in">;</td><td class="out">っ</td></tr>
+      <tr><td class="in">@-</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@0</td><td class="out">そちら</td></tr>
+      <tr><td class="in">@1</td><td class="out">この</td></tr>
+      <tr><td class="in">@2</td><td class="out">その</td></tr>
+      <tr><td class="in">@3</td><td class="out">あの</td></tr>
+      <tr><td class="in">@4</td><td class="out">どの</td></tr>
+      <tr><td class="in">@5</td><td class="out">これ</td></tr>
+      <tr><td class="in">@6</td><td class="out">それ</td></tr>
+      <tr><td class="in">@7</td><td class="out">あれ</td></tr>
+      <tr><td class="in">@8</td><td class="out">どれ</td></tr>
+      <tr><td class="in">@9</td><td class="out">こちら</td></tr>
+      <tr><td class="in">@:</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">@;</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">@[</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">@\</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@]</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">@^</td><td class="out">どちら</td></tr>
+      <tr><td class="in">@p</td><td class="out">いたします</td></tr>
+      <tr><td class="in">@~</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@¥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@「</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">@」</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">@〜</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@ー</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@：</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">@；</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">@［</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">@＼</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@］</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">@＾</td><td class="out">どちら</td></tr>
+      <tr><td class="in">@～</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@￥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">[</td><td class="out">「</td></tr>
+      <tr><td class="in">]</td><td class="out">」</td></tr>
+      <tr><td class="in">~</td><td class="out">〜</td></tr>
+      <tr><td class="in">、</td><td class="out">、</td></tr>
+      <tr><td class="in">。</td><td class="out">。</td></tr>
+      <tr><td class="in">「</td><td class="out">「</td></tr>
+      <tr><td class="in">」</td><td class="out">」</td></tr>
+      <tr><td class="in">＇</td><td class="out">ー</td></tr>
+      <tr><td class="in">，</td><td class="out">、</td></tr>
+      <tr><td class="in">－</td><td class="out">ー</td></tr>
+      <tr><td class="in">．</td><td class="out">。</td></tr>
+      <tr><td class="in">：</td><td class="out">ー</td></tr>
+      <tr><td class="in">；</td><td class="out">っ</td></tr>
+      <tr><td class="in">＠-</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠0</td><td class="out">そちら</td></tr>
+      <tr><td class="in">＠1</td><td class="out">この</td></tr>
+      <tr><td class="in">＠2</td><td class="out">その</td></tr>
+      <tr><td class="in">＠3</td><td class="out">あの</td></tr>
+      <tr><td class="in">＠4</td><td class="out">どの</td></tr>
+      <tr><td class="in">＠5</td><td class="out">これ</td></tr>
+      <tr><td class="in">＠6</td><td class="out">それ</td></tr>
+      <tr><td class="in">＠7</td><td class="out">あれ</td></tr>
+      <tr><td class="in">＠8</td><td class="out">どれ</td></tr>
+      <tr><td class="in">＠9</td><td class="out">こちら</td></tr>
+      <tr><td class="in">＠:</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">＠;</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">＠[</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">＠\</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠]</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">＠^</td><td class="out">どちら</td></tr>
+      <tr><td class="in">＠p</td><td class="out">いたします</td></tr>
+      <tr><td class="in">＠~</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠¥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠「</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">＠」</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">＠〜</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠ー</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠：</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">＠；</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">＠［</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">＠＼</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠］</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">＠＾</td><td class="out">どちら</td></tr>
+      <tr><td class="in">＠～</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠￥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">［</td><td class="out">「</td></tr>
+      <tr><td class="in">］</td><td class="out">」</td></tr>
+      <tr><td class="in">～</td><td class="out">〜</td></tr>
+    </table>
+  </section>
+  <p class="back"><a href="tuinazookey.html">← TuinazooKey 配布ページへ戻る</a></p>
+  <p class="note" style="text-align:center;">この一覧は TUINAZIK ver. 3.07 の内容です。</p>
+</main>
+<script>
+  var finder = document.getElementById('finder');
+  finder.addEventListener('input', function () {
+    var q = finder.value.trim();
+    document.querySelectorAll('table.romaji tr').forEach(function (tr) {
+      tr.style.display = (!q || tr.textContent.indexOf(q) >= 0) ? '' : 'none';
+    });
+    document.querySelectorAll('section').forEach(function (sec) {
+      var any = false;
+      sec.querySelectorAll('table.romaji tr').forEach(function (tr) { if (tr.style.display !== 'none') any = true; });
+      sec.style.display = any ? '' : 'none';
+    });
+  });
+</script>
+</body>
+</html>
