@@ -29,6 +29,11 @@
   table.matrix th, table.matrix td { border: 1px solid var(--line); padding: 9px 12px; text-align: left; vertical-align: top; }
   table.matrix thead th { background: var(--soft); font-weight: 700; }
   table.matrix tbody th { background: var(--soft); white-space: nowrap; font-weight: 700; }
+  table.matrix.big { font-size: 17.5px; }
+  table.matrix.big th, table.matrix.big td { padding: 14px 16px; }
+  table.matrix.big td.para { background: #fdeee4; }
+  table.matrix .aka { color: var(--muted); font-size: 14.5px; }
+  .sym-lead { font-size: 18px; font-weight: 700; }
   .cols { display: flex; gap: 18px; flex-wrap: wrap; margin: 14px 0; }
   .box { flex: 1 1 300px; border: 1.5px solid var(--accent); border-radius: 8px; padding: 6px 18px 12px; background: #fff; }
   .box h3 { color: var(--accent); font-size: 17px; margin: 12px 0 6px; }
@@ -101,28 +106,29 @@
   <p class="note">※ 文節＝変換の単位になる意味の切れ目（例：「今日は／晴れた」）。</p>
 
   <h2 class="bar">移動・選択・削除 ── 単位ごとの対照表</h2>
-  <table class="matrix">
+  <p class="sym-lead">段落の操作は、Option+Shift 系でも Ctrl+Option 系でも同じ動きです。手が覚えた方の入口でどうぞ。</p>
+  <table class="matrix big">
     <thead>
-      <tr><th></th><th>文字（Ctrl）</th><th>文節（Option）</th><th>段落（Option）</th></tr>
+      <tr><th></th><th>文字</th><th>文節</th><th>段落</th></tr>
     </thead>
     <tbody>
       <tr>
         <th>移動</th>
-        <td>B＝前の文字　F＝次の文字<br>P＝上へ（縦書き時は右）<br>N＝下へ（縦書き時は左）</td>
-        <td>B＝前の文節　F＝次の文節</td>
-        <td>P＝前の段落　N＝次の段落<br>（文書のみ）</td>
+        <td>Ctrl+B＝前の文字<br>Ctrl+F＝次の文字<br>Ctrl+P＝上へ（縦書き時は右）<br>Ctrl+N＝下へ（縦書き時は左）</td>
+        <td>Option+B＝前の文節<br>Option+F＝次の文節</td>
+        <td class="para">Option+P＝前の段落<br>Option+N＝次の段落<br><span class="aka">別名：Ctrl+Option+P／N</span><br>（文書のみ）</td>
       </tr>
       <tr>
         <th>選択</th>
         <td>（将来のレイヤーとして予約）</td>
-        <td>Shift+B＝前へ選択<br>Shift+F＝次へ選択</td>
-        <td>Shift+P＝前へ　Shift+N＝次へ<br>（文書のみ）</td>
+        <td>Option+Shift+B＝前へ選択<br>Option+Shift+F＝次へ選択</td>
+        <td class="para">Option+Shift+P＝前へ選択<br>Option+Shift+N＝次へ選択<br><span class="aka">別名：Ctrl+Option+Shift+P／N</span><br>（文書のみ）</td>
       </tr>
       <tr>
         <th>削除</th>
-        <td>H＝後方の文字<br>D＝前方の文字</td>
-        <td>H＝後方の文節<br>D＝前方の文節</td>
-        <td>H＝後方の段落<br>D＝前方の段落<br>（Ctrl+Option）</td>
+        <td>Ctrl+H＝後方の文字<br>Ctrl+D＝前方の文字</td>
+        <td>Option+H＝後方の文節<br>Option+D＝前方の文節</td>
+        <td class="para">Ctrl+Option+H＝後方の段落<br>Ctrl+Option+D＝前方の段落<br><span class="aka">別名：Option+Shift+H／D</span><br>（ヤンク用に残さない）</td>
       </tr>
     </tbody>
   </table>
