@@ -25,10 +25,15 @@
   header h1 rt { font-size: 13px; color: var(--muted); letter-spacing: .35em; font-weight: 400; }
   header h1 { font-size: 38px; font-weight: 600; letter-spacing: 0.1em; margin-top: 18px; }
   header .tagline { color: var(--accent); font-size: 19px; letter-spacing: 0.14em; margin-top: 4px; }
-  .share-nav { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin-top: 14px; font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
-  .share-nav .share-label { font-size: 11.5px; color: var(--muted); align-self: center; margin-right: 2px; }
-  .share-nav a { font-size: 11.5px; font-weight: 700; color: #6b6156; background: rgba(255,255,255,.85); border: 1px solid var(--line); border-radius: 999px; padding: 4px 11px; text-decoration: none; line-height: 1.5; }
-  .share-nav a:hover { color: var(--accent); border-color: var(--accent); }
+  .share-nav { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; margin-top: 14px; }
+  .share-nav a { width: 30px; height: 30px; border-radius: 8px; display: inline-flex; align-items: center; justify-content: center; text-decoration: none; box-shadow: 0 1px 4px rgba(38,34,30,.18); }
+  .share-nav a svg { width: 16px; height: 16px; fill: #fff; display: block; }
+  .share-nav a:hover { opacity: 0.82; }
+  .share-nav a.share-x { background: #000; }
+  .share-nav a.share-fb { background: #1877f2; }
+  .share-nav a.share-hb { background: #00a4de; }
+  .share-nav a.share-note { background: #41c9b4; }
+  .share-nav a.share-line { background: #06c755; }
   @media (min-width: 761px) {
     .share-nav { position: fixed; top: 58px; right: 14px; z-index: 50; margin-top: 0; justify-content: flex-end; max-width: 320px; }
   }
@@ -145,11 +150,11 @@
   <h1><ruby>TuinazooKey<rt>ついなずーきー</rt></ruby></h1>
   <p class="tagline">漢字変換のその先へ。</p>
   <nav class="share-nav" aria-label="このページを共有">
-    <span class="share-label">シェア</span>
-    <a href="https://twitter.com/intent/tweet?hashtags=TuinazooKey&amp;url=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener">Xでポスト</a>
-    <a href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener">Facebook</a>
-    <a href="https://b.hatena.ne.jp/entry/s/kisaragi-an.com/tuinazookey.html" target="_blank" rel="noopener">はてブ</a>
-    <a href="https://note.com/intent/post?url=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener">noteで書く</a>
+    <a class="share-x" href="https://twitter.com/intent/tweet?hashtags=TuinazooKey&amp;url=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener" title="Xでポスト" aria-label="Xでポスト"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></svg></a>
+    <a class="share-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener" title="Facebookでシェア" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
+    <a class="share-hb" href="https://b.hatena.ne.jp/entry/s/kisaragi-an.com/tuinazookey.html" target="_blank" rel="noopener" title="はてなブックマークに追加" aria-label="はてなブックマークに追加"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.47 0C22.42 0 24 1.58 24 3.53v16.94c0 1.95-1.58 3.53-3.53 3.53H3.53C1.58 24 0 22.42 0 20.47V3.53C0 1.58 1.58 0 3.53 0h16.94zm-3.705 14.47c-.78 0-1.41.63-1.41 1.41s.63 1.414 1.41 1.414 1.41-.645 1.41-1.425-.63-1.41-1.41-1.41zM8.61 17.247c1.2 0 2.056-.042 2.58-.12.526-.084.976-.222 1.32-.412.45-.232.78-.564 1.02-.99s.36-.915.36-1.48c0-.78-.21-1.403-.63-1.87-.42-.48-.99-.734-1.74-.794.66-.18 1.156-.45 1.456-.81.315-.344.465-.824.465-1.424 0-.48-.103-.885-.3-1.26-.21-.36-.493-.645-.883-.87-.345-.195-.735-.315-1.215-.405-.464-.074-1.29-.12-2.474-.12H5.654v10.486H8.61zm.736-4.185c.705 0 1.185.088 1.44.262.27.18.39.495.39.93 0 .405-.135.69-.42.855-.27.18-.765.254-1.44.254H8.31v-2.297h1.05zm8.656.706v-7.06h-2.46v7.06H18zM8.925 9.08c.71 0 1.185.08 1.432.24.245.16.367.435.367.83 0 .38-.13.646-.39.804-.265.154-.747.232-1.452.232h-.57V9.08h.615z"/></svg></a>
+    <a class="share-note" href="https://note.com/intent/post?url=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener" title="noteで書く" aria-label="noteで書く"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M0 .279c4.623 0 10.953-.235 15.498-.117 6.099.156 8.39 2.813 8.468 9.374.077 3.71 0 14.335 0 14.335h-6.598c0-9.296.04-10.83 0-13.759-.078-2.578-.814-3.807-2.795-4.041-2.097-.235-7.975-.04-7.975-.04v17.84H0Z"/></svg></a>
+    <a class="share-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Fkisaragi-an.com%2Ftuinazookey.html" target="_blank" rel="noopener" title="LINEで送る" aria-label="LINEで送る"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
   </nav>
 </header>
 <main>
@@ -293,7 +298,7 @@
       <p>・アプリ内アップデートの仕組み</p>
       <p>・iCloudを使った設定・辞書の同期</p>
       <p>・書いた時刻の表記を整える変換（「ごごさんじ」→「15:00」など）</p>
-      <p>・校正機能の拡張（近い文中で同じ表現が重なったときの指摘）</p>
+      <p>・校正機能の拡張（近い文中で同じ表現が重なったときの指摘）── ✅ ver. 2.670で実装しました</p>
       <p>・ポモドーロタイマーと連動する「妖怪退治」と妖怪図鑑</p>
       <p>・門脇舞以さんの声を収録した有料版の配信</p>
       <p>・ポモドーロタイマー単体のiPhoneアプリ</p>
