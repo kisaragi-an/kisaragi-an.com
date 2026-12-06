@@ -127,6 +127,11 @@
   footer .co-name { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif;
     font-weight: 700; color: #2b2622; font-size: 15.5px; margin-bottom: 6px; }
   #voices .twitter-tweet, #voices iframe { margin-left: auto !important; margin-right: auto !important; }
+  #screenshots .shots { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 14px; }
+  #screenshots .shots figure { margin: 0; }
+  #screenshots .shots img { width: 100%; height: auto; display: block; border: 1px solid var(--line); border-radius: 8px; }
+  #screenshots .shots figcaption { font-size: 14px; margin-top: 6px; }
+  @media (max-width: 640px) { #screenshots .shots { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -135,6 +140,7 @@
     <summary>目次</summary>
     <ul>
       <li><a href="#download">ダウンロード</a></li>
+      <li><a href="#screenshots">スクリーンショット</a></li>
       <li><a href="#features">TuinazooKeyの10大特徴！</a></li>
       <li><a href="#install">インストール方法</a></li>
       <li><a href="#migration">これまでの版をお使いの方へ</a></li>
@@ -233,6 +239,18 @@
   })();
   </script>
 
+  <section id="screenshots">
+    <h2 class="gothic">スクリーンショット</h2>
+    <div class="shots">
+    <figure><a href="press-stills/01_hero.png"><img src="press-stills/01_hero.png" alt="ライブ変換と候補ウィンドウ" loading="lazy"></a><figcaption>ライブ変換で入力中。候補ウィンドウと意味パネルが入力行の近くに出ます</figcaption></figure>
+    <figure><a href="press-stills/02_meaning.png"><img src="press-stills/02_meaning.png" alt="意味パネル" loading="lazy"></a><figcaption>候補の意味を、その場で表示する意味パネル</figcaption></figure>
+    <figure><a href="press-stills/03_yokai.png"><img src="press-stills/03_yokai.png" alt="専門辞書の変換と意味表示" loading="lazy"></a><figcaption>専門辞書（妖怪）の語も変換でき、意味も確認できます</figcaption></figure>
+    <figure><a href="press-stills/04_proofread.png"><img src="press-stills/04_proofread.png" alt="校正チェック" loading="lazy"></a><figcaption>校正チェック ── 近い文中で同じ表現が重なったときの指摘</figcaption></figure>
+    <figure><a href="press-stills/05_paraphrase.png"><img src="press-stills/05_paraphrase.png" alt="AIによる書き換え提案" loading="lazy"></a><figcaption>AIによる書き換え提案 ── 案を出すのはAI、決めるのは人間</figcaption></figure>
+    <figure><a href="press-stills/06_vertical.png"><img src="press-stills/06_vertical.png" alt="縦書き入力" loading="lazy"></a><figcaption>縦書き入力。変換候補は本文の列の右側に表示されます（文例：宮沢賢治『ポラーノの広場』）</figcaption></figure>
+    <figure><a href="press-stills/07_presets.png"><img src="press-stills/07_presets.png" alt="打ち方のプリセット" loading="lazy"></a><figcaption>打ち方のプリセット ── 18種類＋カスタムから選べます</figcaption></figure>
+    </div>
+  </section>
   <section class="about">
     <p>「TuinazooKey（ついなずーきー）」は、【鬼っ子ハンターついなちゃん】プロジェクトが贈る、Mac向けのAI日本語変換システムです。</p>
     <p>このシステムは、日本の文化と日本語入力への徹底したこだわりから生まれました。最先端のAI技術を活用し、日本語入力の長い歴史と伝統を踏まえています。あくまで人間が文章を自由自在に操れるように、最大限の使い勝手の向上を主眼として開発されたソフトウェアになっています。</p>
