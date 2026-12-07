@@ -137,6 +137,11 @@
   #screenshots .shots figcaption { font-size: 14px; margin-top: 6px; }
   @media (max-width: 640px) { #screenshots .shots { grid-template-columns: 1fr; } }
   .hero-img { width: 100%; max-width: 800px; height: auto; display: block; margin: 18px auto 6px; border: 1px solid var(--line); border-radius: 10px; }
+  a.feature-banner { display: block; max-width: 800px; margin: 22px auto 4px; padding: 20px 26px; border: 2px solid var(--accent); border-radius: 12px; background: rgba(176,58,46,.06); text-decoration: none; color: inherit; }
+  a.feature-banner:hover { background: rgba(176,58,46,.12); }
+  .feature-banner .fb-label { font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif; font-weight: 700; font-size: 13px; letter-spacing: .18em; color: var(--accent); }
+  .feature-banner .fb-title { font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif; font-weight: 700; font-size: 23px; margin: 6px 0 6px; }
+  .feature-banner .fb-desc { font-size: 15px; color: var(--muted); margin: 0; }
 
   a.hero-dl {
     display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
@@ -188,6 +193,11 @@
   <p class="hero-spec"><span style="white-space:nowrap">ver. 2.676</span> ／ <span style="white-space:nowrap">macOS 13以降</span> ／ <span style="white-space:nowrap">Apple Silicon・Intel 両対応</span> ／ <span style="white-space:nowrap">署名・公証済み</span> ／ <span style="white-space:nowrap">無料</span></p>
   <p class="hero-more"><a href="#features">機能を見る ↓</a></p>
   <img class="hero-img" src="press-stills/01_hero.png" alt="巻物モニターと変換候補、意味パネル">
+  <a class="feature-banner" href="writing.html">
+    <span class="fb-label">特集</span>
+    <p class="fb-title">「書く」を助ける機能、全部見せます ── 書き方特集</p>
+    <p class="fb-desc">近くの言葉かぶり、巻物モニター、学習の手入れ、校正チェック……。文章を組み立てるための道具を、画面と動画つきで紹介します →</p>
+  </a>
 </header>
 <main>
   <p class="lead">日本語入力で本当にやりたいのは、漢字を変換することでしょうか？<br>
