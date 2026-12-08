@@ -511,7 +511,7 @@ A. お問い合わせ・バグ報告フォーム、またはメール（info@kis
 
 - TUINAZIK一覧： https://kisaragi-an.com/tuinazik.html
 
-- 『鬼っ子ハンターついなちゃん』公式サイト： https://ついなちゃん.com
+- 【鬼っ子ハンターついなちゃん】公式サイト： https://ついなちゃん.com
 
 - 公式Xアカウント： @Tuina_chan_PJ
 
