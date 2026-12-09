@@ -6,6 +6,8 @@
 - 対応環境： macOS 13以降、Apple Silicon／Intel 両対応（ユニバーサルアプリ）
 - 配布形態： 無料。Developer ID署名・Apple公証済みインストーラ（.pkg）
 - 公式サイト： https://kisaragi-an.com/tuinazookey.html
+- 使用許諾： https://kisaragi-an.com/license.html
+- プライバシーポリシー： https://kisaragi-an.com/privacy.html
 - お問い合わせ： info@kisaragi-an.com ／ バグ報告フォーム https://docs.google.com/forms/d/e/1FAIpQLSeHroBXUCRedrHo6Uz0d0WcjcVMxzIIgtgECxWtfaARG6wGoA/viewform
 - 権利表記： ©【鬼っ子ハンターついなちゃん】プロジェクト
 
@@ -48,6 +50,24 @@ tuina.73 までの ZIP 版から移る場合は、初回だけ設定の引き継
 ### アンインストール
 
 「/Library/Input Methods」から TuinazooKey.app を削除するだけです。
+
+手順は次のとおりです。
+
+1. システム設定の「キーボード」→「入力ソース」で、TuinazooKey を一覧から外す
+
+2. Finder で `/Library/Input Methods` フォルダを開き、`TuinazooKey.app` をゴミ箱に入れる（管理者パスワードを求められることがあります）
+
+3. 一度ログアウトして、ログインし直す
+
+### データの完全な消去
+
+アンインストールだけでは、学習データ・ユーザー辞書・設定は Mac の中に残ります。完全に消す場合は、バージョンに応じた保存先のフォルダを削除してください。Finder の「移動」メニュー→「フォルダへ移動」（Shift＋Command＋G）でパスを入力すると、フォルダを直接開けます。
+
+- 2.678 まで： `~/Library/Containers/com.kisaragi-an.inputmethod.TuinazooKey`（このフォルダの中に、学習データ・ユーザー辞書・設定がすべて入っています）
+
+- 2.679 以降： `~/Library/Group Containers/group.com.kisaragi-an.inputmethod.TuinazooKey`（2.679 以降は、学習データと設定の保存先がこちらのフォルダに移りました）。あわせて、`~/Library/Containers/com.kisaragi-an.inputmethod.TuinazooKey` も残っていれば削除してください。2.679 の初回起動時には、古い保存先にデータが残っていると新しい保存先へ自動でコピーされるため、片方だけ消しても、次にインストールしたときにデータが戻ってしまうことがあります
+
+フォルダをゴミ箱に入れた後は、ゴミ箱を空にすると完全に削除されます。学習データは元に戻せませんので、消去の前にご確認ください。カスタムのローマ字テーブルなど、設定画面から書き出したファイルは、書き出し先に別途残っています。あわせて消したい場合は、そちらも削除してください。
 
 ## 3. 基本の使い方
 
