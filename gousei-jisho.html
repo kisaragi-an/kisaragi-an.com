@@ -51,6 +51,19 @@
   ol.steps b { color: var(--accent); }
   ul.rules { margin-left: 1.2em; }
   ul.rules li { margin: 10px 0; }
+  .gtoc { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+  @media (min-width: 761px) { .gtoc { position: fixed; top: 14px; right: 14px; z-index: 60; } .gtoc details { min-width: 218px; } }
+  @media (max-width: 760px) { .gtoc { position: sticky; top: 0; z-index: 60; } .gtoc details { border-left: none !important; border-right: none !important; border-top: none !important; border-radius: 0 !important; } }
+  .gtoc details { position: relative; background: rgba(255,255,255,.97); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 4px 16px rgba(38,34,30,.13); }
+  .gtoc summary { cursor: pointer; list-style: none; padding: 8px 16px; font-weight: 700; font-size: 14px; color: var(--ink); }
+  .gtoc summary::-webkit-details-marker { display: none; }
+  .gtoc summary::after { content: " \25BE"; color: var(--accent); }
+  .gtoc details[open] summary::after { content: " \25B4"; }
+  .gtoc ul { position: absolute; top: calc(100% + 4px); right: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 22px rgba(38,34,30,.15); }
+  .gtoc li a { display: block; padding: 7px 10px; font-size: 14px; line-height: 1.5; color: var(--ink); text-decoration: none; border-radius: 6px; white-space: nowrap; }
+  .gtoc li a:hover { background: var(--paper); color: var(--accent); }
+  .backlink { padding: 16px 24px 0; font-size: 15px; }
+  .backlink a { color: var(--accent); text-decoration: none; font-weight: 700; }
   nav.toc { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 22px; margin: 22px 0 6px; font-size: 15px; }
   nav.toc .toc-title { font-weight: 700; letter-spacing: .1em; color: var(--accent); margin: 0 0 6px; }
   nav.toc ul { list-style: none; }
@@ -65,6 +78,33 @@
 </style>
 </head>
 <body>
+<nav class="gtoc" aria-label="目次">
+  <details id="tocDetails">
+    <summary>目次</summary>
+    <ul>
+      <li><a href="tuinazookey.html">TuinazooKey 配布ページTOP</a></li>
+      <li><a href="tuinazookey.html#download">ダウンロード</a></li>
+      <li><a href="tuinazookey.html#screenshots">スクリーンショット</a></li>
+      <li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li>
+      <li><a href="tuinazookey.html#install">インストール方法</a></li>
+      <li><a href="tuinazookey.html#migration">これまでの版をお使いの方へ</a></li>
+      <li><a href="tuinazookey.html#future">今後の予定</a></li>
+      <li><a href="tuinazookey.html#chronology">機能の年表</a></li>
+      <li><a href="tuinazookey.html#credits">クレジット</a></li>
+      <li><a href="tuinazookey.html#media">掲載情報</a></li>
+      <li><a href="tuinazookey.html#voices">ユーザーの声</a></li>
+      <li><a href="tuinazik.html">TUINAZIK一覧</a></li>
+      <li><a href="keybind.html">ついなちゃん式キーバインド</a></li>
+      <li><a href="shortcuts.html">キーボードショートカット一覧</a></li>
+      <li><a href="qa.html">Q＆A</a></li>
+      <li><a href="writing.html">書き方特集（文章作成支援）</a></li>
+      <li><a href="gousei-jisho.html">合成音声辞書・単語募集</a></li>
+      <li><a href="license.html">使用許諾</a></li>
+      <li><a href="privacy.html">プライバシーポリシー</a></li>
+    </ul>
+  </details>
+</nav>
+<p class="backlink gothic"><a href="tuinazookey.html">← TuinazooKey のページへ戻る</a></p>
 <header>
   <p class="project gothic">TuinazooKey ジャンル辞書プロジェクト</p>
   <h1>その読み方、教えてほしいんよ！</h1>
@@ -936,5 +976,10 @@
     <p>©【鬼っ子ハンターついなちゃん】プロジェクト</p>
   </footer>
 </main>
+<script>
+document.querySelectorAll('.gtoc a').forEach(function (a) {
+  a.addEventListener('click', function () { document.getElementById('tocDetails').open = false; });
+});
+</script>
 </body>
 </html>
