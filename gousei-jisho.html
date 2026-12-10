@@ -27,6 +27,8 @@
   main { max-width: 760px; margin: 0 auto; padding: 24px 24px 64px; }
   .hero { display: flex; gap: 4px; align-items: flex-end; justify-content: center; margin-top: 6px; margin-left: calc(50% - 50vw); margin-right: calc(50% - 50vw); }
   .hero img { height: min(980px, 92vh); width: auto; max-width: 49vw; object-fit: contain; }
+  .subhero { display: flex; gap: 8px; align-items: flex-end; justify-content: center; margin: 24px 0 4px; }
+  .subhero img { height: min(520px, 60vh); width: auto; max-width: 46vw; object-fit: contain; }
   .lead { font-size: 17px; margin: 26px 0 6px; }
   section { margin-top: 44px; }
   h2 { font-size: 23px; font-weight: 600; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin-bottom: 18px; }
@@ -145,8 +147,13 @@
 
 
   <section id="seedlist">
-    <h2 class="gothic">すでに収録予定の単語（616件）</h2>
+    <div class="subhero">
+      <img src="gousei-kouki.png" alt="後鬼">
+      <img src="gousei-saki.png" alt="咲ちゃん">
+    </div>
+    <h2 class="gothic">すでに収録予定の単語（618件）</h2>
     <p>投稿の前に、ここに無いか確認してみてね。検索窓に名前や読みを入れると絞り込めるよ。</p>
+    <p>読み方や運営母体に登録間違いがあったら、指摘してもらえればすぐに修正するので、お手柔らかにお願いします……！</p>
     <p><input id="seedsearch" type="search" placeholder="例：ゆかり、てと、門脇" style="width:100%;padding:10px 14px;font-size:16px;border:1px solid var(--line);border-radius:999px;background:#fff;"></p>
     <ul id="seeditems" style="list-style:none;margin-top:10px;">
 <li data-s="AiKOあいこAnimen／VOLOR">AiKO（あいこ）<span class="cv">Animen／VOLOR</span></li>
@@ -155,11 +162,11 @@
 <li data-s="蒼姫ラピスあおきらぴす株式会社i-style Project">蒼姫ラピス（あおきらぴす）<span class="cv">株式会社i-style Project</span></li>
 <li data-s="青山吉能あおやまよしの小春六花のCV">青山吉能（あおやまよしの）<span class="cv">小春六花のCV</span></li>
 <li data-s="青山龍星あおやまりゅうせいVirVox Project">青山龍星（あおやまりゅうせい）<span class="cv">VirVox Project</span></li>
-<li data-s="Akatsuki Virtual Artistsあかつきばーちゃるあーてぃすつ">Akatsuki Virtual Artists（あかつきばーちゃるあーてぃすつ）</li>
+<li data-s="Akatsuki Virtual Artists（要確認）あかつきばーちゃるあーてぃすつ">Akatsuki Virtual Artists（要確認）（あかつきばーちゃるあーてぃすつ）</li>
 <li data-s="暁記ミタマあかつきみたまニコライ・ボルコフ">暁記ミタマ（あかつきみたま）<span class="cv">ニコライ・ボルコフ</span></li>
 <li data-s="茜屋日海夏あかねやひみか東北きりたんのCV">茜屋日海夏（あかねやひみか）<span class="cv">東北きりたんのCV</span></li>
 <li data-s="赤乃みずきあかのみずき櫻歌ミコのCV">赤乃みずき（あかのみずき）<span class="cv">櫻歌ミコのCV</span></li>
-<li data-s="AkiGlancyあきぐらんしーDaina">AkiGlancy（あきぐらんしー）<span class="cv">Daina</span></li>
+<li data-s="AkiGlancy（要確認）あきぐらんしーDainaのCV">AkiGlancy（要確認）（あきぐらんしー）<span class="cv">DainaのCV</span></li>
 <li data-s="あきこロイドちゃんあきころいどちゃん株式会社AHS／ヤマハ株式会社">あきこロイドちゃん（あきころいどちゃん）<span class="cv">株式会社AHS／ヤマハ株式会社</span></li>
 <li data-s="AKITOあきとヤマハ株式会社">AKITO（あきと）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="浅川悠あさかわゆう巡音ルカのCV">浅川悠（あさかわゆう）<span class="cv">巡音ルカのCV</span></li>
@@ -168,7 +175,7 @@
 <li data-s="ASTERIANあすてりあんEclipsed Sounds">ASTERIAN（あすてりあん）<span class="cv">Eclipsed Sounds</span></li>
 <li data-s="彩澄しゅおあすみしゅお株式会社AHS">彩澄しゅお（あすみしゅお）<span class="cv">株式会社AHS</span></li>
 <li data-s="彩澄りりせあすみりりせ株式会社AHS">彩澄りりせ（あすみりりせ）<span class="cv">株式会社AHS</span></li>
-<li data-s="AZUKIあずきSyo Music（要確認）">AZUKI（あずき）<span class="cv">Syo Music（要確認）</span></li>
+<li data-s="AZUKIあずきSyo Music">AZUKI（あずき）<span class="cv">Syo Music</span></li>
 <li data-s="足立レイあだちれい株式会社エーアイ／株式会社ZAN-SHIN">足立レイ（あだちれい）<span class="cv">株式会社エーアイ／株式会社ZAN-SHIN</span></li>
 <li data-s="Animenあにめん">Animen（あにめん）</li>
 <li data-s="AvannaあばんなZero-G">Avanna（あばんな）<span class="cv">Zero-G</span></li>
@@ -184,36 +191,36 @@
 <li data-s="岸曉あんしゃおDreamtonics株式会社">岸曉（あんしゃお）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="ANDIあんでぃAUDIOLOGIE">ANDI（あんでぃ）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="ANDI VesperあんでぃべすぱーAUDIOLOGIE">ANDI Vesper（あんでぃべすぱー）<span class="cv">AUDIOLOGIE</span></li>
-<li data-s="杏戸ゆげあんどうゆげ雪解">杏戸ゆげ（あんどうゆげ）<span class="cv">雪解</span></li>
-<li data-s="杏音鳥音あんのんとりねヤマハ株式会社">杏音鳥音（あんのんとりね）<span class="cv">ヤマハ株式会社</span></li>
+<li data-s="杏戸ゆげあんどうゆげ雪解のCV">杏戸ゆげ（あんどうゆげ）<span class="cv">雪解のCV</span></li>
+<li data-s="杏音鳥音（要確認）あんのんとりねヤマハ株式会社">杏音鳥音（要確認）（あんのんとりね）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="ANRIあんりAUDIOLOGIE">ANRI（あんり）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="ANRI ArcaneあんりあーけいんAUDIOLOGIE">ANRI Arcane（あんりあーけいん）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="ANRI Arcane RDXあんりあーけいんあーるでぃーえっくすAUDIOLOGIE">ANRI Arcane RDX（あんりあーけいんあーるでぃーえっくす）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="ANRI RequiemあんりれくいえむAUDIOLOGIE">ANRI Requiem（あんりれくいえむ）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="ArchieあーちーDreamtonics株式会社">Archie（あーちー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="IAいあ1st PLACE株式会社">IA（いあ）<span class="cv">1st PLACE株式会社</span></li>
-<li data-s="言和いぇんほー上海禾念（Vsinger）">言和（いぇんほー）<span class="cv">上海禾念（Vsinger）</span></li>
+<li data-s="言和（要確認）いぇんほー上海禾念（Vsinger）">言和（要確認）（いぇんほー）<span class="cv">上海禾念（Vsinger）</span></li>
 <li data-s="伊織弓鶴いおりゆづる株式会社エーアイ">伊織弓鶴（いおりゆづる）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="Eclipsed Soundsいくりぷすどさうんず">Eclipsed Sounds（いくりぷすどさうんず）</li>
 <li data-s="池澤春菜いけざわはるなMac音ナナのCV">池澤春菜（いけざわはるな）<span class="cv">Mac音ナナのCV</span></li>
 <li data-s="井澤詩織いざわしおり勢良愛奈のCV">井澤詩織（いざわしおり）<span class="cv">勢良愛奈のCV</span></li>
 <li data-s="石黒千尋いしぐろちひろ結月ゆかり／結月ゆかりMμのCV">石黒千尋（いしぐろちひろ）<span class="cv">結月ゆかり／結月ゆかりMμのCV</span></li>
-<li data-s="伊藤千晃いとうちあきChika">伊藤千晃（いとうちあき）<span class="cv">Chika</span></li>
+<li data-s="伊藤千晃いとうちあきChikaのCV">伊藤千晃（いとうちあき）<span class="cv">ChikaのCV</span></li>
 <li data-s="伊藤ゆいないとうゆいなずんだもんのCV">伊藤ゆいな（いとうゆいな）<span class="cv">ずんだもんのCV</span></li>
 <li data-s="伊波杏樹いなみあんじゅすずきつづみのCV">伊波杏樹（いなみあんじゅ）<span class="cv">すずきつづみのCV</span></li>
 <li data-s="井上喜久子いのうえきくこ桜乃そらのCV">井上喜久子（いのうえきくこ）<span class="cv">桜乃そらのCV</span></li>
-<li data-s="祈Inoryいのり楽正綾">祈Inory（いのり）<span class="cv">楽正綾</span></li>
+<li data-s="祈Inory（要確認）いのり楽正綾のCV">祈Inory（要確認）（いのり）<span class="cv">楽正綾のCV</span></li>
 <li data-s="依惟いゆいDreamtonics株式会社">依惟（いゆい）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="韻泉いんせんDreamtonics株式会社">韻泉（いんせん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="依惟いーうぇいDreamtonics株式会社">依惟（いーうぇい）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="奕夕いーしーDreamtonics株式会社">奕夕（いーしー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="WILうぃるヤマハ株式会社">WIL（うぃる）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="Wei ShuうぇいしゅーDreamtonics株式会社">Wei Shu（うぇいしゅー）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Wei Shu（要確認）うぇいしゅーDreamtonics株式会社">Wei Shu（要確認）（うぇいしゅー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="未抒うぇいしゅーDreamtonics株式会社">未抒（うぇいしゅー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="WeinaうぇいなDreamtonics株式会社">Weina（うぇいな）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="兎眠りおんうさみりおん夢眠ねむ">兎眠りおん（うさみりおん）<span class="cv">夢眠ねむ</span></li>
 <li data-s="歌愛ユキうたあてゆき株式会社AHS">歌愛ユキ（うたあてゆき）<span class="cv">株式会社AHS</span></li>
-<li data-s="歌手音ピコうたたねぴこ歌手音ピコ運営（要確認）">歌手音ピコ（うたたねぴこ）<span class="cv">歌手音ピコ運営（要確認）</span></li>
+<li data-s="歌手音ピコうたたねぴこ歌手音ピコ運営">歌手音ピコ（うたたねぴこ）<span class="cv">歌手音ピコ運営</span></li>
 <li data-s="唄音ウタうたねうた飴屋／菖蒲">唄音ウタ（うたねうた）<span class="cv">飴屋／菖蒲</span></li>
 <li data-s="羽ノ華うのか株式会社エーアイ">羽ノ華（うのか）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="蘊華うんかDreamtonics株式会社">蘊華（うんか）<span class="cv">Dreamtonics株式会社</span></li>
@@ -221,18 +228,18 @@
 <li data-s="永夜Minusえいやまいなす平行四界（MEDIUM5）">永夜Minus（えいやまいなす）<span class="cv">平行四界（MEDIUM5）</span></li>
 <li data-s="奕夕えきせきDreamtonics株式会社">奕夕（えきせき）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="EXIT TUNES株式会社えぐじっとちゅーんずかぶしきがいしゃ">EXIT TUNES株式会社（えぐじっとちゅーんずかぶしきがいしゃ）</li>
-<li data-s="江口菜子えぐちなこ蒼姫ラピス">江口菜子（えぐちなこ）<span class="cv">蒼姫ラピス</span></li>
+<li data-s="江口菜子えぐちなこ蒼姫ラピスのCV">江口菜子（えぐちなこ）<span class="cv">蒼姫ラピスのCV</span></li>
 <li data-s="SSS合同会社えすえすえすごうどうがいしゃ">SSS合同会社（えすえすえすごうどうがいしゃ）</li>
-<li data-s="SBS Artechえすびーえすあーてっく">SBS Artech（えすびーえすあーてっく）</li>
+<li data-s="SBS Artech（要確認）えすびーえすあーてっく">SBS Artech（要確認）（えすびーえすあーてっく）</li>
 <li data-s="EttaえったDreamtonics株式会社">Etta（えった）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="M.CaytonえむけいとんWILのCV">M.Cayton（えむけいとん）<span class="cv">WILのCV</span></li>
 <li data-s="Eleanor ForteえれのあふぉるてAnimen／VOLOR">Eleanor Forte（えれのあふぉるて）<span class="cv">Animen／VOLOR</span></li>
 <li data-s="役ついなえんのついなついなちゃんの術者名（CV：門脇舞以）">役ついな（えんのついな）<span class="cv">ついなちゃんの術者名（CV：門脇舞以）</span></li>
-<li data-s="AI ナースロボ＿タイプTえーあいなーすろぼたいぷてぃー日本調剤株式会社（要確認）">AI ナースロボ＿タイプT（えーあいなーすろぼたいぷてぃー）<span class="cv">日本調剤株式会社（要確認）</span></li>
+<li data-s="AI ナースロボ＿タイプTえーあいなーすろぼたいぷてぃー日本調剤株式会社">AI ナースロボ＿タイプT（えーあいなーすろぼたいぷてぃー）<span class="cv">日本調剤株式会社</span></li>
 <li data-s="A.I.VOICEえーあいぼいす">A.I.VOICE（えーあいぼいす）</li>
 <li data-s="櫻歌ミコおうかみこ株式会社エーアイ／ヤマハ株式会社">櫻歌ミコ（おうかみこ）<span class="cv">株式会社エーアイ／ヤマハ株式会社</span></li>
-<li data-s="奥斯卡おうすか飛天膠囊（E-Capsule／VOICEMITH）">奥斯卡（おうすか）<span class="cv">飛天膠囊（E-Capsule／VOICEMITH）</span></li>
-<li data-s="王文儀おうぶんぎ心華">王文儀（おうぶんぎ）<span class="cv">心華</span></li>
+<li data-s="奥斯卡（要確認）おうすか飛天膠囊（E-Capsule／VOICEMITH）">奥斯卡（要確認）（おうすか）<span class="cv">飛天膠囊（E-Capsule／VOICEMITH）</span></li>
+<li data-s="王文儀（要確認）おうぶんぎ心華のCV">王文儀（要確認）（おうぶんぎ）<span class="cv">心華のCV</span></li>
 <li data-s="奥野香耶おくのかや花隈千冬のCV">奥野香耶（おくのかや）<span class="cv">花隈千冬のCV</span></li>
 <li data-s="おじーちゃんおじーちゃんついなちゃんの祖父、本名：如月宝庵（CV：黒田浩史）">おじーちゃん（おじーちゃん）<span class="cv">ついなちゃんの祖父、本名：如月宝庵（CV：黒田浩史）</span></li>
 <li data-s="OSCARおすかー飛天膠囊（E-Capsule／VOICEMITH）">OSCAR（おすかー）<span class="cv">飛天膠囊（E-Capsule／VOICEMITH）</span></li>
@@ -241,11 +248,12 @@
 <li data-s="音街ウナおとまちうな株式会社インターネット">音街ウナ（おとまちうな）<span class="cv">株式会社インターネット</span></li>
 <li data-s="鬼っ子ハンターおにっこはんたーついなちゃんの肩書き・作品名の一部">鬼っ子ハンター（おにっこはんたー）<span class="cv">ついなちゃんの肩書き・作品名の一部</span></li>
 <li data-s="【鬼っ子ハンターついなちゃん】おにっこはんたーついなちゃん作品名">【鬼っ子ハンターついなちゃん】（おにっこはんたーついなちゃん）<span class="cv">作品名</span></li>
+<li data-s="【鬼っ子ハンターついなちゃん】プロジェクトおにっこはんたーついなちゃんぷろじぇくと運営プロジェクト">【鬼っ子ハンターついなちゃん】プロジェクト（おにっこはんたーついなちゃんぷろじぇくと）<span class="cv">運営プロジェクト</span></li>
 <li data-s="ONEおね1st PLACE株式会社">ONE（おね）<span class="cv">1st PLACE株式会社</span></li>
 <li data-s="OИEおね1st PLACE株式会社">OИE（おね）<span class="cv">1st PLACE株式会社</span></li>
-<li data-s="小山乃舞世おやまのまよ重音テトのCV">小山乃舞世（おやまのまよ）<span class="cv">重音テトのCV</span></li>
+<li data-s="小山乃舞世（要確認）おやまのまよ重音テトのCV">小山乃舞世（要確認）（おやまのまよ）<span class="cv">重音テトのCV</span></li>
 <li data-s="OliverおりばーPowerFX">Oliver（おりばー）<span class="cv">PowerFX</span></li>
-<li data-s="AUDIOLOGIEおーでぃおろじー">AUDIOLOGIE（おーでぃおろじー）</li>
+<li data-s="AUDIOLOGIE（要確認）おーでぃおろじー">AUDIOLOGIE（要確認）（おーでぃおろじー）</li>
 <li data-s="OpenUtauおーぷんうたう">OpenUtau（おーぷんうたう）</li>
 <li data-s="AurielleおーりえるDreamtonics株式会社">Aurielle（おーりえる）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="海伊かいい平行四界（MEDIUM5）">海伊（かいい）<span class="cv">平行四界（MEDIUM5）</span></li>
@@ -265,7 +273,7 @@
 <li data-s="春日部つむぎかすかべつむぎ春日部つむぎプロジェクト">春日部つむぎ（かすかべつむぎ）<span class="cv">春日部つむぎプロジェクト</span></li>
 <li data-s="春日部つむぎプロジェクトかすかべつむぎぷろじぇくと">春日部つむぎプロジェクト（かすかべつむぎぷろじぇくと）</li>
 <li data-s="カゼヒキVかぜひきぶい株式会社インターネット／ヤマハ株式会社">カゼヒキV（かぜひきぶい）<span class="cv">株式会社インターネット／ヤマハ株式会社</span></li>
-<li data-s="加藤有加利かとうゆかりRana">加藤有加利（かとうゆかり）<span class="cv">Rana</span></li>
+<li data-s="加藤有加利かとうゆかりRanaのCV">加藤有加利（かとうゆかり）<span class="cv">RanaのCV</span></li>
 <li data-s="門脇舞以かどわきまいついなちゃんのCV">門脇舞以（かどわきまい）<span class="cv">ついなちゃんのCV</span></li>
 <li data-s="花奏かなでヤマハ株式会社">花奏（かなで）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="カノンかのん波音リツのCV">カノン（かのん）<span class="cv">波音リツのCV</span></li>
@@ -278,7 +286,7 @@
 <li data-s="株式会社インターネットかぶしきがいしゃいんたーねっと">株式会社インターネット（かぶしきがいしゃいんたーねっと）</li>
 <li data-s="株式会社ウィーブかぶしきがいしゃうぃーぶ">株式会社ウィーブ（かぶしきがいしゃうぃーぶ）</li>
 <li data-s="株式会社エクシングかぶしきがいしゃえくしんぐ">株式会社エクシング（かぶしきがいしゃえくしんぐ）</li>
-<li data-s="株式会社ST MEDiAかぶしきがいしゃえすてぃーめでぃあ">株式会社ST MEDiA（かぶしきがいしゃえすてぃーめでぃあ）</li>
+<li data-s="株式会社ST MEDiA（要確認）かぶしきがいしゃえすてぃーめでぃあ">株式会社ST MEDiA（要確認）（かぶしきがいしゃえすてぃーめでぃあ）</li>
 <li data-s="株式会社エルクリエイションかぶしきがいしゃえるくりえいしょん">株式会社エルクリエイション（かぶしきがいしゃえるくりえいしょん）</li>
 <li data-s="株式会社エーアイかぶしきがいしゃえーあい">株式会社エーアイ（かぶしきがいしゃえーあい）</li>
 <li data-s="株式会社AHSかぶしきがいしゃえーえいちえす">株式会社AHS（かぶしきがいしゃえーえいちえす）</li>
@@ -299,8 +307,8 @@
 <li data-s="株式会社ブシロードかぶしきがいしゃぶしろーど">株式会社ブシロード（かぶしきがいしゃぶしろーど）</li>
 <li data-s="株式会社ブシロードミュージックかぶしきがいしゃぶしろーどみゅーじっく">株式会社ブシロードミュージック（かぶしきがいしゃぶしろーどみゅーじっく）</li>
 <li data-s="株式会社MUGENかぶしきがいしゃむげん">株式会社MUGEN（かぶしきがいしゃむげん）</li>
-<li data-s="鎌田千裕かまたちひろメルリ">鎌田千裕（かまたちひろ）<span class="cv">メルリ</span></li>
-<li data-s="鎌田歩乃佳かまたほのかあんこもんのCV">鎌田歩乃佳（かまたほのか）<span class="cv">あんこもんのCV</span></li>
+<li data-s="鎌田千裕かまたちひろメルリのCV">鎌田千裕（かまたちひろ）<span class="cv">メルリのCV</span></li>
+<li data-s="鎌田歩乃佳（要確認）かまたほのかあんこもんのCV">鎌田歩乃佳（要確認）（かまたほのか）<span class="cv">あんこもんのCV</span></li>
 <li data-s="KAMITSUBAKI STUDIOかみつばきすたじお">KAMITSUBAKI STUDIO（かみつばきすたじお）</li>
 <li data-s="CamilaかみらDreamtonics株式会社">Camila（かみら）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="神威がくぽかむいがくぽ株式会社インターネット">神威がくぽ（かむいがくぽ）<span class="cv">株式会社インターネット</span></li>
@@ -312,8 +320,8 @@
 <li data-s="カーターかーたー剣崎雌雄のCV">カーター（かーたー）<span class="cv">剣崎雌雄のCV</span></li>
 <li data-s="艾可がいかAnimen／VOLOR">艾可（がいか）<span class="cv">Animen／VOLOR</span></li>
 <li data-s="ガイノイド株式会社がいのにどかぶしきがいしゃ">ガイノイド株式会社（がいのにどかぶしきがいしゃ）</li>
-<li data-s="楽正龍牙がくしょうりゅうが上海禾念（Vsinger）">楽正龍牙（がくしょうりゅうが）<span class="cv">上海禾念（Vsinger）</span></li>
-<li data-s="楽正綾がくしょうりん上海禾念（Vsinger）">楽正綾（がくしょうりん）<span class="cv">上海禾念（Vsinger）</span></li>
+<li data-s="楽正龍牙（要確認）がくしょうりゅうが上海禾念（Vsinger）">楽正龍牙（要確認）（がくしょうりゅうが）<span class="cv">上海禾念（Vsinger）</span></li>
+<li data-s="楽正綾（要確認）がくしょうりん上海禾念（Vsinger）">楽正綾（要確認）（がくしょうりん）<span class="cv">上海禾念（Vsinger）</span></li>
 <li data-s="がくっぽいどがくっぽいど株式会社インターネット">がくっぽいど（がくっぽいど）<span class="cv">株式会社インターネット</span></li>
 <li data-s="GACKTがくと神威がくぽのCV">GACKT（がくと）<span class="cv">神威がくぽのCV</span></li>
 <li data-s="ガチャッポイドがちゃっぽいど株式会社インターネット／株式会社AHS">ガチャッポイド（がちゃっぽいど）<span class="cv">株式会社インターネット／株式会社AHS</span></li>
@@ -329,8 +337,8 @@
 <li data-s="喜多村英梨きたむらえりCULのCV">喜多村英梨（きたむらえり）<span class="cv">CULのCV</span></li>
 <li data-s="キッタホノカきったほのかMAIのCV">キッタホノカ（きったほのか）<span class="cv">MAIのCV</span></li>
 <li data-s="木戸衣吹きどいぶき東北イタコのCV">木戸衣吹（きどいぶき）<span class="cv">東北イタコのCV</span></li>
-<li data-s="キム・ダヒきむだひSeeU">キム・ダヒ（きむだひ）<span class="cv">SeeU</span></li>
-<li data-s="九州そらきゅうしゅうそら九州そらプロジェクト（要確認）">九州そら（きゅうしゅうそら）<span class="cv">九州そらプロジェクト（要確認）</span></li>
+<li data-s="キム・ダヒきむだひSeeUのCV">キム・ダヒ（きむだひ）<span class="cv">SeeUのCV</span></li>
+<li data-s="九州そらきゅうしゅうそら九州そらプロジェクト">九州そら（きゅうしゅうそら）<span class="cv">九州そらプロジェクト</span></li>
 <li data-s="KYOきょうヤマハ株式会社">KYO（きょう）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="京町セイカきょうまちせいか精華町">京町セイカ（きょうまちせいか）<span class="cv">精華町</span></li>
 <li data-s="麒ヶ島宗麟きりがしまそうりんVirVox Project">麒ヶ島宗麟（きりがしまそうりん）<span class="cv">VirVox Project</span></li>
@@ -344,7 +352,7 @@
 <li data-s="栗田穣崇くりたしげたか栗田まろんのCV">栗田穣崇（くりたしげたか）<span class="cv">栗田まろんのCV</span></li>
 <li data-s="栗田まろんくりたまろん株式会社ドワンゴ">栗田まろん（くりたまろん）<span class="cv">株式会社ドワンゴ</span></li>
 <li data-s="クリプトン・フューチャー・メディア株式会社くりぷとんふゅーちゃーめでぃあかぶしきがいしゃ">クリプトン・フューチャー・メディア株式会社（くりぷとんふゅーちゃーめでぃあかぶしきがいしゃ）</li>
-<li data-s="くるくる数字くるくるすうじゲキヤクV／カゼヒキV">くるくる数字（くるくるすうじ）<span class="cv">ゲキヤクV／カゼヒキV</span></li>
+<li data-s="くるくる数字くるくるすうじゲキヤクV／カゼヒキVのCV">くるくる数字（くるくるすうじ）<span class="cv">ゲキヤクV／カゼヒキVのCV</span></li>
 <li data-s="黒沢冴白くろさわこはくVirVox Project">黒沢冴白（くろさわこはく）<span class="cv">VirVox Project</span></li>
 <li data-s="黒田浩史くろだひろし如月宝庵のCV">黒田浩史（くろだひろし）<span class="cv">如月宝庵のCV</span></li>
 <li data-s="玄野武宏くろのたけひろVirVox Project">玄野武宏（くろのたけひろ）<span class="cv">VirVox Project</span></li>
@@ -357,7 +365,7 @@
 <li data-s="ゲンブげんぶAnimen／VOLOR">ゲンブ（げんぶ）<span class="cv">Animen／VOLOR</span></li>
 <li data-s="小岩井ことりこいわいことり鳴花ヒメ／鳴花ミコトのCV">小岩井ことり（こいわいことり）<span class="cv">鳴花ヒメ／鳴花ミコトのCV</span></li>
 <li data-s="CoeAvatarこえあばたー">CoeAvatar（こえあばたー）</li>
-<li data-s="COEIROINKこえいろ">COEIROINK（こえいろ）</li>
+<li data-s="COEIROINKこえいろいんく">COEIROINK（こえいろいんく）</li>
 <li data-s="コエステ株式会社こえすてかぶしきがいしゃ">コエステ株式会社（こえすてかぶしきがいしゃ）</li>
 <li data-s="coestationこえすてーしょん">coestation（こえすてーしょん）</li>
 <li data-s="コエステーションこえすてーしょん">コエステーション（こえすてーしょん）</li>
@@ -367,14 +375,14 @@
 <li data-s="kokoneここねガイノイド株式会社">kokone（ここね）<span class="cv">ガイノイド株式会社</span></li>
 <li data-s="COCOROBOこころぼシャープ株式会社">COCOROBO（こころぼ）<span class="cv">シャープ株式会社</span></li>
 <li data-s="小坂井祐莉絵こさかいゆりえRIAのCV">小坂井祐莉絵（こさかいゆりえ）<span class="cv">RIAのCV</span></li>
-<li data-s="小太刀咲夜こだちさくやproject Unreally">小太刀咲夜（こだちさくや）<span class="cv">project Unreally</span></li>
+<li data-s="小太刀咲夜こだちさくや">小太刀咲夜（こだちさくや）</li>
 <li data-s="琴葉葵ことのはあおい株式会社エーアイ">琴葉葵（ことのはあおい）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="琴葉茜ことのはあかね株式会社エーアイ">琴葉茜（ことのはあかね）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="琴詠ニアことよみにあ株式会社ドワンゴ">琴詠ニア（ことよみにあ）<span class="cv">株式会社ドワンゴ</span></li>
 <li data-s="小春六花こはるりっか合同会社TOKYO6 ENTERTAINMENT">小春六花（こはるりっか）<span class="cv">合同会社TOKYO6 ENTERTAINMENT</span></li>
 <li data-s="小林小太郎こばやしこたろう小林コタローの本名">小林小太郎（こばやしこたろう）<span class="cv">小林コタローの本名</span></li>
 <li data-s="小林コタローこばやしこたろー登場人物（CV：葵木奏向）">小林コタロー（こばやしこたろー）<span class="cv">登場人物（CV：葵木奏向）</span></li>
-<li data-s="小林幸子こばやしさちこSachiko">小林幸子（こばやしさちこ）<span class="cv">Sachiko</span></li>
+<li data-s="小林幸子こばやしさちこSachikoのCV">小林幸子（こばやしさちこ）<span class="cv">SachikoのCV</span></li>
 <li data-s="古俣麻弥こまたまや鈴乃のCV">古俣麻弥（こまたまや）<span class="cv">鈴乃のCV</span></li>
 <li data-s="狐面党こめんとう九尾の狐復活を目論む秘密結社">狐面党（こめんとう）<span class="cv">九尾の狐復活を目論む秘密結社</span></li>
 <li data-s="合同会社如月庵ごうどうがいしゃきさらぎあん">合同会社如月庵（ごうどうがいしゃきさらぎあん）</li>
@@ -387,7 +395,7 @@
 <li data-s="佐伯伊織さえきいおり蓮鬼ねむのCV">佐伯伊織（さえきいおり）<span class="cv">蓮鬼ねむのCV</span></li>
 <li data-s="さかさか黒沢冴白のCV">さか（さか）<span class="cv">黒沢冴白のCV</span></li>
 <li data-s="榊原ゆいさかきばらゆい琴葉茜／琴葉葵のCV">榊原ゆい（さかきばらゆい）<span class="cv">琴葉茜／琴葉葵のCV</span></li>
-<li data-s="坂本美雨さかもとみうMew">坂本美雨（さかもとみう）<span class="cv">Mew</span></li>
+<li data-s="坂本美雨さかもとみうMewのCV">坂本美雨（さかもとみう）<span class="cv">MewのCV</span></li>
 <li data-s="Saki AIさきDreamtonics株式会社">Saki AI（さき）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="咲ちゃんさきちゃん合同会社如月庵">咲ちゃん（さきちゃん）<span class="cv">合同会社如月庵</span></li>
 <li data-s="SAKURAさくらヤマハ株式会社">SAKURA（さくら）<span class="cv">ヤマハ株式会社</span></li>
@@ -395,14 +403,14 @@
 <li data-s="Sachikoさちこヤマハ株式会社">Sachiko（さちこ）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="さとうささらさとうささらCeVIOプロジェクト（株式会社テクノスピーチ）">さとうささら（さとうささら）<span class="cv">CeVIOプロジェクト（株式会社テクノスピーチ）</span></li>
 <li data-s="佐藤聡美さとうさとみ東北ずん子のCV">佐藤聡美（さとうさとみ）<span class="cv">東北ずん子のCV</span></li>
-<li data-s="Sam BlakesleeさむぶれいくすりーDex">Sam Blakeslee（さむぶれいくすりー）<span class="cv">Dex</span></li>
+<li data-s="Sam Blakeslee（要確認）さむぶれいくすりーDexのCV">Sam Blakeslee（要確認）（さむぶれいくすりー）<span class="cv">DexのCV</span></li>
 <li data-s="SARAHさらヤマハ株式会社">SARAH（さら）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="SAROSさろすEclipsed Sounds">SAROS（さろす）<span class="cv">Eclipsed Sounds</span></li>
 <li data-s="参者燦様さんしゃさんよう丹下琴絵Project">参者燦様（さんしゃさんよう）<span class="cv">丹下琴絵Project</span></li>
-<li data-s="山新さんしん洛天依">山新（さんしん）<span class="cv">洛天依</span></li>
+<li data-s="山新（要確認）さんしん洛天依のCV">山新（要確認）（さんしん）<span class="cv">洛天依のCV</span></li>
 <li data-s="SANDRAさんどらヤマハ株式会社">SANDRA（さんどら）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="サーラちゃんさまさーらちゃんさま株式会社エーアイ">サーラちゃんさま（さーらちゃんさま）<span class="cv">株式会社エーアイ</span></li>
-<li data-s="椎名桃香しいなももか暁記ミタマのCV">椎名桃香（しいなももか）<span class="cv">暁記ミタマのCV</span></li>
+<li data-s="椎名桃香（要確認）しいなももか暁記ミタマのCV">椎名桃香（要確認）（しいなももか）<span class="cv">暁記ミタマのCV</span></li>
 <li data-s="潮崎かずきしおさきかずき株式会社エーアイ">潮崎かずき（しおさきかずき）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="SHIONしおんヤマハ株式会社">SHION（しおん）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="詩岸しがん平行四界（MEDIUM5）">詩岸（しがん）<span class="cv">平行四界（MEDIUM5）</span></li>
@@ -414,26 +422,27 @@
 <li data-s="しほんしほん風花ゆきのCV">しほん（しほん）<span class="cv">風花ゆきのCV</span></li>
 <li data-s="下田麻美しもだあさみ鏡音リン／鏡音レンのCV">下田麻美（しもだあさみ）<span class="cv">鏡音リン／鏡音レンのCV</span></li>
 <li data-s="韶泠しゃおりんDreamtonics株式会社">韶泠（しゃおりん）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="Xia Yu Yaoしゃゆーやお飛天膠囊（E-Capsule／VOICEMITH）">Xia Yu Yao（しゃゆーやお）<span class="cv">飛天膠囊（E-Capsule／VOICEMITH）</span></li>
+<li data-s="Xia Yu Yao（要確認）しゃゆーやお飛天膠囊（E-Capsule／VOICEMITH）">Xia Yu Yao（要確認）（しゃゆーやお）<span class="cv">飛天膠囊（E-Capsule／VOICEMITH）</span></li>
 <li data-s="夏語遥しゃゆーやお飛天膠囊（E-Capsule／VOICEMITH）">夏語遥（しゃゆーやお）<span class="cv">飛天膠囊（E-Capsule／VOICEMITH）</span></li>
-<li data-s="上海禾念しゃんはいかにぇん">上海禾念（しゃんはいかにぇん）</li>
-<li data-s="上海望乘しゃんはいわんちぇん">上海望乘（しゃんはいわんちぇん）</li>
+<li data-s="上海禾念（要確認）しゃんはいかにぇん">上海禾念（要確認）（しゃんはいかにぇん）</li>
+<li data-s="上海望乘（要確認）しゃんはいわんちぇん">上海望乘（要確認）（しゃんはいわんちぇん）</li>
 <li data-s="シャープ株式会社しゃーぷかぶしきがいしゃ">シャープ株式会社（しゃーぷかぶしきがいしゃ）</li>
 <li data-s="煊宇しゅぇんゆーDreamtonics株式会社">煊宇（しゅぇんゆー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="SeeUしゆSBS Artech">SeeU（しゆ）<span class="cv">SBS Artech</span></li>
 <li data-s="시유しゆSBS Artech">시유（しゆ）<span class="cv">SBS Artech</span></li>
 <li data-s="昭棠しょうとうDreamtonics株式会社">昭棠（しょうとう）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="韶泠しょうれいDreamtonics株式会社">韶泠（しょうれい）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="初代様しょだいさまツインドリル">初代様（しょだいさま）<span class="cv">ツインドリル</span></li>
 <li data-s="白上虎太郎しらかみこたろうVirVox Project">白上虎太郎（しらかみこたろう）<span class="cv">VirVox Project</span></li>
 <li data-s="SylvaしるばDreamtonics株式会社">Sylva（しるば）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="Synthesizer Vしんせさいざーぶい">Synthesizer V（しんせさいざーぶい）</li>
-<li data-s="心華しんふぁ北京四季音色">心華（しんふぁ）<span class="cv">北京四季音色</span></li>
+<li data-s="心華（要確認）しんふぁ北京四季音色">心華（要確認）（しんふぁ）<span class="cv">北京四季音色</span></li>
 <li data-s="詩岸しーあん平行四界（MEDIUM5）">詩岸（しーあん）<span class="cv">平行四界（MEDIUM5）</span></li>
 <li data-s="SheenaしーなDreamtonics株式会社">Sheena（しーな）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="SeeUしーゆーSBS Artech">SeeU（しーゆー）<span class="cv">SBS Artech</span></li>
-<li data-s="杰克じぇく楽正龍牙">杰克（じぇく）<span class="cv">楽正龍牙</span></li>
+<li data-s="杰克（要確認）じぇく楽正龍牙のCV">杰克（要確認）（じぇく）<span class="cv">楽正龍牙のCV</span></li>
 <li data-s="JESSICAじぇしかヤマハ株式会社">JESSICA（じぇしか）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="ジェニー・シマじぇにーしまCYBER DIVA">ジェニー・シマ（じぇにーしま）<span class="cv">CYBER DIVA</span></li>
+<li data-s="ジェニー・シマじぇにーしまCYBER DIVAのCV">ジェニー・シマ（じぇにーしま）<span class="cv">CYBER DIVAのCV</span></li>
 <li data-s="從錚じゅうそうDreamtonics株式会社">從錚（じゅうそう）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="JUNじゅんAUDIOLOGIE">JUN（じゅん）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="JUN NocturneじゅんのくたーんAUDIOLOGIE">JUN Nocturne（じゅんのくたーん）<span class="cv">AUDIOLOGIE</span></li>
@@ -461,7 +470,7 @@
 <li data-s="Zero-Gぜろじー">Zero-G（ぜろじー）</li>
 <li data-s="前鬼ぜんきついなちゃんが従える鬼（初代CV：芹澤藍夢、二代目CVは公募予定）">前鬼（ぜんき）<span class="cv">ついなちゃんが従える鬼（初代CV：芹澤藍夢、二代目CVは公募予定）</span></li>
 <li data-s="蒼穹そうきゅう平行四界（MEDIUM5）">蒼穹（そうきゅう）<span class="cv">平行四界（MEDIUM5）</span></li>
-<li data-s="苏尚卿そしょうけい徵羽摩柯">苏尚卿（そしょうけい）<span class="cv">徵羽摩柯</span></li>
+<li data-s="苏尚卿（要確認）そしょうけい徵羽摩柯のCV">苏尚卿（要確認）（そしょうけい）<span class="cv">徵羽摩柯のCV</span></li>
 <li data-s="SONIKAそにかZero-G">SONIKA（そにか）<span class="cv">Zero-G</span></li>
 <li data-s="SOLARIAそらりあEclipsed Sounds">SOLARIA（そらりあ）<span class="cv">Eclipsed Sounds</span></li>
 <li data-s="ZOLA Projectぞらぷろじぇくとヤマハ株式会社">ZOLA Project（ぞらぷろじぇくと）<span class="cv">ヤマハ株式会社</span></li>
@@ -472,7 +481,7 @@
 <li data-s="高橋実たかはしみのるYUUのCV">高橋実（たかはしみのる）<span class="cv">YUUのCV</span></li>
 <li data-s="TAKUたくヤマハ株式会社">TAKU（たく）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="立花理香たちばなりか京町セイカのCV">立花理香（たちばなりか）<span class="cv">京町セイカのCV</span></li>
-<li data-s="立花れおんたちばなれおん花響琴">立花れおん（たちばなれおん）<span class="cv">花響琴</span></li>
+<li data-s="立花れおんたちばなれおん花響琴のCV">立花れおん（たちばなれおん）<span class="cv">花響琴のCV</span></li>
 <li data-s="田中あいみたなかあいみ音街ウナのCV">田中あいみ（たなかあいみ）<span class="cv">音街ウナのCV</span></li>
 <li data-s="田中小雪たなかこゆき四国めたんのCV">田中小雪（たなかこゆき）<span class="cv">四国めたんのCV</span></li>
 <li data-s="田中真奈美たなかまなみ弦巻マキ（現行）のCV">田中真奈美（たなかまなみ）<span class="cv">弦巻マキ（現行）のCV</span></li>
@@ -491,13 +500,13 @@
 <li data-s="Chikaちか株式会社エクシング">Chika（ちか）<span class="cv">株式会社エクシング</span></li>
 <li data-s="知声ちせいCeVIOプロジェクト（株式会社テクノスピーチ）">知声（ちせい）<span class="cv">CeVIOプロジェクト（株式会社テクノスピーチ）</span></li>
 <li data-s="昭棠ちゃおたんDreamtonics株式会社">昭棠（ちゃおたん）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="茶理理ちゃりり星塵のCV">茶理理（ちゃりり）<span class="cv">星塵のCV</span></li>
+<li data-s="茶理理（要確認）ちゃりり星塵のCV">茶理理（要確認）（ちゃりり）<span class="cv">星塵のCV</span></li>
 <li data-s="中国うさぎちゅうごくうさぎSSS合同会社">中国うさぎ（ちゅうごくうさぎ）<span class="cv">SSS合同会社</span></li>
 <li data-s="中部つるぎちゅうぶつるぎSSS合同会社">中部つるぎ（ちゅうぶつるぎ）<span class="cv">SSS合同会社</span></li>
 <li data-s="赤羽ちゆう平行四界（MEDIUM5）">赤羽（ちゆう）<span class="cv">平行四界（MEDIUM5）</span></li>
-<li data-s="徵羽摩柯ちょううまか上海禾念（Vsinger）">徵羽摩柯（ちょううまか）<span class="cv">上海禾念（Vsinger）</span></li>
+<li data-s="徵羽摩柯（要確認）ちょううまか上海禾念（Vsinger）">徵羽摩柯（要確認）（ちょううまか）<span class="cv">上海禾念（Vsinger）</span></li>
 <li data-s="澄宵ちょうしょうDreamtonics株式会社">澄宵（ちょうしょう）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="Qing SuちんすーDreamtonics株式会社">Qing Su（ちんすー）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Qing Su（要確認）ちんすーDreamtonics株式会社">Qing Su（要確認）（ちんすー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="青溯ちんすーDreamtonics株式会社">青溯（ちんすー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="沉砺ちんれいDreamtonics株式会社">沉砺（ちんれい）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="蒼穹つぁんちおん平行四界（MEDIUM5）">蒼穹（つぁんちおん）<span class="cv">平行四界（MEDIUM5）</span></li>
@@ -524,7 +533,7 @@
 <li data-s="TONIOとにおZero-G">TONIO（とにお）<span class="cv">Zero-G</span></li>
 <li data-s="ﾄﾞﾙﾙｩｯどぅるるついなちゃんのツインドリルの正式名称">ﾄﾞﾙﾙｩｯ（どぅるる）<span class="cv">ついなちゃんのツインドリルの正式名称</span></li>
 <li data-s="Dreamtonics株式会社どりーむとにくすかぶしきがいしゃ">Dreamtonics株式会社（どりーむとにくすかぶしきがいしゃ）</li>
-<li data-s="NYLないるEclipsed Sounds">NYL（ないる）<span class="cv">Eclipsed Sounds</span></li>
+<li data-s="NYL（要確認）ないるEclipsed Sounds">NYL（要確認）（ないる）<span class="cv">Eclipsed Sounds</span></li>
 <li data-s="NinezeroないんぜろDreamtonics株式会社">Ninezero（ないんぜろ）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="NAOKIなおきヤマハ株式会社">NAOKI（なおき）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="中島愛なかじまめぐみGUMI／MegpoidのCV">中島愛（なかじまめぐみ）<span class="cv">GUMI／MegpoidのCV</span></li>
@@ -549,7 +558,7 @@
 <li data-s="猫村いろはねこむらいろは株式会社サンリオ">猫村いろは（ねこむらいろは）<span class="cv">株式会社サンリオ</span></li>
 <li data-s="NOA HexのあへっくすAUDIOLOGIE">NOA Hex（のあへっくす）<span class="cv">AUDIOLOGIE</span></li>
 <li data-s="NOA Hex RDXのあへっくすあーるでぃーえっくすAUDIOLOGIE">NOA Hex RDX（のあへっくすあーるでぃーえっくす）<span class="cv">AUDIOLOGIE</span></li>
-<li data-s="乃花こよりのはなこより小太刀咲夜のCV">乃花こより（のはなこより）<span class="cv">小太刀咲夜のCV</span></li>
+<li data-s="乃花こより（要確認）のはなこより小太刀咲夜のCV">乃花こより（要確認）（のはなこより）<span class="cv">小太刀咲夜のCV</span></li>
 <li data-s="海伊はいい平行四界（MEDIUM5）">海伊（はいい）<span class="cv">平行四界（MEDIUM5）</span></li>
 <li data-s="拝郷メイコはいごうめいこMEIKOのCV">拝郷メイコ（はいごうめいこ）<span class="cv">MEIKOのCV</span></li>
 <li data-s="蓮鬼ねむはすきねむ合同会社如月庵">蓮鬼ねむ（はすきねむ）<span class="cv">合同会社如月庵</span></li>
@@ -579,27 +588,27 @@
 <li data-s="比山貴咏史ひやまきよし氷山キヨテルのCV">比山貴咏史（ひやまきよし）<span class="cv">氷山キヨテルのCV</span></li>
 <li data-s="氷山キヨテルひやまきよてる株式会社AHS">氷山キヨテル（ひやまきよてる）<span class="cv">株式会社AHS</span></li>
 <li data-s="Big-AlびっぐあるZero-G">Big-Al（びっぐある）<span class="cv">Zero-G</span></li>
-<li data-s="ピコぴこ歌手音ピコ">ピコ（ぴこ）<span class="cv">歌手音ピコ</span></li>
+<li data-s="ピコぴこ歌手音ピコのCV">ピコ（ぴこ）<span class="cv">歌手音ピコのCV</span></li>
 <li data-s="煥章ふぁんちゃーんDreamtonics株式会社">煥章（ふぁんちゃーん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="1st PLACE株式会社ふぁーすとぷれいすかぶしきがいしゃ">1st PLACE株式会社（ふぁーすとぷれいすかぶしきがいしゃ）</li>
-<li data-s="philoふぃろ符色">philo（ふぃろ）<span class="cv">符色</span></li>
+<li data-s="philoふぃろ符色のCV">philo（ふぃろ）<span class="cv">符色のCV</span></li>
 <li data-s="符色ふいろヤマハ株式会社">符色（ふいろ）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="渢漪ふういDreamtonics株式会社">渢漪（ふうい）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="風雅なおとふうがなおとKAITOのCV">風雅なおと（ふうがなおと）<span class="cv">KAITOのCV</span></li>
 <li data-s="FeliciaふぇりしあDreamtonics株式会社">Felicia（ふぇりしあ）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="フェンネルふぇんねる猫使アルのCV">フェンネル（ふぇんねる）<span class="cv">猫使アルのCV</span></li>
-<li data-s="Feng YiふぉんいーDreamtonics株式会社">Feng Yi（ふぉんいー）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Feng Yi（要確認）ふぉんいーDreamtonics株式会社">Feng Yi（要確認）（ふぉんいー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="渢漪ふぉんいーDreamtonics株式会社">渢漪（ふぉんいー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="Fukaseふかせヤマハ株式会社">Fukase（ふかせ）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="深瀬慧ふかせさとしFukase">深瀬慧（ふかせさとし）<span class="cv">Fukase</span></li>
-<li data-s="傅其慧ふきけい墨清弦">傅其慧（ふきけい）<span class="cv">墨清弦</span></li>
+<li data-s="深瀬慧ふかせさとしFukaseのCV">深瀬慧（ふかせさとし）<span class="cv">FukaseのCV</span></li>
+<li data-s="傅其慧（要確認）ふきけい墨清弦のCV">傅其慧（要確認）（ふきけい）<span class="cv">墨清弦のCV</span></li>
 <li data-s="藤田咲ふじたさき初音ミクのCV">藤田咲（ふじたさき）<span class="cv">初音ミクのCV</span></li>
 <li data-s="藤本萌々子ふじもとももこ桃音モモのCV">藤本萌々子（ふじもとももこ）<span class="cv">桃音モモのCV</span></li>
 <li data-s="双葉湊音ふたばみなと株式会社ガソリンアレイ">双葉湊音（ふたばみなと）<span class="cv">株式会社ガソリンアレイ</span></li>
-<li data-s="浮揚六花ふようろっか雪歌ユフのCV">浮揚六花（ふようろっか）<span class="cv">雪歌ユフのCV</span></li>
+<li data-s="浮揚六花（要確認）ふようろっか雪歌ユフのCV">浮揚六花（要確認）（ふようろっか）<span class="cv">雪歌ユフのCV</span></li>
 <li data-s="フラクリふらくり毎週のお絵描き企画「#ついなちゃんフラクリ」">フラクリ（ふらくり）<span class="cv">毎週のお絵描き企画「#ついなちゃんフラクリ」</span></li>
-<li data-s="Frank SandersonふらんくさんだーそんBig-Al">Frank Sanderson（ふらんくさんだーそん）<span class="cv">Big-Al</span></li>
-<li data-s="古川未鈴ふるかわみりんmiki">古川未鈴（ふるかわみりん）<span class="cv">miki</span></li>
+<li data-s="Frank Sanderson（要確認）ふらんくさんだーそんBig-AlのCV">Frank Sanderson（要確認）（ふらんくさんだーそん）<span class="cv">Big-AlのCV</span></li>
+<li data-s="古川未鈴ふるかわみりんmikiのCV">古川未鈴（ふるかわみりん）<span class="cv">mikiのCV</span></li>
 <li data-s="Vsingerぶいしんがー">Vsinger（ぶいしんがー）</li>
 <li data-s="v flowerぶいふらわーガイノイド株式会社">v flower（ぶいふらわー）<span class="cv">ガイノイド株式会社</span></li>
 <li data-s="VY2ぶいわいつーヤマハ株式会社">VY2（ぶいわいつー）<span class="cv">ヤマハ株式会社</span></li>
@@ -610,26 +619,26 @@
 <li data-s="project Unreallyぷろじぇくとあんりありー">project Unreally（ぷろじぇくとあんりありー）</li>
 <li data-s="平行四界へいこうしかい">平行四界（へいこうしかい）</li>
 <li data-s="HaydenへいでんDreamtonics株式会社">Hayden（へいでん）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="HXVOCへっくすぼっくEclipsed Sounds">HXVOC（へっくすぼっく）<span class="cv">Eclipsed Sounds</span></li>
+<li data-s="HXVOC（要確認）へっくすぼっくEclipsed Sounds">HXVOC（要確認）（へっくすぼっく）<span class="cv">Eclipsed Sounds</span></li>
 <li data-s="紅桜ショウガべにざくらしょうが株式会社ドワンゴ">紅桜ショウガ（べにざくらしょうが）<span class="cv">株式会社ドワンゴ</span></li>
-<li data-s="北京四季音色ぺきんしーじーいんそー">北京四季音色（ぺきんしーじーいんそー）</li>
+<li data-s="北京四季音色（要確認）ぺきんしーじーいんそー">北京四季音色（要確認）（ぺきんしーじーいんそー）</li>
 <li data-s="星塵ほしくず平行四界（MEDIUM5）">星塵（ほしくず）<span class="cv">平行四界（MEDIUM5）</span></li>
 <li data-s="焔之ユウマほのおのゆうま式狼縁／式大元のCV">焔之ユウマ（ほのおのゆうま）<span class="cv">式狼縁／式大元のCV</span></li>
 <li data-s="WhiteCULほわいとかる株式会社ZAN-SHIN">WhiteCUL（ほわいとかる）<span class="cv">株式会社ZAN-SHIN</span></li>
 <li data-s="VOICEPEAKぼいすぴーく">VOICEPEAK（ぼいすぴーく）</li>
 <li data-s="VOICEVOXぼいすぼっくす">VOICEVOX（ぼいすぼっくす）</li>
-<li data-s="VOICEVOXプロジェクトぼいすぼっくすぷろじぇくと">VOICEVOXプロジェクト（ぼいすぼっくすぷろじぇくと）</li>
+<li data-s="VOICEVOXプロジェクト（要確認）ぼいすぼっくすぷろじぇくと">VOICEVOXプロジェクト（要確認）（ぼいすぼっくすぷろじぇくと）</li>
 <li data-s="VOICEROIDぼいすろいど">VOICEROID（ぼいすろいど）</li>
 <li data-s="Voidolぼいどる">Voidol（ぼいどる）</li>
 <li data-s="ボカロのCiちゃんぼかろのしーちゃん株式会社インクストゥエンター">ボカロのCiちゃん（ぼかろのしーちゃん）<span class="cv">株式会社インクストゥエンター</span></li>
 <li data-s="牧心ぼくしん平行四界（MEDIUM5）">牧心（ぼくしん）<span class="cv">平行四界（MEDIUM5）</span></li>
-<li data-s="墨清弦ぼくせいげん上海禾念（Vsinger）">墨清弦（ぼくせいげん）<span class="cv">上海禾念（Vsinger）</span></li>
+<li data-s="墨清弦（要確認）ぼくせいげん上海禾念（Vsinger）">墨清弦（要確認）（ぼくせいげん）<span class="cv">上海禾念（Vsinger）</span></li>
 <li data-s="Voctro Labsぼくとろらぼ">Voctro Labs（ぼくとろらぼ）</li>
-<li data-s="VOLORぼろーる">VOLOR（ぼろーる）</li>
+<li data-s="VOLOR（要確認）ぼろーる">VOLOR（要確認）（ぼろーる）</li>
 <li data-s="VOCALOIDぼーかろいど">VOCALOID（ぼーかろいど）</li>
 <li data-s="VOCALOMAKETSぼーかろまけっつ">VOCALOMAKETS（ぼーかろまけっつ）</li>
 <li data-s="Po-utaぽうたヤマハ株式会社">Po-uta（ぽうた）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="ポーター・ロビンソンぽーたーろびんそんPo-uta">ポーター・ロビンソン（ぽーたーろびんそん）<span class="cv">Po-uta</span></li>
+<li data-s="ポーター・ロビンソンぽーたーろびんそんPo-utaのCV">ポーター・ロビンソン（ぽーたーろびんそん）<span class="cv">Po-utaのCV</span></li>
 <li data-s="MAIまいDreamtonics株式会社">MAI（まい）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="MAIKAまいかVoctro Labs">MAIKA（まいか）<span class="cv">Voctro Labs</span></li>
 <li data-s="Mac音ナナまくねなな池澤春菜">Mac音ナナ（まくねなな）<span class="cv">池澤春菜</span></li>
@@ -637,9 +646,9 @@
 <li data-s="MATTHEWましゅーヤマハ株式会社">MATTHEW（ましゅー）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="麗白つむぎましろつむぎproject Unreally">麗白つむぎ（ましろつむぎ）<span class="cv">project Unreally</span></li>
 <li data-s="増田ゆりますだゆりLilyのCV">増田ゆり（ますだゆり）<span class="cv">LilyのCV</span></li>
-<li data-s="MATCHAまっちゃSyo Music（要確認）">MATCHA（まっちゃ）<span class="cv">Syo Music（要確認）</span></li>
+<li data-s="MATCHAまっちゃSyo Music">MATCHA（まっちゃ）<span class="cv">Syo Music</span></li>
 <li data-s="松浦義之まつうらよしゆき伊織弓鶴のCV">松浦義之（まつうらよしゆき）<span class="cv">伊織弓鶴のCV</span></li>
-<li data-s="松尾粥まつおかゆAI ナースロボ＿タイプT">松尾粥（まつおかゆ）<span class="cv">AI ナースロボ＿タイプT</span></li>
+<li data-s="松尾粥（要確認）まつおかゆAI ナースロボ＿タイプTのCV">松尾粥（要確認）（まつおかゆ）<span class="cv">AI ナースロボ＿タイプTのCV</span></li>
 <li data-s="茉憶まつおくDreamtonics株式会社">茉憶（まつおく）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="茉嶋とーかまつしまとーか八蜂鞠ククリのCV">茉嶋とーか（まつしまとーか）<span class="cv">八蜂鞠ククリのCV</span></li>
 <li data-s="松田っぽいよまつだっぽいよ松田トキ">松田っぽいよ（まつだっぽいよ）<span class="cv">松田トキ</span></li>
@@ -654,7 +663,7 @@
 <li data-s="三日月みこぜ天音ルナのCV">三日月（みこぜ）<span class="cv">天音ルナのCV</span></li>
 <li data-s="三澤紗千香みさわさちか双葉湊音のCV">三澤紗千香（みさわさちか）<span class="cv">双葉湊音のCV</span></li>
 <li data-s="MICHELLEみしぇるヤマハ株式会社">MICHELLE（みしぇる）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="MishakeetみしゃきーとRuby">Mishakeet（みしゃきーと）<span class="cv">Ruby</span></li>
+<li data-s="Mishakeet（要確認）みしゃきーとRubyのCV">Mishakeet（要確認）（みしゃきーと）<span class="cv">RubyのCV</span></li>
 <li data-s="未抒みじょDreamtonics株式会社">未抒（みじょ）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="水瀬いのりみなせいのりさとうささらのCV">水瀬いのり（みなせいのり）<span class="cv">さとうささらのCV</span></li>
 <li data-s="水奈瀬コウみなせこう株式会社AHS">水奈瀬コウ（みなせこう）<span class="cv">株式会社AHS</span></li>
@@ -663,7 +672,7 @@
 <li data-s="Mewみゅう株式会社AHS／ヤマハ株式会社">Mew（みゅう）<span class="cv">株式会社AHS／ヤマハ株式会社</span></li>
 <li data-s="ミライ小町みらいこまち株式会社バンダイナムコスタジオ">ミライ小町（みらいこまち）<span class="cv">株式会社バンダイナムコスタジオ</span></li>
 <li data-s="MIRIAMみりあむZero-G">MIRIAM（みりあむ）<span class="cv">Zero-G</span></li>
-<li data-s="ミリアム・ストックリーみりあむすとっくリーMIRIAM">ミリアム・ストックリー（みりあむすとっくリー）<span class="cv">MIRIAM</span></li>
+<li data-s="ミリアム・ストックリーみりあむすとっくリーMIRIAMのCV">ミリアム・ストックリー（みりあむすとっくリー）<span class="cv">MIRIAMのCV</span></li>
 <li data-s="夢酔じょうこむすいじょうこ合同会社如月庵">夢酔じょうこ（むすいじょうこ）<span class="cv">合同会社如月庵</span></li>
 <li data-s="牧心むーしん平行四界（MEDIUM5）">牧心（むーしん）<span class="cv">平行四界（MEDIUM5）</span></li>
 <li data-s="鳴花ヒメめいかひめガイノイド株式会社">鳴花ヒメ（めいかひめ）<span class="cv">ガイノイド株式会社</span></li>
@@ -677,20 +686,20 @@
 <li data-s="默辰もくしんDreamtonics株式会社">默辰（もくしん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="もち子さんもちこさんもちぞら模型店">もち子さん（もちこさん）<span class="cv">もちぞら模型店</span></li>
 <li data-s="もちぞら模型店もちぞらもけいてん">もちぞら模型店（もちぞらもけいてん）</li>
-<li data-s="元就もとなり緋惺のCV">元就（もとなり）<span class="cv">緋惺のCV</span></li>
+<li data-s="元就（要確認）もとなり緋惺のCV">元就（要確認）（もとなり）<span class="cv">緋惺のCV</span></li>
 <li data-s="本橋大輔もとはしだいすけ水奈瀬コウのCV">本橋大輔（もとはしだいすけ）<span class="cv">水奈瀬コウのCV</span></li>
 <li data-s="本宮佳奈もとみやかな彩澄りりせのCV">本宮佳奈（もとみやかな）<span class="cv">彩澄りりせのCV</span></li>
 <li data-s="桃河りかももかわりか中国うさぎのCV">桃河りか（ももかわりか）<span class="cv">中国うさぎのCV</span></li>
 <li data-s="桃音モモももねもも藤本萌々子">桃音モモ（ももねもも）<span class="cv">藤本萌々子</span></li>
 <li data-s="茉憶もーいーDreamtonics株式会社">茉憶（もーいー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="陌敘もーしゅーDreamtonics株式会社">陌敘（もーしゅー）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="Mo ChenもーちぇんDreamtonics株式会社">Mo Chen（もーちぇん）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Mo Chen（要確認）もーちぇんDreamtonics株式会社">Mo Chen（要確認）（もーちぇん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="默辰もーちぇんDreamtonics株式会社">默辰（もーちぇん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="八蜂鞠ククリやちまりくくり狐面党三幹部（CV：茉嶋とーか）">八蜂鞠ククリ（やちまりくくり）<span class="cv">狐面党三幹部（CV：茉嶋とーか）</span></li>
 <li data-s="薮兎美波やぶとみな涙目コロンのCV">薮兎美波（やぶとみな）<span class="cv">涙目コロンのCV</span></li>
 <li data-s="ヤマハ株式会社やまはかぶしきがいしゃ">ヤマハ株式会社（やまはかぶしきがいしゃ）</li>
 <li data-s="闇音レンリやみねれんりAnimen／VOLOR">闇音レンリ（やみねれんり）<span class="cv">Animen／VOLOR</span></li>
-<li data-s="夜宵紫苑やよいしおん麗白つむぎのCV">夜宵紫苑（やよいしおん）<span class="cv">麗白つむぎのCV</span></li>
+<li data-s="夜宵紫苑（要確認）やよいしおん麗白つむぎのCV">夜宵紫苑（要確認）（やよいしおん）<span class="cv">麗白つむぎのCV</span></li>
 <li data-s="唯世かのんゆいせかのん株式会社エーアイ">唯世かのん（ゆいせかのん）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="唯世かのん 咲ゆいせかのんえみ株式会社エーアイ">唯世かのん 咲（ゆいせかのんえみ）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="YUINAゆいなヤマハ株式会社">YUINA（ゆいな）<span class="cv">ヤマハ株式会社</span></li>
@@ -699,7 +708,7 @@
 <li data-s="結城香ゆうきかおり株式会社エーアイ">結城香（ゆうきかおり）<span class="cv">株式会社エーアイ</span></li>
 <li data-s="YumaゆうまDreamtonics株式会社">Yuma（ゆうま）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="雪歌ユフゆきかゆふ浮揚六花">雪歌ユフ（ゆきかゆふ）<span class="cv">浮揚六花</span></li>
-<li data-s="行成とあゆきなりとあ夜語トバリのCV">行成とあ（ゆきなりとあ）<span class="cv">夜語トバリのCV</span></li>
+<li data-s="行成とあ（要確認）ゆきなりとあ夜語トバリのCV">行成とあ（要確認）（ゆきなりとあ）<span class="cv">夜語トバリのCV</span></li>
 <li data-s="雪音りうゆきねりうさじのき">雪音りう（ゆきねりう）<span class="cv">さじのき</span></li>
 <li data-s="雪音りう Vゆきねりうぶいさじのき">雪音りう V（ゆきねりうぶい）<span class="cv">さじのき</span></li>
 <li data-s="雪解ゆげヤマハ株式会社">雪解（ゆげ）<span class="cv">ヤマハ株式会社</span></li>
@@ -708,25 +717,25 @@
 <li data-s="ゆずりゆずり闇音レンリのCV">ゆずり（ゆずり）<span class="cv">闇音レンリのCV</span></li>
 <li data-s="結月ゆかりゆづきゆかりVOCALOMAKETS（株式会社バンピーファクトリー）">結月ゆかり（ゆづきゆかり）<span class="cv">VOCALOMAKETS（株式会社バンピーファクトリー）</span></li>
 <li data-s="結月ゆかりMμゆづきゆかりみゅーVOCALOMAKETS（株式会社バンピーファクトリー）">結月ゆかりMμ（ゆづきゆかりみゅー）<span class="cv">VOCALOMAKETS（株式会社バンピーファクトリー）</span></li>
-<li data-s="UNIゆに株式会社ST MEDiA（要確認）">UNI（ゆに）<span class="cv">株式会社ST MEDiA（要確認）</span></li>
+<li data-s="UNIゆに株式会社ST MEDiA">UNI（ゆに）<span class="cv">株式会社ST MEDiA</span></li>
 <li data-s="ユニティちゃんゆにてぃちゃんユニティ・テクノロジーズ・ジャパン合同会社">ユニティちゃん（ゆにてぃちゃん）<span class="cv">ユニティ・テクノロジーズ・ジャパン合同会社</span></li>
 <li data-s="ユニティ・テクノロジーズ・ジャパン合同会社ゆにてぃてくのろじーずじゃぱんごうどうがいしゃ">ユニティ・テクノロジーズ・ジャパン合同会社（ゆにてぃてくのろじーずじゃぱんごうどうがいしゃ）</li>
 <li data-s="夢前黎ゆめさきれいつくよみちゃんのCV">夢前黎（ゆめさきれい）<span class="cv">つくよみちゃんのCV</span></li>
 <li data-s="夢眠ネムゆめみねむ夢眠ねむ">夢眠ネム（ゆめみねむ）<span class="cv">夢眠ねむ</span></li>
 <li data-s="夢眠ねむゆめみねむ兎眠りおん／夢眠ネムのCV">夢眠ねむ（ゆめみねむ）<span class="cv">兎眠りおん／夢眠ネムのCV</span></li>
-<li data-s="Yun*chiゆんち乙辺サファイア">Yun*chi（ゆんち）<span class="cv">乙辺サファイア</span></li>
-<li data-s="Yun QuanゆんちゅあんDreamtonics株式会社">Yun Quan（ゆんちゅあん）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Yun*chiゆんち乙辺サファイアのCV">Yun*chi（ゆんち）<span class="cv">乙辺サファイアのCV</span></li>
+<li data-s="Yun Quan（要確認）ゆんちゅあんDreamtonics株式会社">Yun Quan（要確認）（ゆんちゅあん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="韻泉ゆんちゅぇんDreamtonics株式会社">韻泉（ゆんちゅぇん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="蘊華ゆんふぁDreamtonics株式会社">蘊華（ゆんふぁ）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="U-Stella株式会社ゆーすてらかぶしきがいしゃ">U-Stella株式会社（ゆーすてらかぶしきがいしゃ）</li>
-<li data-s="YOHIOようひおYOHIOloid">YOHIO（ようひお）<span class="cv">YOHIOloid</span></li>
+<li data-s="YOHIOようひおYOHIOloidのCV">YOHIO（ようひお）<span class="cv">YOHIOloidのCV</span></li>
 <li data-s="YOHIOloidようひおろいどPowerFX">YOHIOloid（ようひおろいど）<span class="cv">PowerFX</span></li>
 <li data-s="夜語トバリよがたりとばりニコライ・ボルコフ">夜語トバリ（よがたりとばり）<span class="cv">ニコライ・ボルコフ</span></li>
 <li data-s="欲音ルコよくねるこ日勝ゆう／雷地ゆう">欲音ルコ（よくねるこ）<span class="cv">日勝ゆう／雷地ゆう</span></li>
 <li data-s="佳館杏ノ助よしたてきょうのすけ猫村いろはのCV">佳館杏ノ助（よしたてきょうのすけ）<span class="cv">猫村いろはのCV</span></li>
 <li data-s="米澤円よねざわまどか紲星あかりのCV">米澤円（よねざわまどか）<span class="cv">紲星あかりのCV</span></li>
 <li data-s="永夜Minusよんいぇまいなす平行四界（MEDIUM5）">永夜Minus（よんいぇまいなす）<span class="cv">平行四界（MEDIUM5）</span></li>
-<li data-s="来果らいか柚子花（要確認）">来果（らいか）<span class="cv">柚子花（要確認）</span></li>
+<li data-s="来果らいか柚子花">来果（らいか）<span class="cv">柚子花</span></li>
 <li data-s="雷地ゆうらいちゆう欲音ルコ♂のCV">雷地ゆう（らいちゆう）<span class="cv">欲音ルコ♂のCV</span></li>
 <li data-s="洛天依らくてんい上海禾念（Vsinger）">洛天依（らくてんい）<span class="cv">上海禾念（Vsinger）</span></li>
 <li data-s="Ranaらな株式会社ウィーブ">Rana（らな）<span class="cv">株式会社ウィーブ</span></li>
@@ -737,35 +746,35 @@
 <li data-s="りくりく揺歌サユのCV">りく（りく）<span class="cv">揺歌サユのCV</span></li>
 <li data-s="RitchyりっちーDreamtonics株式会社">Ritchy（りっちー）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="離途りとLitMus">離途（りと）<span class="cv">LitMus</span></li>
-<li data-s="LitMusりとます離途のCV">LitMus（りとます）<span class="cv">離途のCV</span></li>
+<li data-s="LitMus（要確認）りとます離途のCV">LitMus（要確認）（りとます）<span class="cv">離途のCV</span></li>
 <li data-s="裏命りめKAMITSUBAKI STUDIO">裏命（りめ）<span class="cv">KAMITSUBAKI STUDIO</span></li>
 <li data-s="理芽りめ裏命のCV">理芽（りめ）<span class="cv">裏命のCV</span></li>
-<li data-s="劉婧荦りゅうせいらく言和">劉婧荦（りゅうせいらく）<span class="cv">言和</span></li>
+<li data-s="劉婧荦（要確認）りゅうせいらく言和のCV">劉婧荦（要確認）（りゅうせいらく）<span class="cv">言和のCV</span></li>
 <li data-s="リュウトりゅうと株式会社インターネット／株式会社AHS">リュウト（りゅうと）<span class="cv">株式会社インターネット／株式会社AHS</span></li>
 <li data-s="RyoりょうDreamtonics株式会社">Ryo（りょう）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="Lilyりりぃ株式会社インターネット">Lily（りりぃ）<span class="cv">株式会社インターネット</span></li>
 <li data-s="リング・スズネりんぐすずねヤマハ株式会社">リング・スズネ（りんぐすずね）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="Lin LaiりんらいDreamtonics株式会社">Lin Lai（りんらい）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Lin Lai（要確認）りんらいDreamtonics株式会社">Lin Lai（要確認）（りんらい）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="林籟りんらいDreamtonics株式会社">林籟（りんらい）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="Ling WanりんわんDreamtonics株式会社">Ling Wan（りんわん）<span class="cv">Dreamtonics株式会社</span></li>
+<li data-s="Ling Wan（要確認）りんわんDreamtonics株式会社">Ling Wan（要確認）（りんわん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="翎婉りんわんDreamtonics株式会社">翎婉（りんわん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="RubyるびーPowerFX">Ruby（るびー）<span class="cv">PowerFX</span></li>
-<li data-s="LUMiるみAkatsuki Virtual Artists（要確認）">LUMi（るみ）<span class="cv">Akatsuki Virtual Artists（要確認）</span></li>
+<li data-s="LUMiるみAkatsuki Virtual Artists">LUMi（るみ）<span class="cv">Akatsuki Virtual Artists</span></li>
 <li data-s="LUCASるーかすヤマハ株式会社">LUCAS（るーかす）<span class="cv">ヤマハ株式会社</span></li>
-<li data-s="LUCIるーしーヤマハ株式会社">LUCI（るーしー）<span class="cv">ヤマハ株式会社</span></li>
+<li data-s="LUCI（要確認）るーしーヤマハ株式会社">LUCI（要確認）（るーしー）<span class="cv">ヤマハ株式会社</span></li>
 <li data-s="翎婉れいわんDreamtonics株式会社">翎婉（れいわん）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="レオブラックれおぶらっく麒ヶ島宗麟のCV">レオブラック（れおぶらっく）<span class="cv">麒ヶ島宗麟のCV</span></li>
 <li data-s="LEONれおんZero-G">LEON（れおん）<span class="cv">Zero-G</span></li>
 <li data-s="REMMANTれむなんとEclipsed Sounds">REMMANT（れむなんと）<span class="cv">Eclipsed Sounds</span></li>
-<li data-s="レース・ノアエれーすのあえ">レース・ノアエ（れーすのあえ）</li>
+<li data-s="レース・ノアエ（要確認）れーすのあえ">レース・ノアエ（要確認）（れーすのあえ）</li>
 <li data-s="朗川ろうせんDreamtonics株式会社">朗川（ろうせん）<span class="cv">Dreamtonics株式会社</span></li>
-<li data-s="狼谷ロアろうやろあ管狐のCV">狼谷ロア（ろうやろあ）<span class="cv">管狐のCV</span></li>
+<li data-s="狼谷ロア（要確認）ろうやろあ管狐のCV">狼谷ロア（要確認）（ろうやろあ）<span class="cv">管狐のCV</span></li>
 <li data-s="ROSAろさ株式会社ZAN-SHIN／株式会社インターネット">ROSA（ろさ）<span class="cv">株式会社ZAN-SHIN／株式会社インターネット</span></li>
 <li data-s="RochelleろしぇるDreamtonics株式会社">Rochelle（ろしぇる）<span class="cv">Dreamtonics株式会社</span></li>
 <li data-s="LOLAろーらZero-G">LOLA（ろーら）<span class="cv">Zero-G</span></li>
 <li data-s="若穂みのりわこうみのり日本工学院専門学校">若穂みのり（わこうみのり）<span class="cv">日本工学院専門学校</span></li>
 <li data-s="ヰ世界情緒ゐせかいじょうちょ星界のCV">ヰ世界情緒（ゐせかいじょうちょ）<span class="cv">星界のCV</span></li>
-    </ul>
+</ul>
     <p id="seednone" style="display:none;color:var(--muted);">見つからへんかった。その単語、ぜひ投稿してね！</p>
   </section>
   <style>
