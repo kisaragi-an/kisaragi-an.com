@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>合成音声辞書 ── 単語募集 | TuinazooKey ジャンル辞書プロジェクト</title>
+<meta name="description" content="合成音声まわりの単語をみんなで集めて、IMEの変換辞書「合成音声辞書」を作る企画です。読み方が特殊で変換できない単語を教えてください。">
+<style>
+  :root {
+    --ink: #26221e;
+    --paper: #faf8f4;
+    --accent: #b03a2e;
+    --line: #ddd5c7;
+    --muted: #6f675c;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Hiragino Mincho ProN", "Hiragino Mincho Pro", "Yu Mincho", "YuMincho", "Noto Serif JP", serif;
+    background: var(--paper);
+    color: var(--ink);
+    line-height: 1.9;
+  }
+  .gothic { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", sans-serif; }
+  header { padding: 48px 24px 4px; text-align: center; }
+  header .project { color: var(--muted); font-size: 14px; letter-spacing: .18em; }
+  header h1 { font-size: 32px; font-weight: 600; letter-spacing: .04em; margin-top: 10px; }
+  main { max-width: 760px; margin: 0 auto; padding: 24px 24px 64px; }
+  .hero { display: flex; gap: 8px; align-items: flex-end; justify-content: center; margin-top: 10px; }
+  .hero img { height: 340px; width: auto; }
+  .lead { font-size: 17px; margin: 26px 0 6px; }
+  section { margin-top: 44px; }
+  h2 { font-size: 23px; font-weight: 600; letter-spacing: .05em; border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin-bottom: 18px; }
+  p { margin: 12px 0; }
+  .cats { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .cat { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; }
+  .cat h3 { font-size: 17px; margin-bottom: 4px; }
+  .cat .ex { color: var(--accent); font-size: 14px; }
+  .cat p { font-size: 15px; margin: 6px 0 0; }
+  .cta { text-align: center; margin: 26px 0 6px; }
+  .cta a.button {
+    display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
+    font-size: 18px; letter-spacing: .06em; padding: 13px 38px; border-radius: 999px;
+    box-shadow: 0 4px 14px rgba(176,58,46,.35); margin: 6px;
+  }
+  .cta a.button.x { background: #000; box-shadow: 0 4px 14px rgba(0,0,0,.3); }
+  .format { background: #fff; border: 1px dashed var(--line); border-radius: 12px; padding: 14px 20px; white-space: pre-line; font-size: 15px; }
+  ol.steps { margin-left: 1.4em; }
+  ol.steps li { margin: 14px 0; }
+  ol.steps b { color: var(--accent); }
+  ul.rules { margin-left: 1.2em; }
+  ul.rules li { margin: 10px 0; }
+  footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; color: var(--muted); font-size: 14px; text-align: center; }
+  @media (max-width: 640px) {
+    .cats { grid-template-columns: 1fr; }
+    .hero img { height: 260px; }
+    header h1 { font-size: 26px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="project gothic">TuinazooKey ジャンル辞書プロジェクト</p>
+  <h1>その読み方、教えてほしいんよ！</h1>
+</header>
+<main>
+  <div class="hero">
+    <!-- TUINA_TACHIE_SLOT -->
+    <img src="gousei-nemu.png" alt="蓮鬼ねむ">
+  </div>
+
+  <p class="lead">合成音声まわりの単語をみんなで集めて、IMEの変換辞書「合成音声辞書」を作るよ。キャラ名やソフト名みたいな「読み方が分からないと変換できない単語」を、ぜひ教えてね。</p>
+
+  <section>
+    <h2 class="gothic">なんで単語を集めるの？</h2>
+    <p>合成音声の世界には、読み方が特殊な名前がいっぱいあるよ。漢字の並びだけでは読みが分からなかったり、英字と日本語が混ざっていたり……そういう単語は、普通のIMEだと一発で変換できなくて、毎回もどかしい思いをするんよ。</p>
+    <p>だから、みんなが「これ、変換できるようにして！」と思う単語と、その読みを集めて、TuinazooKeyのジャンル辞書「合成音声辞書」にまとめようって企画だよ。集まった単語は辞書になって配布されるから、投稿した単語がみんなの変換候補に顔を出すようになるんよ。</p>
+  </section>
+
+  <section>
+    <h2 class="gothic">こんな単語を募集中</h2>
+    <div class="cats">
+      <div class="cat">
+        <h3 class="gothic">キャラ・音源名</h3>
+        <p class="ex">例：蓮鬼ねむ（はすきねむ）</p>
+        <p>読み方が特殊なキャラクター名や、歌唱・トーク音源の名前。ここが一番辞書の出番だよ。</p>
+      </div>
+      <div class="cat">
+        <h3 class="gothic">ソフト・エンジン名</h3>
+        <p class="ex">例：Synthesizer V／A.I.VOICE</p>
+        <p>合成音声ソフトやエンジンの名前。英字まじりの名前ほど変換で迷子になりがち。</p>
+      </div>
+      <div class="cat">
+        <h3 class="gothic">技術用語</h3>
+        <p class="ex">例：調声まわりの専門用語</p>
+        <p>調声や音声合成の専門用語。界隈の人しか知らない言葉こそ大歓迎。</p>
+      </div>
+      <div class="cat">
+        <h3 class="gothic">イベント・サークル名</h3>
+        <p class="ex">例：ボイベ系イベントの名前</p>
+        <p>イベント名やサークル名。告知文を打つときに一発で出ると助かるやつ。</p>
+      </div>
+      <div class="cat">
+        <h3 class="gothic">そのほか</h3>
+        <p class="ex">例：「これ変換したい！」な単語</p>
+        <p>上のどれにも入らないけど、合成音声まわりでよく打つ単語なら何でも。</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="gothic">投稿のしかた</h2>
+    <p>フォームから投稿できます。単語・読み・カテゴリを入れて送ってください。</p>
+    <div class="cta">
+      <a class="button gothic" href="https://docs.google.com/forms/d/e/1FAIpQLSeliXaOkSPxDbncsKXFWlihwmMG_wJlegR0sHrGUldgDuSmhQ/viewform">投稿フォームを開く</a>
+    </div>
+    <p>X（旧Twitter）からも投稿できるよ。下の書式でポストしてくれたら、ハッシュタグ #合成音声辞書に単語追加して で拾いに行くよ。</p>
+    <p class="format">単語：
+読み：
+カテゴリ：
+#合成音声辞書に単語追加して</p>
+    <div class="cta">
+      <a class="button x gothic" href="https://twitter.com/intent/tweet?text=%E5%8D%98%E8%AA%9E%EF%BC%9A%0A%E8%AA%AD%E3%81%BF%EF%BC%9A%0A%E3%82%AB%E3%83%86%E3%82%B4%E3%83%AA%EF%BC%9A%0A%23%E5%90%88%E6%88%90%E9%9F%B3%E5%A3%B0%E8%BE%9E%E6%9B%B8%E3%81%AB%E5%8D%98%E8%AA%9E%E8%BF%BD%E5%8A%A0%E3%81%97%E3%81%A6">この書式でXにポストする</a>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="gothic">投稿してから収録まで</h2>
+    <ol class="steps">
+      <li><b>投稿する</b> ── このページのフォームか、Xのハッシュタグ投稿で「単語」と「読み」を送ってね。</li>
+      <li><b>チェック</b> ── 形式を整えて、もう辞書に入ってる単語と重なってないか確かめるよ。</li>
+      <li><b>確認・採用</b> ── 運営が読みを確認して、辞書に載せる単語を決めるよ。</li>
+      <li><b>辞書に収録！</b> ── TuinazooKeyのジャンル辞書になって配布されるから、みんなの変換候補に出てくるようになるんよ。</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2 class="gothic">投稿のときのおねがい</h2>
+    <ul class="rules">
+      <li>読みの出典（公式サイトや公式ポストなど）が分かれば、フォームのメモ欄に書いてくれるとすごく助かるよ。</li>
+      <li>ほかのデータベースや辞書からの丸ごとの転載はしないでね。募集してるのは「単語と読み」という事実の情報だよ。</li>
+      <li>載せるかどうかは運営の判断になるよ。全部は載せられないこともあるけど、怒らないでね。</li>
+      <li>お名前（ペンネーム）は任意だよ。連絡先みたいな個人情報は書かないでね。</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>合成音声辞書は、TuinazooKeyのジャンル辞書として制作中だよ。<br>
+    単語の読みは各権利者・公式の表記を確認して収録するよ。</p>
+    <p>©【鬼っ子ハンターついなちゃん】プロジェクト</p>
+  </footer>
+</main>
+</body>
+</html>
