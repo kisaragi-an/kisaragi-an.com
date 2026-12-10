@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>合成音声辞書 ── 単語募集 | TuinazooKey ジャンル辞書プロジェクト</title>
-<meta name="description" content="合成音声まわりの単語をみんなで集めて、IMEの変換辞書「合成音声辞書」を作る企画です。読み方が特殊で変換できない単語を教えてください。">
+<meta name="description" content="合成音声まわりの単語をみんなで集めて、日本語入力システムの変換辞書「合成音声辞書」を作る企画です。読み方が特殊で変換できない単語を教えてください。">
 <style>
   :root {
     --ink: #26221e;
@@ -51,6 +51,11 @@
   ol.steps b { color: var(--accent); }
   ul.rules { margin-left: 1.2em; }
   ul.rules li { margin: 10px 0; }
+  nav.toc { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 14px 22px; margin: 22px 0 6px; font-size: 15px; }
+  nav.toc .toc-title { font-weight: 700; letter-spacing: .1em; color: var(--accent); margin: 0 0 6px; }
+  nav.toc ul { list-style: none; }
+  nav.toc li { margin: 4px 0; }
+  nav.toc a { color: var(--ink); text-decoration: none; border-bottom: 1px dotted var(--accent); }
   footer { border-top: 1px solid var(--line); margin-top: 56px; padding-top: 20px; color: var(--muted); font-size: 14px; text-align: center; }
   @media (max-width: 640px) {
     .cats { grid-template-columns: 1fr; }
@@ -70,16 +75,29 @@
     <img src="gousei-tuina.png" alt="ついなちゃん">
   </div>
 
-  <p class="lead">合成音声まわりの単語をみんなで集めて、IMEの変換辞書「合成音声辞書」を作るよ。キャラ名やソフト名みたいな「読み方が分からないと変換できない単語」を、ぜひ教えてね。</p>
+  <p class="lead">合成音声まわりの単語をみんなで集めて、日本語入力システムの変換辞書「合成音声辞書」を作るよ。キャラ名やソフト名みたいな「読み方が分からないと変換できない単語」を、ぜひ教えてね。</p>
+  <nav class="toc gothic" aria-label="目次">
+    <p class="toc-title">目次</p>
+    <ul>
+      <li><a href="tuinazookey.html">TuinazooKey 配布ページTOPへ</a></li>
+      <li><a href="#why">なんで単語を集めるの？</a></li>
+      <li><a href="#cats">こんな単語を募集中</a></li>
+      <li><a href="#how">投稿のしかた</a></li>
+      <li><a href="#steps">投稿してから収録まで</a></li>
+      <li><a href="#rules">投稿のときのおねがい</a></li>
+      <li><a href="#seedlist">すでに収録予定の単語</a></li>
+    </ul>
+  </nav>
+
 
   <section>
-    <h2 class="gothic">なんで単語を集めるの？</h2>
+    <h2 class="gothic" id="why">なんで単語を集めるの？</h2>
     <p>合成音声の世界には、読み方が特殊な名前がいっぱいあるよ。漢字の並びだけでは読みが分からなかったり、英字と日本語が混ざっていたり……そういう単語は、普通のIMEだと一発で変換できなくて、毎回もどかしい思いをするんよ。</p>
     <p>だから、みんなが「これ、変換できるようにして！」と思う単語と、その読みを集めて、TuinazooKeyのジャンル辞書「合成音声辞書」にまとめようって企画だよ。集まった単語は辞書になって配布されるから、投稿した単語がみんなの変換候補に顔を出すようになるんよ。</p>
   </section>
 
   <section>
-    <h2 class="gothic">こんな単語を募集中</h2>
+    <h2 class="gothic" id="cats">こんな単語を募集中</h2>
     <div class="cats">
       <div class="cat">
         <h3 class="gothic">キャラ・音源名</h3>
@@ -110,7 +128,7 @@
   </section>
 
   <section>
-    <h2 class="gothic">投稿のしかた</h2>
+    <h2 class="gothic" id="how">投稿のしかた</h2>
     <p>フォームから投稿できます。単語・読み・カテゴリを入れて送ってください。</p>
     <div class="cta">
       <a class="button gothic" href="https://docs.google.com/forms/d/e/1FAIpQLSeliXaOkSPxDbncsKXFWlihwmMG_wJlegR0sHrGUldgDuSmhQ/viewform">投稿フォームを開く</a>
@@ -126,7 +144,7 @@
   </section>
 
   <section>
-    <h2 class="gothic">投稿してから収録まで</h2>
+    <h2 class="gothic" id="steps">投稿してから収録まで</h2>
     <ol class="steps">
       <li><b>投稿する</b> ── このページのフォームか、Xのハッシュタグ投稿で「単語」と「読み」を送ってね。</li>
       <li><b>チェック</b> ── 形式を整えて、もう辞書に入ってる単語と重なってないか確かめるよ。</li>
@@ -136,7 +154,7 @@
   </section>
 
   <section>
-    <h2 class="gothic">投稿のときのおねがい</h2>
+    <h2 class="gothic" id="rules">投稿のときのおねがい</h2>
     <ul class="rules">
       <li>読みの出典（公式サイトや公式ポストなど）が分かれば、フォームのメモ欄に書いてくれるとすごく助かるよ。</li>
       <li>ほかのデータベースや辞書からの丸ごとの転載はしないでね。募集してるのは「単語と読み」という事実の情報だよ。</li>
@@ -151,7 +169,7 @@
       <img src="gousei-kouki.png" alt="後鬼">
       <img src="gousei-saki.png" alt="咲ちゃん">
     </div>
-    <h2 class="gothic">すでに収録予定の単語（724件）</h2>
+    <h2 class="gothic" id="seedlist">すでに収録予定の単語（724件）</h2>
     <p>投稿の前に、ここに無いか確認してみてね。検索窓に名前や読みを入れると絞り込めるよ。</p>
     <p>読み方や運営母体に登録間違いがあったら、指摘してもらえればすぐに修正するので、お手柔らかにお願いします……！</p>
     <p><input id="seedsearch" type="search" placeholder="例：ゆかり、てと、門脇" style="width:100%;padding:10px 14px;font-size:16px;border:1px solid var(--line);border-radius:999px;background:#fff;"></p>
@@ -637,7 +655,7 @@
 <li data-s="Nocturne EchoのくたーんえこーTIMEDOMAIN／アルカナ・レゾナンス">Nocturne Echo（のくたーんえこー）<span class="cv">TIMEDOMAIN／アルカナ・レゾナンス</span></li>
 <li data-s="乃花こより（要確認）のはなこより小太刀咲夜のCV">乃花こより（要確認）（のはなこより）<span class="cv">小太刀咲夜のCV</span></li>
 <li class="rowhead" data-s="">は行</li>
-<li data-s="海伊はいい平行四界（MEDIUM5）">海伊（はいい）<span class="cv">平行四界（MEDIUM5）</span></li>
+<li data-s="海伊はいいー平行四界（MEDIUM5）">海伊（はいいー）<span class="cv">平行四界（MEDIUM5）</span></li>
 <li data-s="拝郷メイコはいごうめいこMEIKOのCV">拝郷メイコ（はいごうめいこ）<span class="cv">MEIKOのCV</span></li>
 <li data-s="蓮鬼ねむはすきねむ合同会社如月庵">蓮鬼ねむ（はすきねむ）<span class="cv">合同会社如月庵</span></li>
 <li data-s="初音ミクはつねみくクリプトン・フューチャー・メディア株式会社">初音ミク（はつねみく）<span class="cv">クリプトン・フューチャー・メディア株式会社</span></li>
