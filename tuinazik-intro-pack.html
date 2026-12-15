@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TUINAZIK入門パック 変換リスト一覧 ── TuinazooKey</title>
+<meta name="description" content="いつものローマ字打ちのまま使える、TUINAZIKの特殊拡張356件だけを抜き出した入門パックの全変換リスト。kt＝こと、jb＝じぶん、@n＝なるほど、;＝っ、h;＝本当。">
+<style>
+  :root { --ink: #2b2622; --accent: #b03a2e; --paper: #faf8f4; --muted: #7a7268; --line: #ddd5c7; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--paper); color: var(--ink);
+         font-family: "Hiragino Mincho ProN","Hiragino Mincho Pro","Yu Mincho","YuMincho","Noto Serif JP",serif;
+         line-height: 1.9; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 24px 64px; }
+  header { text-align: center; }
+  h1 { font-size: 26px; letter-spacing: 0.06em; margin: 10px 0 4px; font-weight: 600; }
+  .sub { color: var(--muted); font-size: 15px; text-align: center; margin: 0 0 8px; }
+  .lead { font-size: 16px; margin: 20px 0; }
+  .examples { text-align: center; font-size: 16.5px; background: #fff; border: 2px solid var(--accent);
+              border-radius: 12px; padding: 16px 18px; margin: 18px 0; }
+  .examples .in { font-family: "Menlo","Consolas",monospace; color: var(--accent); font-weight: 700; }
+  .gothic { font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic UI","Yu Gothic",sans-serif; font-weight: 700; }
+  h2 { font-size: 19px; letter-spacing: 0.06em; border-left: 4px solid var(--accent);
+       padding-left: 12px; margin: 40px 0 12px; }
+  .sec-desc { font-size: 15px; margin: 0 0 12px; }
+  .nav { font-size: 14px; line-height: 2.1; background: #fff; border: 1px solid #e7e0d4;
+         border-radius: 10px; padding: 14px 18px; margin: 18px 0; }
+  .nav a { color: var(--accent); text-decoration: none; white-space: nowrap; }
+  .notes { font-size: 14.5px; background: #fff; border: 1px solid #e7e0d4; border-radius: 10px; padding: 14px 20px 6px; margin: 18px 0; }
+  .notes p { margin: 0 0 10px; }
+  .finder { width: 100%; font-size: 16px; padding: 10px 14px; border: 1px solid #d8d0c2;
+            border-radius: 999px; background: #fff; font-family: inherit; }
+  .count { color: var(--muted); font-size: 13.5px; text-align: right; margin: 4px 6px 0; }
+  table.romaji { width: 100%; border-collapse: collapse; background: #fff; font-size: 15px; }
+  table.romaji th, table.romaji td { border: 1px solid #e7e0d4; padding: 5px 12px; text-align: left; }
+  table.romaji th { font-family: "Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic",sans-serif;
+                     font-size: 13px; color: var(--muted); background: var(--paper); }
+  table.romaji td.in { width: 38%; font-family: "Menlo","Consolas",monospace; color: var(--accent); font-weight: 700; }
+  .back { text-align: center; margin-top: 48px; }
+  .back a { color: var(--accent); }
+  .note { color: var(--muted); font-size: 14px; }
+  a { color: var(--accent); }
+
+  html { scroll-behavior: smooth; }
+  section { scroll-margin-top: 64px; }
+  .toc { font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "Noto Sans JP", sans-serif; }
+  @media (min-width: 761px) {
+    .toc { position: fixed; top: 14px; right: 14px; z-index: 60; }
+    .toc details { min-width: 218px; }
+  }
+  @media (max-width: 760px) {
+    .toc { position: sticky; top: 0; z-index: 60; }
+    .toc details { border-left: none !important; border-right: none !important; border-top: none !important; border-radius: 0 !important; }
+  }
+  .toc details { position: relative; background: rgba(255,255,255,.97); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 4px 16px rgba(38,34,30,.13); }
+  .toc summary { cursor: pointer; list-style: none; padding: 8px 16px; font-weight: 700; font-size: 14px; color: var(--ink); }
+  .toc summary::-webkit-details-marker { display: none; }
+  .toc summary::after { content: " \25BE"; color: var(--accent); }
+  .toc details[open ] summary::after { content: " \25B4"; }
+  .toc ul { position: absolute; top: calc(100% + 4px); right: 0; min-width: 100%; margin: 0; padding: 6px; list-style: none; background: rgba(255,255,255,.98); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 8px 22px rgba(38,34,30,.15); }
+  .toc li a { display: block; padding: 7px 10px; font-size: 14px; line-height: 1.5; color: var(--ink); text-decoration: none; border-radius: 6px; white-space: nowrap; }
+  .toc li a:hover { background: var(--paper); color: var(--accent); }
+</style>
+</head>
+<body>
+<nav class="toc" aria-label="目次">
+  <details id="tocDetails">
+    <summary>目次</summary>
+    <ul>
+      <li><a href="tuinazookey.html#download">ダウンロード</a></li>
+      <li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li>
+      <li><a href="tuinazookey.html#install">インストール方法</a></li>
+      <li><a href="tuinazookey.html#future">今後の予定</a></li>
+      <li><a href="tuinazookey.html#credits">クレジット</a></li>
+      <li><a href="tuinazookey.html#voices">ユーザーの声</a></li>
+      <li><a href="tuinazik.html">TUINAZIK一覧</a></li>
+      <li><a href="tuinazik-intro-pack.html">TUINAZIK入門パック一覧</a></li>
+      <li><a href="keybind.html">ついなちゃん式キーバインド</a></li>
+      <li><a href="shortcuts.html">キーボードショートカット一覧</a></li>
+      <li><a href="qa.html">Q＆A</a></li>
+    </ul>
+  </details>
+</nav>
+<main>
+  <header>
+    <h1>TUINAZIK入門パック 変換リスト一覧</h1>
+    <p class="sub">いつものローマ字打ちのまま、特殊拡張356件だけ先取り</p>
+  </header>
+  <p class="lead">TUINAZIK入門パックは、TuinazooKey独自の打鍵方式「TUINAZIK（ついなじく）」の特殊拡張356件だけを抜き出して、普段使っているローマ字の打鍵方式に足す機能です。打鍵方式を丸ごと変える必要はありません。覚えなくても今までどおり打てて、覚えたものから少しずつ速くなります。</p>
+  <p class="examples"><span class="in">kt</span> → こと　／　<span class="in">jb</span> → じぶん　／　<span class="in">@n</span> → なるほど　／　<span class="in">;</span> → っ　／　<span class="in">h;</span> → 本当</p>
+  <div class="notes">
+    <p>※ 入門パックは既定でオンです。設定「入力方式」のトグルでオン／オフできます。</p>
+    <p>※ お使いの打鍵方式と競合するキーは自動で外れ、元の割り当てが優先されます。いつもの打ち方が壊れることはありません。</p>
+    <p>※ ACT（Dvorak前提の打鍵方式）とかな入力は対象外です。</p>
+    <p>※ この一覧は356件をそのまま全部載せています。半角・全角のバリアント（例：@n と ＠n、; と ；）も、それぞれ別の行として数えています。</p>
+    <p>※ AZIKの体系的な拡張（kz＝かん、kq＝かい 等の撥音・二重母音・拗音系）は入門パックには含まれません。そちらも含めた全対応表は <a href="tuinazik.html">TUINAZIK ローマ字入力一覧</a> をご覧ください。</p>
+  </div>
+  <div class="nav"><a href="#g-at">@系（72）</a>　<a href="#g-semi">;系（32）</a>　<a href="#g-cons">子音略語（180）</a>　<a href="#g-sym">記号サフィックス（59）</a>　<a href="#g-three">3文字の語略語（13）</a></div>
+  <input class="finder" id="finder" type="search" placeholder="絞り込み（例： kt、こと、@n、っ）" aria-label="変換リストの絞り込み">
+  <p class="count" id="count">全356件</p>
+  <section id="g-at">
+    <h2 class="gothic">@系（72件）</h2>
+    <p class="sec-desc">「@」から始まる打鍵です。@1〜@0 の指示代名詞（この・その・これ・それ・こちら等）と、@n＝なるほど、@y＝よろしく のような挨拶・相づち系が中心です。</p>
+    <table class="romaji">
+      <thead><tr><th>打鍵</th><th>出る文字</th></tr></thead>
+      <tbody>
+      <tr><td class="in">@;</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">@；</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">＠;</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">＠；</td><td class="out">いたしました</td></tr>
+      <tr><td class="in">@p</td><td class="out">いたします</td></tr>
+      <tr><td class="in">＠p</td><td class="out">いたします</td></tr>
+      <tr><td class="in">@d</td><td class="out">だいじょうぶ</td></tr>
+      <tr><td class="in">＠d</td><td class="out">だいじょうぶ</td></tr>
+      <tr><td class="in">@t</td><td class="out">とりあえず</td></tr>
+      <tr><td class="in">＠t</td><td class="out">とりあえず</td></tr>
+      <tr><td class="in">@y</td><td class="out">よろしく</td></tr>
+      <tr><td class="in">＠y</td><td class="out">よろしく</td></tr>
+      <tr><td class="in">@n</td><td class="out">なるほど</td></tr>
+      <tr><td class="in">＠n</td><td class="out">なるほど</td></tr>
+      <tr><td class="in">@]</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">@」</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">@］</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">＠]</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">＠」</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">＠］</td><td class="out">いただきました</td></tr>
+      <tr><td class="in">@:</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">@：</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">＠:</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">＠：</td><td class="out">いただきまして</td></tr>
+      <tr><td class="in">@[</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">@「</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">@［</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">＠[</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">＠「</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">＠［</td><td class="out">いただきます</td></tr>
+      <tr><td class="in">@\</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@¥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@￥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@＼</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠\</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠¥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠￥</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">＠＼</td><td class="out">おおきにね</td></tr>
+      <tr><td class="in">@1</td><td class="out">この</td></tr>
+      <tr><td class="in">＠1</td><td class="out">この</td></tr>
+      <tr><td class="in">@2</td><td class="out">その</td></tr>
+      <tr><td class="in">＠2</td><td class="out">その</td></tr>
+      <tr><td class="in">@3</td><td class="out">あの</td></tr>
+      <tr><td class="in">＠3</td><td class="out">あの</td></tr>
+      <tr><td class="in">@4</td><td class="out">どの</td></tr>
+      <tr><td class="in">＠4</td><td class="out">どの</td></tr>
+      <tr><td class="in">@5</td><td class="out">これ</td></tr>
+      <tr><td class="in">＠5</td><td class="out">これ</td></tr>
+      <tr><td class="in">@6</td><td class="out">それ</td></tr>
+      <tr><td class="in">＠6</td><td class="out">それ</td></tr>
+      <tr><td class="in">@7</td><td class="out">あれ</td></tr>
+      <tr><td class="in">＠7</td><td class="out">あれ</td></tr>
+      <tr><td class="in">@8</td><td class="out">どれ</td></tr>
+      <tr><td class="in">＠8</td><td class="out">どれ</td></tr>
+      <tr><td class="in">@9</td><td class="out">こちら</td></tr>
+      <tr><td class="in">＠9</td><td class="out">こちら</td></tr>
+      <tr><td class="in">@0</td><td class="out">そちら</td></tr>
+      <tr><td class="in">＠0</td><td class="out">そちら</td></tr>
+      <tr><td class="in">@〜</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@～</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@~</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠〜</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠～</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠~</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@-</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠-</td><td class="out">あちら</td></tr>
+      <tr><td class="in">@＾</td><td class="out">どちら</td></tr>
+      <tr><td class="in">@^</td><td class="out">どちら</td></tr>
+      <tr><td class="in">＠＾</td><td class="out">どちら</td></tr>
+      <tr><td class="in">＠^</td><td class="out">どちら</td></tr>
+      <tr><td class="in">@ー</td><td class="out">あちら</td></tr>
+      <tr><td class="in">＠ー</td><td class="out">あちら</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="g-semi">
+    <h2 class="gothic">;系（32件）</h2>
+    <p class="sec-desc">「;」で終わる打鍵です。まずは「;」単体で「っ」が出ることだけ覚えれば十分で、あとは h;＝本当、t;＝ている のような語尾・単語の略語です。</p>
+    <table class="romaji">
+      <thead><tr><th>打鍵</th><th>出る文字</th></tr></thead>
+      <tbody>
+      <tr><td class="in">w;</td><td class="out">おおきに</td></tr>
+      <tr><td class="in">w；</td><td class="out">おおきに</td></tr>
+      <tr><td class="in">k;</td><td class="out">かた</td></tr>
+      <tr><td class="in">k；</td><td class="out">かた</td></tr>
+      <tr><td class="in">g;</td><td class="out">がた</td></tr>
+      <tr><td class="in">g；</td><td class="out">がた</td></tr>
+      <tr><td class="in">s;</td><td class="out">している</td></tr>
+      <tr><td class="in">s；</td><td class="out">している</td></tr>
+      <tr><td class="in">x;</td><td class="out">しょうか</td></tr>
+      <tr><td class="in">x；</td><td class="out">しょうか</td></tr>
+      <tr><td class="in">z;</td><td class="out">ぜひ</td></tr>
+      <tr><td class="in">z；</td><td class="out">ぜひ</td></tr>
+      <tr><td class="in">;</td><td class="out">っ</td></tr>
+      <tr><td class="in">；</td><td class="out">っ</td></tr>
+      <tr><td class="in">tg;</td><td class="out">ついなちゃん</td></tr>
+      <tr><td class="in">tg；</td><td class="out">ついなちゃん</td></tr>
+      <tr><td class="in">t;</td><td class="out">ている</td></tr>
+      <tr><td class="in">t；</td><td class="out">ている</td></tr>
+      <tr><td class="in">d;</td><td class="out">でき</td></tr>
+      <tr><td class="in">d；</td><td class="out">でき</td></tr>
+      <tr><td class="in">dc;</td><td class="out">どこの</td></tr>
+      <tr><td class="in">dc；</td><td class="out">どこの</td></tr>
+      <tr><td class="in">n;</td><td class="out">ので</td></tr>
+      <tr><td class="in">n；</td><td class="out">ので</td></tr>
+      <tr><td class="in">m;</td><td class="out">ました</td></tr>
+      <tr><td class="in">m；</td><td class="out">ました</td></tr>
+      <tr><td class="in">y;</td><td class="out">やよ</td></tr>
+      <tr><td class="in">y；</td><td class="out">やよ</td></tr>
+      <tr><td class="in">r;</td><td class="out">られる</td></tr>
+      <tr><td class="in">r；</td><td class="out">られる</td></tr>
+      <tr><td class="in">h;</td><td class="out">本当</td></tr>
+      <tr><td class="in">h；</td><td class="out">本当</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="g-cons">
+    <h2 class="gothic">子音略語（180件）</h2>
+    <p class="sec-desc">子音を2つ重ねる略語が中心です。kt＝こと、jb＝じぶん、xt＝ちょっと のように、読みの子音だけを打つ感覚で使えます。</p>
+    <table class="romaji">
+      <thead><tr><th>打鍵</th><th>出る文字</th></tr></thead>
+      <tbody>
+      <tr><td class="in">bc</td><td class="out">べき</td></tr>
+      <tr><td class="in">xt</td><td class="out">ちょっと</td></tr>
+      <tr><td class="in">yw</td><td class="out">いぇい</td></tr>
+      <tr><td class="in">wk</td><td class="out">うぃん</td></tr>
+      <tr><td class="in">wd</td><td class="out">うぇん</td></tr>
+      <tr><td class="in">wp</td><td class="out">うぉー</td></tr>
+      <tr><td class="in">wl</td><td class="out">うぉん</td></tr>
+      <tr><td class="in">kb</td><td class="out">かぶ</td></tr>
+      <tr><td class="in">km</td><td class="out">かも</td></tr>
+      <tr><td class="in">kr</td><td class="out">から</td></tr>
+      <tr><td class="in">kf</td><td class="out">き</td></tr>
+      <tr><td class="in">kv</td><td class="out">きん</td></tr>
+      <tr><td class="in">cr</td><td class="out">くる</td></tr>
+      <tr><td class="in">kx</td><td class="out">けど</td></tr>
+      <tr><td class="in">kc</td><td class="out">けれど</td></tr>
+      <tr><td class="in">ks</td><td class="out">こそ</td></tr>
+      <tr><td class="in">kt</td><td class="out">こと</td></tr>
+      <tr><td class="in">cm</td><td class="out">こま</td></tr>
+      <tr><td class="in">gr</td><td class="out">がら</td></tr>
+      <tr><td class="in">gk</td><td class="out">ぎん</td></tr>
+      <tr><td class="in">gt</td><td class="out">ごと</td></tr>
+      <tr><td class="in">gm</td><td class="out">ごま</td></tr>
+      <tr><td class="in">sf</td><td class="out">さい</td></tr>
+      <tr><td class="in">sc</td><td class="out">させ</td></tr>
+      <tr><td class="in">sm</td><td class="out">さま</td></tr>
+      <tr><td class="in">sv</td><td class="out">しい</td></tr>
+      <tr><td class="in">xw</td><td class="out">しぇい</td></tr>
+      <tr><td class="in">xd</td><td class="out">しぇん</td></tr>
+      <tr><td class="in">sx</td><td class="out">しかし</td></tr>
+      <tr><td class="in">st</td><td class="out">した</td></tr>
+      <tr><td class="in">xc</td><td class="out">しゃ</td></tr>
+      <tr><td class="in">xq</td><td class="out">しゃい</td></tr>
+      <tr><td class="in">xv</td><td class="out">しゃい</td></tr>
+      <tr><td class="in">xz</td><td class="out">しゃん</td></tr>
+      <tr><td class="in">xh</td><td class="out">しゅう</td></tr>
+      <tr><td class="in">xj</td><td class="out">しゅん</td></tr>
+      <tr><td class="in">xg</td><td class="out">しょう</td></tr>
+      <tr><td class="in">xp</td><td class="out">しょう</td></tr>
+      <tr><td class="in">xl</td><td class="out">しょん</td></tr>
+      <tr><td class="in">sk</td><td class="out">しん</td></tr>
+      <tr><td class="in">xk</td><td class="out">しん</td></tr>
+      <tr><td class="in">xb</td><td class="out">すこし</td></tr>
+      <tr><td class="in">sb</td><td class="out">すばらし</td></tr>
+      <tr><td class="in">sr</td><td class="out">する</td></tr>
+      <tr><td class="in">zc</td><td class="out">ざ</td></tr>
+      <tr><td class="in">zv</td><td class="out">ざい</td></tr>
+      <tr><td class="in">zm</td><td class="out">ざま</td></tr>
+      <tr><td class="in">zr</td><td class="out">ざる</td></tr>
+      <tr><td class="in">jw</td><td class="out">じぇい</td></tr>
+      <tr><td class="in">jd</td><td class="out">じぇん</td></tr>
+      <tr><td class="in">jb</td><td class="out">じぶん</td></tr>
+      <tr><td class="in">jq</td><td class="out">じゃい</td></tr>
+      <tr><td class="in">jn</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">jz</td><td class="out">じゃん</td></tr>
+      <tr><td class="in">jf</td><td class="out">じゅ</td></tr>
+      <tr><td class="in">jh</td><td class="out">じゅう</td></tr>
+      <tr><td class="in">jv</td><td class="out">じゅう</td></tr>
+      <tr><td class="in">jt</td><td class="out">じゅつ</td></tr>
+      <tr><td class="in">jg</td><td class="out">じょう</td></tr>
+      <tr><td class="in">jp</td><td class="out">じょう</td></tr>
+      <tr><td class="in">js</td><td class="out">じょし</td></tr>
+      <tr><td class="in">jl</td><td class="out">じょん</td></tr>
+      <tr><td class="in">jr</td><td class="out">じる</td></tr>
+      <tr><td class="in">jk</td><td class="out">じん</td></tr>
+      <tr><td class="in">zf</td><td class="out">ぜ</td></tr>
+      <tr><td class="in">zx</td><td class="out">ぜい</td></tr>
+      <tr><td class="in">zt</td><td class="out">ぜったい</td></tr>
+      <tr><td class="in">tv</td><td class="out">ただ</td></tr>
+      <tr><td class="in">tb</td><td class="out">たび</td></tr>
+      <tr><td class="in">tm</td><td class="out">ため</td></tr>
+      <tr><td class="in">tr</td><td class="out">たら</td></tr>
+      <tr><td class="in">cf</td><td class="out">ちぇ</td></tr>
+      <tr><td class="in">cw</td><td class="out">ちぇい</td></tr>
+      <tr><td class="in">cx</td><td class="out">ちぇい</td></tr>
+      <tr><td class="in">cd</td><td class="out">ちぇん</td></tr>
+      <tr><td class="in">cq</td><td class="out">ちゃい</td></tr>
+      <tr><td class="in">cv</td><td class="out">ちゃい</td></tr>
+      <tr><td class="in">cn</td><td class="out">ちゃん</td></tr>
+      <tr><td class="in">cz</td><td class="out">ちゃん</td></tr>
+      <tr><td class="in">ch</td><td class="out">ちゅう</td></tr>
+      <tr><td class="in">cj</td><td class="out">ちゅん</td></tr>
+      <tr><td class="in">cp</td><td class="out">ちょう</td></tr>
+      <tr><td class="in">ct</td><td class="out">きた</td></tr>
+      <tr><td class="in">cl</td><td class="out">ちょん</td></tr>
+      <tr><td class="in">ck</td><td class="out">ちん</td></tr>
+      <tr><td class="in">tk</td><td class="out">ちん</td></tr>
+      <tr><td class="in">tc</td><td class="out">てき</td></tr>
+      <tr><td class="in">tx</td><td class="out">ところが</td></tr>
+      <tr><td class="in">db</td><td class="out">だけ</td></tr>
+      <tr><td class="in">dx</td><td class="out">だけど</td></tr>
+      <tr><td class="in">dg</td><td class="out">だが</td></tr>
+      <tr><td class="in">dt</td><td class="out">だち</td></tr>
+      <tr><td class="in">dv</td><td class="out">ぢゅう</td></tr>
+      <tr><td class="in">dk</td><td class="out">ぢん</td></tr>
+      <tr><td class="in">df</td><td class="out">で</td></tr>
+      <tr><td class="in">dr</td><td class="out">である</td></tr>
+      <tr><td class="in">dy</td><td class="out">でぃ</td></tr>
+      <tr><td class="in">ds</td><td class="out">です</td></tr>
+      <tr><td class="in">dm</td><td class="out">でも</td></tr>
+      <tr><td class="in">ns</td><td class="out">なの</td></tr>
+      <tr><td class="in">nx</td><td class="out">なのに</td></tr>
+      <tr><td class="in">nr</td><td class="out">なる</td></tr>
+      <tr><td class="in">nt</td><td class="out">にち</td></tr>
+      <tr><td class="in">nm</td><td class="out">にも</td></tr>
+      <tr><td class="in">nf</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">nv</td><td class="out">ぬん</td></tr>
+      <tr><td class="in">nb</td><td class="out">ねば</td></tr>
+      <tr><td class="in">nc</td><td class="out">のに</td></tr>
+      <tr><td class="in">hb</td><td class="out">はば</td></tr>
+      <tr><td class="in">hr</td><td class="out">はら</td></tr>
+      <tr><td class="in">ht</td><td class="out">ひと</td></tr>
+      <tr><td class="in">hk</td><td class="out">ひん</td></tr>
+      <tr><td class="in">hf</td><td class="out">ふ</td></tr>
+      <tr><td class="in">fq</td><td class="out">ふぁい</td></tr>
+      <tr><td class="in">fs</td><td class="out">ふぁい</td></tr>
+      <tr><td class="in">fb</td><td class="out">ふぁぼ</td></tr>
+      <tr><td class="in">fn</td><td class="out">ふぁん</td></tr>
+      <tr><td class="in">fz</td><td class="out">ふぁん</td></tr>
+      <tr><td class="in">fk</td><td class="out">ふぃん</td></tr>
+      <tr><td class="in">fw</td><td class="out">ふぇい</td></tr>
+      <tr><td class="in">fd</td><td class="out">ふぇん</td></tr>
+      <tr><td class="in">fp</td><td class="out">ふぉー</td></tr>
+      <tr><td class="in">fl</td><td class="out">ふぉん</td></tr>
+      <tr><td class="in">fc</td><td class="out">ふく</td></tr>
+      <tr><td class="in">fm</td><td class="out">ふむ</td></tr>
+      <tr><td class="in">fv</td><td class="out">ふゅー</td></tr>
+      <tr><td class="in">fr</td><td class="out">ふる</td></tr>
+      <tr><td class="in">hs</td><td class="out">ほし</td></tr>
+      <tr><td class="in">hm</td><td class="out">ほんま</td></tr>
+      <tr><td class="in">br</td><td class="out">ばら</td></tr>
+      <tr><td class="in">bt</td><td class="out">びと</td></tr>
+      <tr><td class="in">bk</td><td class="out">びん</td></tr>
+      <tr><td class="in">bx</td><td class="out">べい</td></tr>
+      <tr><td class="in">bs</td><td class="out">べし</td></tr>
+      <tr><td class="in">ps</td><td class="out">パス</td></tr>
+      <tr><td class="in">pk</td><td class="out">ぴん</td></tr>
+      <tr><td class="in">pr</td><td class="out">ぷろ</td></tr>
+      <tr><td class="in">pv</td><td class="out">ぽう</td></tr>
+      <tr><td class="in">pf</td><td class="out">ぽん</td></tr>
+      <tr><td class="in">mc</td><td class="out">まことに</td></tr>
+      <tr><td class="in">mx</td><td class="out">ましたが</td></tr>
+      <tr><td class="in">mb</td><td class="out">まして</td></tr>
+      <tr><td class="in">ms</td><td class="out">ます</td></tr>
+      <tr><td class="in">mt</td><td class="out">また</td></tr>
+      <tr><td class="in">mr</td><td class="out">まる</td></tr>
+      <tr><td class="in">mk</td><td class="out">みん</td></tr>
+      <tr><td class="in">mf</td><td class="out">む</td></tr>
+      <tr><td class="in">mv</td><td class="out">むん</td></tr>
+      <tr><td class="in">mn</td><td class="out">もの</td></tr>
+      <tr><td class="in">yc</td><td class="out">やく</td></tr>
+      <tr><td class="in">yx</td><td class="out">やけど</td></tr>
+      <tr><td class="in">yt</td><td class="out">やと</td></tr>
+      <tr><td class="in">yd</td><td class="out">やで</td></tr>
+      <tr><td class="in">yb</td><td class="out">やば</td></tr>
+      <tr><td class="in">ym</td><td class="out">やま</td></tr>
+      <tr><td class="in">yf</td><td class="out">ゆ</td></tr>
+      <tr><td class="in">yv</td><td class="out">ゆう</td></tr>
+      <tr><td class="in">yk</td><td class="out">よく</td></tr>
+      <tr><td class="in">yg</td><td class="out">よこ</td></tr>
+      <tr><td class="in">ys</td><td class="out">よし</td></tr>
+      <tr><td class="in">yr</td><td class="out">よる</td></tr>
+      <tr><td class="in">rt</td><td class="out">られた</td></tr>
+      <tr><td class="in">rk</td><td class="out">りん</td></tr>
+      <tr><td class="in">rs</td><td class="out">るす</td></tr>
+      <tr><td class="in">rb</td><td class="out">れば</td></tr>
+      <tr><td class="in">wf</td><td class="out">わい</td></tr>
+      <tr><td class="in">wt</td><td class="out">わた</td></tr>
+      <tr><td class="in">wr</td><td class="out">われ</td></tr>
+      <tr><td class="in">vq</td><td class="out">ゔぁい</td></tr>
+      <tr><td class="in">vn</td><td class="out">ゔぁん</td></tr>
+      <tr><td class="in">vz</td><td class="out">ゔぁん</td></tr>
+      <tr><td class="in">vk</td><td class="out">ゔぃん</td></tr>
+      <tr><td class="in">vw</td><td class="out">ゔぇい</td></tr>
+      <tr><td class="in">vd</td><td class="out">ゔぇん</td></tr>
+      <tr><td class="in">vp</td><td class="out">ゔぉー</td></tr>
+      <tr><td class="in">vl</td><td class="out">ゔぉん</td></tr>
+      <tr><td class="in">bf</td><td class="out">場合</td></tr>
+      <tr><td class="in">hx</td><td class="out">方相氏</td></tr>
+      <tr><td class="in">tf</td><td class="out">…</td></tr>
+      <tr><td class="in">m5</td><td class="out">みた</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="g-sym">
+    <h2 class="gothic">記号サフィックス（59件）</h2>
+    <p class="sec-desc">記号で終わる語の略語です。k:＝かった、n:＝なった のように、同じ記号に同じ役割を持たせたものが多くあります。</p>
+    <table class="romaji">
+      <thead><tr><th>打鍵</th><th>出る文字</th></tr></thead>
+      <tbody>
+      <tr><td class="in">n_</td><td class="out">なので</td></tr>
+      <tr><td class="in">k:</td><td class="out">かった</td></tr>
+      <tr><td class="in">k,</td><td class="out">かな</td></tr>
+      <tr><td class="in">k.</td><td class="out">きかく</td></tr>
+      <tr><td class="in">g:</td><td class="out">ぐる</td></tr>
+      <tr><td class="in">s:</td><td class="out">していた</td></tr>
+      <tr><td class="in">s/</td><td class="out">してた</td></tr>
+      <tr><td class="in">s,</td><td class="out">してる</td></tr>
+      <tr><td class="in">s.</td><td class="out">しとる</td></tr>
+      <tr><td class="in">x_</td><td class="out">すこし</td></tr>
+      <tr><td class="in">c_</td><td class="out">きた</td></tr>
+      <tr><td class="in">c/</td><td class="out">ちょっと</td></tr>
+      <tr><td class="in">tg/</td><td class="out">とても</td></tr>
+      <tr><td class="in">tg[</td><td class="out">ついなちゃんドゥルル祭</td></tr>
+      <tr><td class="in">tg]</td><td class="out">ついなちゃん祭り</td></tr>
+      <tr><td class="in">t:</td><td class="out">ていた</td></tr>
+      <tr><td class="in">t/</td><td class="out">てた</td></tr>
+      <tr><td class="in">t,</td><td class="out">てる</td></tr>
+      <tr><td class="in">t]</td><td class="out">とか</td></tr>
+      <tr><td class="in">t_</td><td class="out">とき</td></tr>
+      <tr><td class="in">t[</td><td class="out">とく</td></tr>
+      <tr><td class="in">t.</td><td class="out">とる</td></tr>
+      <tr><td class="in">d,</td><td class="out">だけ</td></tr>
+      <tr><td class="in">d.</td><td class="out">だけれど</td></tr>
+      <tr><td class="in">d:</td><td class="out">だった</td></tr>
+      <tr><td class="in">dc,</td><td class="out">できません</td></tr>
+      <tr><td class="in">d]</td><td class="out">でした</td></tr>
+      <tr><td class="in">d/</td><td class="out">では</td></tr>
+      <tr><td class="in">n,</td><td class="out">なの</td></tr>
+      <tr><td class="in">n:</td><td class="out">なった</td></tr>
+      <tr><td class="in">n/</td><td class="out">なら</td></tr>
+      <tr><td class="in">n.</td><td class="out">ぬ</td></tr>
+      <tr><td class="in">h/</td><td class="out">はーと</td></tr>
+      <tr><td class="in">f:</td><td class="out">ふわわわわ</td></tr>
+      <tr><td class="in">h:</td><td class="out">ほんま</td></tr>
+      <tr><td class="in">h]</td><td class="out">ほんまに</td></tr>
+      <tr><td class="in">b.</td><td class="out">ぶ</td></tr>
+      <tr><td class="in">m:</td><td class="out">ません</td></tr>
+      <tr><td class="in">m.</td><td class="out">もっと</td></tr>
+      <tr><td class="in">m/</td><td class="out">めちゃ</td></tr>
+      <tr><td class="in">m,</td><td class="out">まだ</td></tr>
+      <tr><td class="in">m_</td><td class="out">めっちゃ</td></tr>
+      <tr><td class="in">y:</td><td class="out">やった</td></tr>
+      <tr><td class="in">y]</td><td class="out">やね</td></tr>
+      <tr><td class="in">r:</td><td class="out">られた</td></tr>
+      <tr><td class="in">r/</td><td class="out">られていた</td></tr>
+      <tr><td class="in">r.</td><td class="out">られている</td></tr>
+      <tr><td class="in">w:</td><td class="out">わわわわ</td></tr>
+      <tr><td class="in">s]</td><td class="out">咲</td></tr>
+      <tr><td class="in">tg.</td><td class="out">役ついな</td></tr>
+      <tr><td class="in">tg_</td><td class="out">鬼っ子ハンターついなちゃん</td></tr>
+      <tr><td class="in">tg,</td><td class="out">如月ついな</td></tr>
+      <tr><td class="in">h_</td><td class="out">方相氏</td></tr>
+      <tr><td class="in">k/</td><td class="out">きた</td></tr>
+      <tr><td class="in">tg:</td><td class="out">追儺式</td></tr>
+      <tr><td class="in">k[</td><td class="out">如月追儺</td></tr>
+      <tr><td class="in">k_</td><td class="out">如月庵</td></tr>
+      <tr><td class="in">k]</td><td class="out">如月追儺祭</td></tr>
+      <tr><td class="in">m\</td><td class="out">もろ</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <section id="g-three">
+    <h2 class="gothic">3文字の語略語（13件）</h2>
+    <p class="sec-desc">3文字打つ略語です。dcr＝だから、dcx＝できる のように、よく使う接続・言い回しを短く打てます。</p>
+    <table class="romaji">
+      <thead><tr><th>打鍵</th><th>出る文字</th></tr></thead>
+      <tbody>
+      <tr><td class="in">tst</td><td class="out">として</td></tr>
+      <tr><td class="in">dcr</td><td class="out">だから</td></tr>
+      <tr><td class="in">dct</td><td class="out">できた</td></tr>
+      <tr><td class="in">dcv</td><td class="out">できない</td></tr>
+      <tr><td class="in">dcb</td><td class="out">できぬ</td></tr>
+      <tr><td class="in">dcf</td><td class="out">できました</td></tr>
+      <tr><td class="in">dcm</td><td class="out">できます</td></tr>
+      <tr><td class="in">dcx</td><td class="out">できる</td></tr>
+      <tr><td class="in">dcy</td><td class="out">できる</td></tr>
+      <tr><td class="in">dcg</td><td class="out">どこが</td></tr>
+      <tr><td class="in">dcl</td><td class="out">どこに</td></tr>
+      <tr><td class="in">sgs</td><td class="out">すこし</td></tr>
+      <tr><td class="in">kgr</td><td class="out">こちら</td></tr>
+      </tbody>
+    </table>
+  </section>
+  <p class="back"><a href="tuinazookey.html">← TuinazooKey 配布ページへ戻る</a>　／　<a href="tuinazik.html">TUINAZIK一覧へ</a></p>
+  <p class="note" style="text-align:center;">この一覧は TUINAZIK入門パック（356件）の内容です。</p>
+</main>
+<script>
+  var finder = document.getElementById('finder');
+  var count = document.getElementById('count');
+  finder.addEventListener('input', function () {
+    var q = finder.value.trim().toLowerCase();
+    var shown = 0;
+    document.querySelectorAll('table.romaji tbody tr').forEach(function (tr) {
+      var hit = (!q || tr.textContent.toLowerCase().indexOf(q) >= 0);
+      tr.style.display = hit ? '' : 'none';
+      if (hit) shown++;
+    });
+    document.querySelectorAll('section').forEach(function (sec) {
+      var any = false;
+      sec.querySelectorAll('table.romaji tbody tr').forEach(function (tr) { if (tr.style.display !== 'none') any = true; });
+      sec.style.display = any ? '' : 'none';
+    });
+    count.textContent = q ? ('356件中 ' + shown + '件') : '全356件';
+  });
+</script>
+<script>
+document.querySelectorAll('.toc a').forEach(function (a) {
+  a.addEventListener('click', function () { document.getElementById('tocDetails').open = false; });
+});
+</script>
+</body>
+</html>
