@@ -82,11 +82,12 @@
 .tzk-toc ul{position:absolute;top:calc(100% + 4px);right:0;min-width:260px;max-height:calc(100vh - 90px);overflow:auto;margin:0;padding:6px;list-style:none;background:rgba(255,255,255,.98);border:1px solid #ddd5c7;border-radius:10px;box-shadow:0 8px 22px rgba(38,34,30,.15)}
 .tzk-toc li a{display:block;padding:7px 10px;font-size:14px;line-height:1.5;color:#26221e;text-decoration:none;border-radius:6px;white-space:nowrap}
 .tzk-toc li a:hover{background:#faf8f4;color:#b03a2e}
+.tzk-toc .tzk-sep-first{border-top:none;margin-top:2px;padding-top:2px}
 .tzk-toc .tzk-sep{margin:6px 10px;padding-top:6px;border-top:1px solid #ddd5c7;font-size:12px;font-weight:700;color:#6f675c}
 @media(max-width:760px){.tzk-back{top:8px;left:8px}.tzk-back a{padding:6px 10px;font-size:12px}.tzk-toc{top:8px;right:8px}.tzk-toc details{min-width:0}.tzk-toc summary{padding:6px 10px;font-size:12px}.tzk-toc ul{min-width:220px}}
 </style>
 <div class="tzk-back"><a href="tuinazookey.html">← TuinazooKey のページへ戻る</a></div>
-<nav class="tzk-toc" aria-label="目次"><details><summary>目次</summary><ul><li><a href="tuinazookey.html">TuinazooKey 配布ページTOP</a></li><li><a href="tuinazookey.html#download">ダウンロード</a></li><li><a href="tuinazookey.html#screenshots">スクリーンショット</a></li><li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li><li><a href="tuinazookey.html#install">インストール方法</a></li><li><a href="tuinazookey.html#migration">これまでの版をお使いの方へ</a></li><li><a href="tuinazookey.html#future">今後の予定</a></li><li><a href="tuinazookey.html#chronology">機能の年表</a></li><li><a href="tuinazookey.html#credits">クレジット</a></li><li><a href="tuinazookey.html#media">掲載情報</a></li><li><a href="tuinazookey.html#voices">ユーザーの声</a></li><li><a href="tuinazik.html">TUINAZIK一覧</a></li><li><a href="tuinazik-intro-pack.html">TUINAZIK入門パック一覧</a></li><li><a href="keybind.html">ついなちゃん式キーバインド</a></li><li><a href="shortcuts.html">キーボードショートカット一覧</a></li><li><a href="qa.html">Q＆A</a></li><li><a href="writing.html">書き方特集（文章作成支援）</a></li><li><a href="gousei-jisho.html">合成音声辞書・単語募集</a></li><li><a href="license.html">使用許諾</a></li><li><a href="privacy.html">プライバシーポリシー</a></li></ul></details></nav>
+<nav class="tzk-toc" aria-label="目次"><details><summary>目次</summary><ul><li class="tzk-sep tzk-sep-first">このページ</li><li><a href="#philosophy">理念</a></li><li><a href="#units">移動・選択・削除</a></li><li><a href="#kill-yank">キル＆ヤンク</a></li><li><a href="#convert-edit">文字種の変換と文節の編集</a></li><li><a href="#features">TuinazooKey の機能</a></li><li class="tzk-sep">全体の目次</li><li><a href="tuinazookey.html">TuinazooKey 配布ページTOP</a></li><li><a href="tuinazookey.html#download">ダウンロード</a></li><li><a href="tuinazookey.html#screenshots">スクリーンショット</a></li><li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li><li><a href="tuinazookey.html#install">インストール方法</a></li><li><a href="tuinazookey.html#migration">これまでの版をお使いの方へ</a></li><li><a href="tuinazookey.html#future">今後の予定</a></li><li><a href="tuinazookey.html#chronology">機能の年表</a></li><li><a href="tuinazookey.html#credits">クレジット</a></li><li><a href="tuinazookey.html#media">掲載情報</a></li><li><a href="tuinazookey.html#voices">ユーザーの声</a></li><li><a href="tuinazik.html">TUINAZIK一覧</a></li><li><a href="tuinazik-intro-pack.html">TUINAZIK入門パック一覧</a></li><li><a href="keybind.html">ついなちゃん式キーバインド</a></li><li><a href="shortcuts.html">キーボードショートカット一覧</a></li><li><a href="qa.html">Q＆A</a></li><li><a href="writing.html">書き方特集（文章作成支援）</a></li><li><a href="gousei-jisho.html">合成音声辞書・単語募集</a></li><li><a href="license.html">使用許諾</a></li><li><a href="privacy.html">プライバシーポリシー</a></li></ul></details></nav>
 
 
 <header>
@@ -99,7 +100,7 @@
   </div>
 </header>
 <main>
-  <h2 class="bar">理念 ── 修飾キーは「単位」と「操作」を直交させる</h2>
+  <h2 id="philosophy" class="bar">理念 ── 修飾キーは「単位」と「操作」を直交させる</h2>
   <ul>
     <li>Ctrl は文字単位、Option は文節・段落単位です。移動・削除の文字キー（B／F／H／D）はそのままに、Option を足すと単位だけが文節・段落へ広がります。覚えるキーは増えません。</li>
     <li>Shift は「選択」のレイヤーです。移動キーに Shift を足すと、選択しながら広がります（Option+Shift+B／F など）。</li>
@@ -108,7 +109,7 @@
   </ul>
   <p class="note">※ 文節＝変換の単位になる意味の切れ目（例：「今日は／晴れた」）。</p>
 
-  <h2 class="bar">移動・選択・削除 ── 単位ごとの対照表</h2>
+  <h2 id="units" class="bar">移動・選択・削除 ── 単位ごとの対照表</h2>
   <p class="sym-lead">段落まわりは Option が合図です（Shift を足すと選択）。段落削除だけは、Ctrl+Option+H／D でも同じ動きです。</p>
   <table class="matrix big">
     <thead>
@@ -139,14 +140,14 @@
 
   <div class="cols">
     <div class="box">
-      <h3>キル＆ヤンク</h3>
+      <h3 id="kill-yank">キル＆ヤンク</h3>
       <p><span class="k">Ctrl+K</span> 行末までをキル（前方キル。macOS標準は段落末までだが、TuinazooKeyは自前のキルリングに統一するため行末まで）<br>
       <span class="k">Ctrl+Shift+K</span> 行頭からカーソルまでをキル（後方キル）<br>
       <span class="k">Ctrl+Y</span> ヤンク（キルした文を挿入）</p>
       <p>キル＝削除して保持すること、ヤンク＝貼り付けることです。Emacs では Ctrl+U が「引数」の役に取られ、後方キルの単独キーがありません。Mac 標準にもありません。その席を TuinazooKey では Ctrl+Shift+K に割り当てました。</p>
     </div>
     <div class="box">
-      <h3>文字種の変換と文節の編集</h3>
+      <h3 id="convert-edit">文字種の変換と文節の編集</h3>
       <p><span class="k">Ctrl+J</span> ひらがな　<span class="k">Ctrl+K</span> カタカナ⇄半角カナ（トグル）<br>
       <span class="k">Ctrl+L</span> 全角英数のケース循環　<span class="k">Ctrl+;</span> 半角英数のケース循環（小文字→大文字→先頭大文字）<br>
       <span class="note">※ J／K／L／; の変換は、いずれも確定しない</span></p>
@@ -157,7 +158,7 @@
     </div>
   </div>
 
-  <h2 class="bar">TuinazooKey の機能（Ctrl+Shift 系）</h2>
+  <h2 id="features" class="bar">TuinazooKey の機能（Ctrl+Shift 系）</h2>
   <p>再変換・シソーラス変換・テキスト加工・巻物モニター・ポモドーロタイマーなど、機能を呼ぶキーは <a href="shortcuts.html">キーボードショートカット一覧</a> のページにまとめています。</p>
   <p>かなキーの2回押しは、設定で「再変換」か「いい感じ変換（本家 azooKey）」かを選べます。入力メニュー（メニューバー）からも同じ機能を呼べます。</p>
 
