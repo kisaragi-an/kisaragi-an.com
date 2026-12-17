@@ -66,25 +66,27 @@
 </style>
 </head>
 <body>
-<p class="back-top"><a href="tuinazookey.html">← TuinazooKey のページへ戻る</a></p>
-<nav class="toc" aria-label="目次">
-  <details id="tocDetails">
-    <summary>目次</summary>
-    <ul>
-      <li><a href="tuinazookey.html#download">ダウンロード</a></li>
-      <li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li>
-      <li><a href="tuinazookey.html#install">インストール方法</a></li>
-      <li><a href="tuinazookey.html#future">今後の予定</a></li>
-      <li><a href="tuinazookey.html#credits">クレジット</a></li>
-      <li><a href="tuinazookey.html#voices">ユーザーの声</a></li>
-      <li><a href="tuinazik.html">TUINAZIK一覧</a></li>
-      <li><a href="tuinazik-intro-pack.html">TUINAZIK入門パック一覧</a></li>
-      <li><a href="keybind.html">ついなちゃん式キーバインド</a></li>
-      <li><a href="shortcuts.html">キーボードショートカット一覧</a></li>
-      <li><a href="qa.html">Q＆A</a></li>
-    </ul>
-  </details>
-</nav>
+<style id="tzk-common-nav-css">
+.tzk-back{position:fixed;top:14px;left:14px;z-index:100;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+.tzk-back a{display:block;padding:8px 16px;background:rgba(255,255,255,.97);border:1px solid #ddd5c7;border-radius:10px;box-shadow:0 4px 16px rgba(38,34,30,.13);color:#26221e;text-decoration:none;font-weight:700;font-size:14px;line-height:1.5}
+.tzk-back a:hover{color:#b03a2e}
+.tzk-toc{position:fixed;top:14px;right:14px;z-index:100;font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","Noto Sans JP",sans-serif}
+.tzk-toc details{position:relative;background:rgba(255,255,255,.97);border:1px solid #ddd5c7;border-radius:10px;box-shadow:0 4px 16px rgba(38,34,30,.13);min-width:218px}
+.tzk-toc summary{cursor:pointer;list-style:none;padding:8px 16px;font-weight:700;font-size:14px;color:#26221e}
+.tzk-toc summary::-webkit-details-marker{display:none}
+.tzk-toc summary::after{content:" \25BE";color:#b03a2e}
+.tzk-toc details[open] summary::after{content:" \25B4"}
+.tzk-toc ul{position:absolute;top:calc(100% + 4px);right:0;min-width:260px;max-height:calc(100vh - 90px);overflow:auto;margin:0;padding:6px;list-style:none;background:rgba(255,255,255,.98);border:1px solid #ddd5c7;border-radius:10px;box-shadow:0 8px 22px rgba(38,34,30,.15)}
+.tzk-toc li a{display:block;padding:7px 10px;font-size:14px;line-height:1.5;color:#26221e;text-decoration:none;border-radius:6px;white-space:nowrap}
+.tzk-toc li a:hover{background:#faf8f4;color:#b03a2e}
+.tzk-toc .tzk-sep{margin:6px 10px;padding-top:6px;border-top:1px solid #ddd5c7;font-size:12px;font-weight:700;color:#6f675c}
+@media(max-width:760px){.tzk-back{top:8px;left:8px}.tzk-back a{padding:6px 10px;font-size:12px}.tzk-toc{top:8px;right:8px}.tzk-toc details{min-width:0}.tzk-toc summary{padding:6px 10px;font-size:12px}.tzk-toc ul{min-width:220px}}
+</style>
+<div class="tzk-back"><a href="tuinazookey.html">← TuinazooKey のページへ戻る</a></div>
+<nav class="tzk-toc" aria-label="目次"><details><summary>目次</summary><ul><li><a href="tuinazookey.html">TuinazooKey 配布ページTOP</a></li><li><a href="tuinazookey.html#download">ダウンロード</a></li><li><a href="tuinazookey.html#screenshots">スクリーンショット</a></li><li><a href="tuinazookey.html#features">TuinazooKeyの10大特徴！</a></li><li><a href="tuinazookey.html#install">インストール方法</a></li><li><a href="tuinazookey.html#migration">これまでの版をお使いの方へ</a></li><li><a href="tuinazookey.html#future">今後の予定</a></li><li><a href="tuinazookey.html#chronology">機能の年表</a></li><li><a href="tuinazookey.html#credits">クレジット</a></li><li><a href="tuinazookey.html#media">掲載情報</a></li><li><a href="tuinazookey.html#voices">ユーザーの声</a></li><li><a href="tuinazik.html">TUINAZIK一覧</a></li><li><a href="tuinazik-intro-pack.html">TUINAZIK入門パック一覧</a></li><li><a href="keybind.html">ついなちゃん式キーバインド</a></li><li><a href="shortcuts.html">キーボードショートカット一覧</a></li><li><a href="qa.html">Q＆A</a></li><li><a href="writing.html">書き方特集（文章作成支援）</a></li><li><a href="gousei-jisho.html">合成音声辞書・単語募集</a></li><li><a href="license.html">使用許諾</a></li><li><a href="privacy.html">プライバシーポリシー</a></li></ul></details></nav>
+
+
+
 <main>
   <header>
     <h1>TUINAZIK入門パック 変換リスト一覧</h1>
